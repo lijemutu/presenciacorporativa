@@ -1,0 +1,7 @@
+<svg width="560" height="120" viewBox="0 0 560 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="14" width="92" height="92" rx="22" fill="#0B1120"/>
+  <path d="M56 30L79 40.5V58C79 72.5 69.2 84.8 56 88.8C42.8 84.8 33 72.5 33 58V40.5L56 30Z" fill="#2563EB" fill-opacity="0.18" stroke="#38BDF8" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M45 58.5L53 66.5L68.5 50.5" stroke="#10B981" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="124" y="54" fill="#0B1120" font-family="'IBM Plex Serif', Georgia, serif" font-weight="700" font-size="34" letter-spacing="0.03em">PRESENCIA</text>
+  <text x="124" y="90" fill="#2563EB" font-family="'IBM Plex Serif', Georgia, serif" font-weight="600" font-size="28" letter-spacing="0.07em">CORPORATIVA</text>
+</svg>

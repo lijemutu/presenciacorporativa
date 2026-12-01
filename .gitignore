@@ -1,0 +1,8 @@
+# Exclude video project (renders & node_modules) and personal reference screenshots
+video/
+WhatsApp Unknown*/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log

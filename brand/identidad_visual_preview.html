@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Identidad Visual — Presencia Corporativa (presenciacorporativa.com.mx)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700&family=Cinzel:wght@600;700&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Libre+Baskerville:wght@400;700&family=Lora:wght@600;700&family=Manrope:wght@700;800&family=Plus+Jakarta+Sans:wght@700;800&family=Sora:wght@600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #060911;
+      --bg-panel: #0d1322;
+      --border-panel: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top center, #111c36 0%, var(--bg-page) 55%);
+      color: var(--text-main);
+      line-height: 1.5;
+      padding: 32px 20px 64px;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    header.top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border-panel);
+    }
+
+    .top-bar .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+
+    .top-bar h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .top-bar p {
+      color: var(--text-muted);
+      font-size: 14px;
+      max-width: 680px;
+      margin-top: 6px;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .tab-btn {
+      cursor: pointer;
+      border: 1px solid #26334d;
+      background: #0d1424;
+      color: #cbd5e1;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: #3b82f6;
+      color: #ffffff;
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, #1d4ed8, #2563eb);
+      border-color: #60a5fa;
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.3);
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .proposal-section {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .proposal-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .proposal-header {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-panel);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .proposal-header {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .proposal-header h2 {
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .proposal-header p {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .meta-box {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid #1e293b;
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 13px;
+    }
+
+    .meta-box div {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 5px 0;
+      border-bottom: 1px dashed #1e293b;
+    }
+
+    .meta-box div:last-child {
+      border-bottom: none;
+    }
+
+    .meta-box span.label {
+      color: var(--text-muted);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 900px) {
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-panel);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .card-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .logo-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    @media (max-width: 560px) {
+      .logo-pair {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .logo-stage {
+      border-radius: 12px;
+      padding: 24px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 130px;
+      border: 1px solid rgba(148, 163, 184, 0.18);
+    }
+
+    .logo-stage span.caption {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      opacity: 0.65;
+      margin-top: 6px;
+    }
+
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+      gap: 12px;
+    }
+
+    .swatch {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      background: #090e1a;
+    }
+
+    .swatch-color {
+      height: 62px;
+    }
+
+    .swatch-info {
+      padding: 8px 10px;
+      font-size: 12px;
+    }
+
+    .swatch-info strong {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+    }
+
+    .swatch-info span {
+      color: var(--text-muted);
+      font-size: 11px;
+    }
+
+    .type-specimen {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .type-row {
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid #1e293b;
+    }
+
+    .type-row small {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    /* Frames 9:16 simulando Remotion */
+    .frames-wrap {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 320px));
+      justify-content: center;
+      gap: 28px;
+      margin-top: 8px;
+    }
+
+    @media (max-width: 760px) {
+      .frames-wrap {
+        grid-template-columns: minmax(0, 320px);
+      }
+    }
+
+    .phone-frame-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .phone-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: #cbd5e1;
+      background: #111827;
+      border: 1px solid #1e293b;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .remotion-916 {
+      width: 300px;
+      height: 533px;
+      border-radius: 24px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px 18px;
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.55);
+      border: 2px solid #273248;
+    }
+
+    .email-alert-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 14px;
+      backdrop-filter: blur(8px);
+    }
+
+    .stamp-red {
+      display: inline-block;
+      border: 3px solid #ef4444;
+      color: #ef4444;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: 0.04em;
+      padding: 8px 14px;
+      border-radius: 10px;
+      transform: rotate(-4deg);
+      background: rgba(239, 68, 68, 0.1);
+      text-align: center;
+      margin: 14px auto;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: center;
+    }
+
+    .pill-green {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+    }
+
+    .pill-green-light {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: #ecfdf5;
+      color: #047857;
+      border: 1px solid #a7f3d0;
+    }
+
+    .sig-preview {
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 12px;
+      padding: 16px;
+      overflow-x: auto;
+      border: 1px solid #cbd5e1;
+    }
+
+    .font-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 20px;
+      padding: 14px 16px;
+      background: #0b1220;
+      border: 1px solid #1e293b;
+      border-radius: 14px;
+    }
+
+    .font-switcher-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #38bdf8;
+      margin-right: 6px;
+    }
+
+    .font-btn {
+      cursor: pointer;
+      border: 1px solid #26334d;
+      background: #111827;
+      color: #cbd5e1;
+      padding: 8px 13px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+
+    .font-btn:hover {
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    .font-btn.active {
+      background: #2563eb;
+      border-color: #60a5fa;
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+    }
+
+    .dynamic-font-a {
+      font-family: 'IBM Plex Serif', Georgia, serif;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="top-bar">
+      <div>
+        <div class="eyebrow">Alineación de Identidad Visual · Remotion 9:16 B2B</div>
+        <h1>Presencia Corporativa (presenciacorporativa.com.mx)</h1>
+        <p>Compara las 3 direcciones visuales aplicadas a logotipo, paleta, tipografía, firma HTML y fotogramas del video promocional Ejemplo 1 (PyMEs B2B, 30s vertical sin voz, con música y SFX).</p>
+      </div>
+    </header>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" onclick="showTab('prop-a-legal', this)">
+        <span class="dot" style="background:#38BDF8; box-shadow:0 0 0 2px #2563EB;"></span>
+        Propuesta A · Ejecutiva (En revisión)
+      </button>
+      <button class="tab-btn" onclick="showTab('prop-a', this)">
+        <span class="dot" style="background:#2563EB;"></span>
+        Propuesta A · Tech Original
+      </button>
+      <button class="tab-btn" onclick="showTab('prop-b', this)">
+        <span class="dot" style="background:#D4AF37;"></span>
+        Propuesta B · Grafito &amp; Oro Ejecutivo
+      </button>
+      <button class="tab-btn" onclick="showTab('prop-c', this)">
+        <span class="dot" style="background:#1D4ED8; box-shadow:0 0 0 2px #f8fafc;"></span>
+        Propuesta C · Blanco Editorial &amp; Azul Marino
+      </button>
+    </div>
+
+    <!-- ==================== PROPUESTA A EJECUTIVA ==================== -->
+    <section id="prop-a-legal" class="proposal-section active">
+      <div class="font-switcher">
+        <span class="font-switcher-label">Probar tipografía en vivo:</span>
+        <button class="font-btn active" onclick="setFontA(&quot;'IBM Plex Serif', Georgia, serif&quot;, 'IBM Plex Serif (600–700)', this)">IBM Plex Serif (Recomendada)</button>
+        <button class="font-btn" onclick="setFontA(&quot;'Lora', Georgia, serif&quot;, 'Lora (600–700)', this)">Lora</button>
+        <button class="font-btn" onclick="setFontA(&quot;'IBM Plex Sans', sans-serif&quot;, 'IBM Plex Sans (600–700)', this)">IBM Plex Sans</button>
+        <button class="font-btn" onclick="setFontA(&quot;'Barlow', sans-serif&quot;, 'Barlow (600–700)', this)">Barlow</button>
+        <button class="font-btn" onclick="setFontA(&quot;'Libre Baskerville', Georgia, serif&quot;, 'Libre Baskerville (700)', this)">Libre Baskerville (anterior)</button>
+      </div>
+
+      <div class="proposal-header">
+        <div>
+          <span class="tag">En Revisión · Obsidiana + Azul Eléctrico + Ejecutiva B2B</span>
+          <h2 class="dynamic-font-a">Propuesta A · Ejecutiva B2B</h2>
+          <p style="font-family:'IBM Plex Sans',sans-serif;">Mantiene la paleta de la Propuesta A (<code>#0B1120</code> + <code>#2563EB</code> + <code>#38BDF8</code>) con tipografías serias de consultoría e ingeniería corporativa — formales y sobrias, sin verse notariales o demasiado rígidas.</p>
+        </div>
+        <div class="meta-box" style="font-family:'IBM Plex Sans',sans-serif;">
+          <div><span class="label">Tono visual</span><strong>Ejecutivo / Corporativo B2B</strong></div>
+          <div><span class="label">Tipografía activa</span><strong id="active-font-name">IBM Plex Serif (600–700)</strong></div>
+          <div><span class="label">UI y Cuerpo</span><strong>IBM Plex Sans (400–600)</strong></div>
+          <div><span class="label">Correos y DNS</span><strong>IBM Plex Mono (500–600)</strong></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Logotipo Vectorial (Se actualiza al cambiar tipografía arriba)</div>
+          <div class="logo-pair">
+            <div class="logo-stage" style="background:#0B1120;">
+              <svg width="242" height="50" viewBox="0 0 242 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="5" width="40" height="40" rx="11" fill="#111827" stroke="#2563EB" stroke-width="2"/>
+                <path d="M22 12L32 16.5V24.5C32 30.8 27.6 36.1 22 37.8C16.4 36.1 12 30.8 12 24.5V16.5L22 12Z" fill="url(#gradAL)" fill-opacity="0.18" stroke="#38BDF8" stroke-width="2"/>
+                <path d="M17.5 24.5L20.8 27.8L27 21" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <text class="svg-font-a" x="52" y="23" fill="#F8FAFC" font-family="'IBM Plex Serif', Georgia, serif" font-weight="700" font-size="14.5" letter-spacing="0.03em">PRESENCIA</text>
+                <text class="svg-font-a" x="52" y="38" fill="#38BDF8" font-family="'IBM Plex Serif', Georgia, serif" font-weight="600" font-size="12.5" letter-spacing="0.07em">CORPORATIVA</text>
+                <defs>
+                  <linearGradient id="gradAL" x1="12" y1="12" x2="32" y2="38" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2563EB"/>
+                    <stop offset="1" stop-color="#38BDF8"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="caption" style="color:#94a3b8;">Versión Principal (#0B1120)</span>
+            </div>
+            <div class="logo-stage" style="background:#F8FAFC;">
+              <svg width="242" height="50" viewBox="0 0 242 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="5" width="40" height="40" rx="11" fill="#0B1120"/>
+                <path d="M22 12L32 16.5V24.5C32 30.8 27.6 36.1 22 37.8C16.4 36.1 12 30.8 12 24.5V16.5L22 12Z" stroke="#38BDF8" stroke-width="2"/>
+                <path d="M17.5 24.5L20.8 27.8L27 21" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <text class="svg-font-a" x="52" y="23" fill="#0F172A" font-family="'IBM Plex Serif', Georgia, serif" font-weight="700" font-size="14.5" letter-spacing="0.03em">PRESENCIA</text>
+                <text class="svg-font-a" x="52" y="38" fill="#2563EB" font-family="'IBM Plex Serif', Georgia, serif" font-weight="600" font-size="12.5" letter-spacing="0.07em">CORPORATIVA</text>
+              </svg>
+              <span class="caption" style="color:#475569;">Versión Fondo Claro (#F8FAFC)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Comparador Directo sobre #0B1120 (Menos Legales, Más Ejecutivas)</div>
+          <div class="type-specimen">
+            <div class="type-row" style="background:#0B1120;border-color:#2563EB;">
+              <small style="color:#38BDF8;">1. IBM Plex Serif · 700 (Recomendada — Consultoría / Ingeniería)</small>
+              <div style="font-family:'IBM Plex Serif',Georgia,serif;font-weight:700;font-size:19px;color:#F8FAFC;">PRESENCIA CORPORATIVA · Formalidad en 72 horas</div>
+            </div>
+            <div class="type-row" style="background:#0B1120;">
+              <small>2. Lora · 700 (Serif Contemporánea / Refinada)</small>
+              <div style="font-family:'Lora',Georgia,serif;font-weight:700;font-size:19.5px;color:#F8FAFC;">PRESENCIA CORPORATIVA · Formalidad en 72 horas</div>
+            </div>
+            <div class="type-row" style="background:#0B1120;">
+              <small>3. IBM Plex Sans · 700 (Corporativa Sobria / Bancaria sin patines)</small>
+              <div style="font-family:'IBM Plex Sans',sans-serif;font-weight:700;font-size:19px;color:#F8FAFC;">PRESENCIA CORPORATIVA · Formalidad en 72 horas</div>
+            </div>
+            <div class="type-row" style="background:#0B1120;">
+              <small>4. Barlow · 700 (Industrial / Arquitectónica Moderna)</small>
+              <div style="font-family:'Barlow',sans-serif;font-weight:700;font-size:20px;letter-spacing:0.01em;color:#F8FAFC;">PRESENCIA CORPORATIVA · Formalidad en 72 horas</div>
+            </div>
+            <div class="type-row" style="background:#0B1120;">
+              <small>5. Libre Baskerville · 700 (Referencia anterior más legal)</small>
+              <div style="font-family:'Libre Baskerville',Georgia,serif;font-weight:700;font-size:18px;color:#94a3b8;">PRESENCIA CORPORATIVA · Formalidad en 72 horas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="card-title">Paleta Oficial Propuesta A (Misma Paleta Obsidiana &amp; Azul Eléctrico)</div>
+        <div class="swatches">
+          <div class="swatch"><div class="swatch-color" style="background:#0B1120;"></div><div class="swatch-info"><strong>#0B1120</strong><span>Fondo Obsidiana</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#111827;"></div><div class="swatch-info"><strong>#111827</strong><span>Superficie Cards</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#2563EB;"></div><div class="swatch-info"><strong>#2563EB</strong><span>Azul Eléctrico</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#38BDF8;"></div><div class="swatch-info"><strong>#38BDF8</strong><span>Acento Cian</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#10B981;"></div><div class="swatch-info"><strong>#10B981</strong><span>Verificado PASS</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#EF4444;"></div><div class="swatch-info"><strong>#EF4444</strong><span>Alerta @gmail</span></div></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="card-title">Simulación de Fotogramas Remotion 9:16 (Cambia con el selector de arriba)</div>
+        <div class="frames-wrap">
+          <div class="phone-frame-box">
+            <span class="phone-label">Escena 0:01 · Hook Dolor</span>
+            <div class="remotion-916" style="background:radial-gradient(circle at top,#1c1220 0%,#0B1120 60%);">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#94a3b8;text-align:center;">BANDEJA DE ENTRADA · COMPRAS</div>
+              <div>
+                <div class="email-alert-card" style="border-color:rgba(239,68,68,0.45);">
+                  <div style="font-size:11px;color:#fca5a5;font-family:'IBM Plex Mono',monospace;margin-bottom:6px;">DE: constructora.lopez2015@gmail.com</div>
+                  <div class="dynamic-font-a" style="font-size:14.5px;font-weight:700;margin-bottom:6px;">Cotización Nave Industrial</div>
+                  <div style="font-size:20px;font-weight:700;color:#f8fafc;font-family:'IBM Plex Mono',monospace;">$480,000 MXN</div>
+                </div>
+                <div style="text-align:center;margin-top:16px;">
+                  <div class="stamp-red dynamic-font-a" style="font-size:16.5px;">¿LE DARÍAS EL ANTICIPO?</div>
+                </div>
+              </div>
+              <div style="text-align:center;font-size:12px;color:#94a3b8;font-family:'IBM Plex Sans',sans-serif;">Sin dominio propio · Sin sitio web · Riesgo de Spam</div>
+            </div>
+          </div>
+
+          <div class="phone-frame-box">
+            <span class="phone-label">Escena 0:12 · Solución 72 HRS</span>
+            <div class="remotion-916" style="background:radial-gradient(circle at top,#172a57 0%,#0B1120 65%);">
+              <div style="text-align:center;">
+                <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#38BDF8;letter-spacing:0.12em;">FORMALIDAD EMPRESARIAL</div>
+                <div class="dynamic-font-a" style="font-weight:700;font-size:35px;color:#ffffff;margin-top:6px;">72 HORAS</div>
+              </div>
+              <div class="email-alert-card" style="border-color:rgba(56,189,248,0.4);background:rgba(17,24,39,0.88);">
+                <div style="font-size:10px;color:#38BDF8;font-family:'IBM Plex Mono',monospace;margin-bottom:4px;">CORREO CORPORATIVO BLINDADO</div>
+                <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#ffffff;margin-bottom:10px;">cotizaciones@lopezindustrial.com.mx</div>
+                <div class="pill-row">
+                  <span class="pill-green" style="font-family:'IBM Plex Mono',monospace;">SPF ✓</span>
+                  <span class="pill-green" style="font-family:'IBM Plex Mono',monospace;">DKIM ✓</span>
+                  <span class="pill-green" style="font-family:'IBM Plex Mono',monospace;">DMARC ✓</span>
+                </div>
+              </div>
+              <div style="text-align:center;">
+                <div class="dynamic-font-a" style="font-weight:700;font-size:14px;color:#ffffff;">Web · Maps · WhatsApp · Dossier PDF</div>
+                <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#38BDF8;margin-top:6px;">presenciacorporativa.com.mx</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Firma HTML Corporativa (Tipografía Formal Georgia / Serif Nativa)</div>
+        <div class="sig-preview">
+          <table cellpadding="0" cellspacing="0" border="0" style="font-family:Georgia,'Times New Roman',serif;color:#0f172a;">
+            <tr>
+              <td style="padding-right:16px;border-right:3px solid #2563EB;vertical-align:middle;">
+                <div style="width:46px;height:46px;border-radius:10px;background:#0B1120;color:#38BDF8;font-weight:700;font-size:18px;line-height:46px;text-align:center;">PC</div>
+              </td>
+              <td style="padding-left:16px;vertical-align:middle;">
+                <div style="font-size:16px;font-weight:700;color:#0F172A;">Ing. Alejandro Morales</div>
+                <div style="font-family:Arial,sans-serif;font-size:12px;font-weight:600;color:#2563EB;margin-top:2px;margin-bottom:6px;">Dirección Comercial · Presencia Corporativa</div>
+                <div style="font-family:Arial,sans-serif;font-size:12px;color:#475569;">Tel/WhatsApp: 722 000 0000 · hola@presenciacorporativa.com.mx</div>
+                <div style="font-family:Arial,sans-serif;font-size:12px;color:#0F172A;font-weight:700;margin-top:2px;">www.presenciacorporativa.com.mx</div>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROPUESTA A ==================== -->
+    <section id="prop-a" class="proposal-section">
+      <div class="proposal-header">
+        <div>
+          <span class="tag">Recomendada para Video Remotion Tech B2B</span>
+          <h2 style="font-family:'Plus Jakarta Sans',sans-serif;">Propuesta A — Obsidiana &amp; Azul Eléctrico</h2>
+          <p>Estética moderna estilo Stripe / Linear / Apple Keynote. Transmite precisión técnica, velocidad de entrega en 72 horas y modernidad sin caer en lo informal.</p>
+        </div>
+        <div class="meta-box">
+          <div><span class="label">Tono visual</span><strong>Tech Corporativo Moderno</strong></div>
+          <div><span class="label">Tipografía títulos</span><strong>Plus Jakarta Sans (800)</strong></div>
+          <div><span class="label">Monoespaciada</span><strong>JetBrains Mono</strong></div>
+          <div><span class="label">Ideal en Remotion</span><strong>Glassmorphism + Halos</strong></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Logotipo Vectorial (Fondo Oscuro y Claro)</div>
+          <div class="logo-pair">
+            <div class="logo-stage" style="background:#0B1120;">
+              <svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="4" width="40" height="40" rx="11" fill="#111827" stroke="#2563EB" stroke-width="2"/>
+                <path d="M22 11L32 15.5V23.5C32 29.8 27.6 35.1 22 36.8C16.4 35.1 12 29.8 12 23.5V15.5L22 11Z" fill="url(#gradA)" fill-opacity="0.18" stroke="#38BDF8" stroke-width="2"/>
+                <path d="M17.5 23.5L20.8 26.8L27 20" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="52" y="22" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5" letter-spacing="-0.02em">PRESENCIA</text>
+                <text x="52" y="37" fill="#38BDF8" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12.5" letter-spacing="0.06em">CORPORATIVA</text>
+                <defs>
+                  <linearGradient id="gradA" x1="12" y1="11" x2="32" y2="37" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2563EB"/>
+                    <stop offset="1" stop-color="#38BDF8"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="caption" style="color:#94a3b8;">Versión Principal (#0B1120)</span>
+            </div>
+            <div class="logo-stage" style="background:#F8FAFC;">
+              <svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="4" width="40" height="40" rx="11" fill="#0B1120"/>
+                <path d="M22 11L32 15.5V23.5C32 29.8 27.6 35.1 22 36.8C16.4 35.1 12 29.8 12 23.5V15.5L22 11Z" stroke="#38BDF8" stroke-width="2"/>
+                <path d="M17.5 23.5L20.8 26.8L27 20" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="52" y="22" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5" letter-spacing="-0.02em">PRESENCIA</text>
+                <text x="52" y="37" fill="#2563EB" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12.5" letter-spacing="0.06em">CORPORATIVA</text>
+              </svg>
+              <span class="caption" style="color:#475569;">Versión Fondo Claro (#F8FAFC)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Tipografía &amp; Jerarquía</div>
+          <div class="type-specimen">
+            <div class="type-row">
+              <small>Plus Jakarta Sans · ExtraBold 800 (Titulares Video y Web)</small>
+              <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:22px;letter-spacing:-0.02em;">Tu empresa formal en 72 horas</div>
+            </div>
+            <div class="type-row">
+              <small>JetBrains Mono · Bold 700 (Correos, DNS, Contador)</small>
+              <div style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:15px;color:#38BDF8;">cotizaciones@lopezindustrial.com.mx · 72:00:00</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="card-title">Paleta Oficial Propuesta A</div>
+        <div class="swatches">
+          <div class="swatch"><div class="swatch-color" style="background:#0B1120;"></div><div class="swatch-info"><strong>#0B1120</strong><span>Fondo Obsidiana</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#111827;"></div><div class="swatch-info"><strong>#111827</strong><span>Superficie Cards</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#2563EB;"></div><div class="swatch-info"><strong>#2563EB</strong><span>Azul Eléctrico</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#38BDF8;"></div><div class="swatch-info"><strong>#38BDF8</strong><span>Acento Cian</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#10B981;"></div><div class="swatch-info"><strong>#10B981</strong><span>Verificado PASS</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#EF4444;"></div><div class="swatch-info"><strong>#EF4444</strong><span>Alerta @gmail</span></div></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="card-title">Simulación de Fotogramas Remotion 9:16 (Ejemplo 1 · PyMEs B2B)</div>
+        <div class="frames-wrap">
+          <div class="phone-frame-box">
+            <span class="phone-label">Escena 0:01 · Hook Dolor</span>
+            <div class="remotion-916" style="background:radial-gradient(circle at top,#1c1220 0%,#0B1120 60%);">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#94a3b8;text-align:center;">BANDEJA DE ENTRADA · COMPRAS</div>
+              <div>
+                <div class="email-alert-card" style="border-color:rgba(239,68,68,0.45);">
+                  <div style="font-size:11px;color:#fca5a5;font-family:'JetBrains Mono',monospace;margin-bottom:6px;">DE: constructora.lopez2015@gmail.com</div>
+                  <div style="font-size:14px;font-weight:700;margin-bottom:6px;">Cotización Nave Industrial</div>
+                  <div style="font-size:20px;font-weight:800;color:#f8fafc;font-family:'Plus Jakarta Sans',sans-serif;">$480,000 MXN</div>
+                </div>
+                <div style="text-align:center;margin-top:16px;">
+                  <div class="stamp-red">¿LE DARÍAS EL ANTICIPO?</div>
+                </div>
+              </div>
+              <div style="text-align:center;font-size:12px;color:#94a3b8;">Sin dominio propio · Sin sitio web · Riesgo de Spam</div>
+            </div>
+          </div>
+
+          <div class="phone-frame-box">
+            <span class="phone-label">Escena 0:12 · Solución 72 HRS</span>
+            <div class="remotion-916" style="background:radial-gradient(circle at top,#172a57 0%,#0B1120 65%);">
+              <div style="text-align:center;">
+                <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#38BDF8;letter-spacing:0.12em;">FORMALIZACIÓN COMPLETA</div>
+                <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:40px;letter-spacing:-0.03em;color:#ffffff;margin-top:4px;">72:00 HRS</div>
+              </div>
+              <div class="email-alert-card" style="border-color:rgba(56,189,248,0.4);background:rgba(17,24,39,0.88);">
+                <div style="font-size:10px;color:#38BDF8;font-family:'JetBrains Mono',monospace;margin-bottom:4px;">CORREO CORPORATIVO BLINDADO</div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:12.5px;font-weight:700;color:#ffffff;margin-bottom:10px;">cotizaciones@lopezindustrial.com.mx</div>
+                <div class="pill-row">
+                  <span class="pill-green">SPF ✓</span>
+                  <span class="pill-green">DKIM ✓</span>
+                  <span class="pill-green">DMARC ✓</span>
+                </div>
+              </div>
+              <div style="text-align:center;">
+                <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;color:#ffffff;">Web + Maps + WhatsApp + PDF</div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#38BDF8;margin-top:6px;">presenciacorporativa.com.mx</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Firma HTML Corporativa (Ejemplo en Correo Real)</div>
+        <div class="sig-preview">
+          <table cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,sans-serif;color:#0f172a;">
+            <tr>
+              <td style="padding-right:16px;border-right:3px solid #2563EB;vertical-align:middle;">
+                <div style="width:46px;height:46px;border-radius:10px;background:#0B1120;color:#38BDF8;font-weight:800;font-size:18px;line-height:46px;text-align:center;">PC</div>
+              </td>
+              <td style="padding-left:16px;vertical-align:middle;">
+                <div style="font-size:15px;font-weight:700;color:#0F172A;">Ing. Alejandro Morales</div>
+                <div style="font-size:12px;font-weight:600;color:#2563EB;margin-bottom:6px;">Dirección Comercial · Presencia Corporativa</div>
+                <div style="font-size:12px;color:#475569;">Tel/WhatsApp: 722 000 0000 · hola@presenciacorporativa.com.mx</div>
+                <div style="font-size:12px;color:#0F172A;font-weight:600;margin-top:2px;">www.presenciacorporativa.com.mx</div>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROPUESTA B ==================== -->
+    <section id="prop-b" class="proposal-section">
+      <div class="proposal-header">
+        <div>
+          <span class="tag" style="background:rgba(212,175,55,0.14);color:#FDE68A;">Alto Ticket · Industrial y Despachos</span>
+          <h2 style="font-family:'Sora',sans-serif;">Propuesta B — Grafito &amp; Oro Ejecutivo</h2>
+          <p>Estética de firma consultora e ingeniería industrial. Transmite prestigio, solidez patrimonial y seriedad absoluta para constructoras, manufactureras y despachos.</p>
+        </div>
+        <div class="meta-box">
+          <div><span class="label">Tono visual</span><strong>Ejecutivo / Alto Ticket</strong></div>
+          <div><span class="label">Tipografía títulos</span><strong>Sora (700 / 800)</strong></div>
+          <div><span class="label">Monoespaciada</span><strong>IBM Plex Mono</strong></div>
+          <div><span class="label">Ideal en Remotion</span><strong>Líneas doradas + Contraste</strong></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Logotipo Vectorial (Fondo Oscuro y Claro)</div>
+          <div class="logo-pair">
+            <div class="logo-stage" style="background:#090A0D;">
+              <svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="14,5 32,5 41,14 41,34 32,43 14,43 5,34 5,14" fill="#14161C" stroke="#D4AF37" stroke-width="2"/>
+                <text x="13" y="29" fill="#FDE68A" font-family="Sora, sans-serif" font-weight="700" font-size="14">PC</text>
+                <text x="52" y="22" fill="#F9FAFB" font-family="Sora, sans-serif" font-weight="700" font-size="14" letter-spacing="0.03em">PRESENCIA</text>
+                <text x="52" y="37" fill="#D4AF37" font-family="Sora, sans-serif" font-weight="600" font-size="11.5" letter-spacing="0.12em">CORPORATIVA</text>
+              </svg>
+              <span class="caption" style="color:#9CA3AF;">Versión Principal (#090A0D)</span>
+            </div>
+            <div class="logo-stage" style="background:#F9FAFB;">
+              <svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="14,5 32,5 41,14 41,34 32,43 14,43 5,34 5,14" fill="#090A0D" stroke="#D4AF37" stroke-width="2"/>
+                <text x="13" y="29" fill="#D4AF37" font-family="Sora, sans-serif" font-weight="700" font-size="14">PC</text>
+                <text x="52" y="22" fill="#090A0D" font-family="Sora, sans-serif" font-weight="700" font-size="14" letter-spacing="0.03em">PRESENCIA</text>
+                <text x="52" y="37" fill="#9A7B16" font-family="Sora, sans-serif" font-weight="600" font-size="11.5" letter-spacing="0.12em">CORPORATIVA</text>
+              </svg>
+              <span class="caption" style="color:#4B5563;">Versión Fondo Claro (#F9FAFB)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Tipografía &amp; Jerarquía</div>
+          <div class="type-specimen">
+            <div class="type-row">
+              <small>Sora · Bold 700 (Titulares Sobrios)</small>
+              <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:21px;letter-spacing:-0.01em;">Infraestructura digital de nivel empresarial</div>
+            </div>
+            <div class="type-row">
+              <small>IBM Plex Mono · SemiBold 600</small>
+              <div style="font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:14.5px;color:#D4AF37;">direccion@grupoindustrialvalle.com.mx · 72 HRS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="card-title">Paleta Oficial Propuesta B</div>
+        <div class="swatches">
+          <div class="swatch"><div class="swatch-color" style="background:#090A0D;"></div><div class="swatch-info"><strong>#090A0D</strong><span>Grafito Profundo</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#14161C;"></div><div class="swatch-info"><strong>#14161C</strong><span>Panel Ejecutivo</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#D4AF37;"></div><div class="swatch-info"><strong>#D4AF37</strong><span>Oro Sobrio</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#FDE68A;"></div><div class="swatch-info"><strong>#FDE68A</strong><span>Brillo Champán</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#22C55E;"></div><div class="swatch-info"><strong>#22C55E</strong><span>Verificado PASS</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#DC2626;"></div><div class="swatch-info"><strong>#DC2626</strong><span>Alerta @gmail</span></div></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="card-title">Simulación de Fotogramas Remotion 9:16 (Ejemplo 1 · PyMEs B2B)</div>
+        <div class="frames-wrap">
+          <div class="phone-frame-box">
+            <span class="phone-label">Escena 0:01 · Hook Dolor</span>
+            <div class="remotion-916" style="background:linear-gradient(180deg,#150b0d 0%,#090A0D 65%);border-color:#3a2727;">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#9CA3AF;text-align:center;">REVISIÓN DE PROVEEDOR</div>
+              <div>
+                <div class="email-alert-card" style="border-color:rgba(220,38,38,0.5);background:#14161C;">
+                  <div style="font-size:11px;color:#f87171;font-family:'IBM Plex Mono',monospace;margin-bottom:6px;">DE: constructora.lopez2015@gmail.com</div>
+                  <div style="font-size:14px;font-weight:700;margin-bottom:6px;">Propuesta Obra Civil</div>
+                  <div style="font-size:20px;font-weight:700;color:#F9FAFB;font-family:'Sora',sans-serif;">$480,000 MXN</div>
+                </div>
+                <div style="text-align:center;margin-top:16px;">
+                  <div class="stamp-red" style="border-color:#DC2626;color:#DC2626;">¿LE DARÍAS EL ANTICIPO?</div>
+                </div>
+              </div>
+              <div style="text-align:center;font-size:12px;color:#9CA3AF;">Imagen informal = contratos perdidos</div>
+            </div>
+          </div>
+
+          <div class="phone-frame-box">
+            <span class="phone-label">Escena 0:12 · Solución 72 HRS</span>
+            <div class="remotion-916" style="background:radial-gradient(circle at top,#262011 0%,#090A0D 65%);border-color:#4b3f1d;">
+              <div style="text-align:center;">
+                <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#D4AF37;letter-spacing:0.14em;">NIVEL CORPORATIVO</div>
+                <div style="font-family:'Sora',sans-serif;font-weight:800;font-size:38px;color:#FDE68A;margin-top:4px;">72 HRS</div>
+              </div>
+              <div class="email-alert-card" style="border-color:rgba(212,175,55,0.45);background:#14161C;">
+                <div style="font-size:10px;color:#D4AF37;font-family:'IBM Plex Mono',monospace;margin-bottom:4px;">CORREO EMPRESARIAL VERIFICADO</div>
+                <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#ffffff;margin-bottom:10px;">cotizaciones@lopezindustrial.com.mx</div>
+                <div class="pill-row">
+                  <span class="pill-green">SPF ✓</span>
+                  <span class="pill-green">DKIM ✓</span>
+                  <span class="pill-green">DMARC ✓</span>
+                </div>
+              </div>
+              <div style="text-align:center;">
+                <div style="font-family:'Sora',sans-serif;font-weight:600;font-size:13.5px;color:#F9FAFB;">Un solo pago anual · Llave en mano</div>
+                <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#D4AF37;margin-top:6px;">presenciacorporativa.com.mx</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Firma HTML Corporativa (Ejemplo en Correo Real)</div>
+        <div class="sig-preview">
+          <table cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,sans-serif;color:#111827;">
+            <tr>
+              <td style="padding-right:16px;border-right:3px solid #D4AF37;vertical-align:middle;">
+                <div style="width:46px;height:46px;background:#090A0D;border:2px solid #D4AF37;color:#FDE68A;font-weight:700;font-size:17px;line-height:42px;text-align:center;">PC</div>
+              </td>
+              <td style="padding-left:16px;vertical-align:middle;">
+                <div style="font-size:15px;font-weight:700;color:#090A0D;">Ing. Alejandro Morales</div>
+                <div style="font-size:12px;font-weight:600;color:#9A7B16;margin-bottom:6px;">Socio Director · Presencia Corporativa</div>
+                <div style="font-size:12px;color:#4B5563;">Tel/WhatsApp: 722 000 0000 · hola@presenciacorporativa.com.mx</div>
+                <div style="font-size:12px;color:#090A0D;font-weight:600;margin-top:2px;">www.presenciacorporativa.com.mx</div>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROPUESTA C ==================== -->
+    <section id="prop-c" class="proposal-section">
+      <div class="proposal-header">
+        <div>
+          <span class="tag" style="background:rgba(29,78,216,0.2);color:#93c5fd;">Claridad Institucional · Ideal Web y PDF</span>
+          <h2 style="font-family:'Manrope',sans-serif;">Propuesta C — Blanco Editorial &amp; Azul Marino</h2>
+          <p>Estética estilo McKinsey / banca corporativa / Apple claro. En video arranca oscuro con el problema y explota a blanco editorial nítido cuando llega la solución.</p>
+        </div>
+        <div class="meta-box">
+          <div><span class="label">Tono visual</span><strong>Institucional / Bancario</strong></div>
+          <div><span class="label">Tipografía títulos</span><strong>Manrope (800)</strong></div>
+          <div><span class="label">Monoespaciada</span><strong>JetBrains Mono</strong></div>
+          <div><span class="label">Ideal en Remotion</span><strong>Contraste Oscuro → Blanco</strong></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Logotipo Vectorial (Fondo Claro y Oscuro)</div>
+          <div class="logo-pair">
+            <div class="logo-stage" style="background:#F8FAFC;">
+              <svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="23" cy="24" r="19" fill="#0F172A"/>
+                <path d="M16 24.5L21 29.5L31 19" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="36" cy="12" r="5" fill="#059669" stroke="#F8FAFC" stroke-width="2"/>
+                <text x="50" y="22" fill="#0F172A" font-family="Manrope, sans-serif" font-weight="800" font-size="14.5">PRESENCIA</text>
+                <text x="50" y="37" fill="#1D4ED8" font-family="Manrope, sans-serif" font-weight="700" font-size="12.5" letter-spacing="0.04em">CORPORATIVA</text>
+              </svg>
+              <span class="caption" style="color:#475569;">Versión Principal (#F8FAFC)</span>
+            </div>
+            <div class="logo-stage" style="background:#0F172A;">
+              <svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="23" cy="24" r="19" fill="#1D4ED8"/>
+                <path d="M16 24.5L21 29.5L31 19" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="36" cy="12" r="5" fill="#10B981" stroke="#0F172A" stroke-width="2"/>
+                <text x="50" y="22" fill="#FFFFFF" font-family="Manrope, sans-serif" font-weight="800" font-size="14.5">PRESENCIA</text>
+                <text x="50" y="37" fill="#93C5FD" font-family="Manrope, sans-serif" font-weight="700" font-size="12.5" letter-spacing="0.04em">CORPORATIVA</text>
+              </svg>
+              <span class="caption" style="color:#94A3B8;">Versión Invertida (#0F172A)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Tipografía &amp; Jerarquía</div>
+          <div class="type-specimen">
+            <div class="type-row">
+              <small>Manrope · ExtraBold 800 (Titulares Institucionales)</small>
+              <div style="font-family:'Manrope',sans-serif;font-weight:800;font-size:21px;">Credibilidad inmediata ante tus clientes</div>
+            </div>
+            <div class="type-row">
+              <small>JetBrains Mono · Bold 700</small>
+              <div style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:14.5px;color:#93C5FD;">ventas@lopezindustrial.com.mx · SPF PASS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="card-title">Paleta Oficial Propuesta C</div>
+        <div class="swatches">
+          <div class="swatch"><div class="swatch-color" style="background:#F8FAFC;"></div><div class="swatch-info"><strong>#F8FAFC</strong><span>Blanco Editorial</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#0F172A;"></div><div class="swatch-info"><strong>#0F172A</strong><span>Azul Marino</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#1D4ED8;"></div><div class="swatch-info"><strong>#1D4ED8</strong><span>Azul Institucional</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#059669;"></div><div class="swatch-info"><strong>#059669</strong><span>Verde Verificado</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="background:#DC2626;"></div><div class="swatch-info"><strong>#DC2626</strong><span>Alerta @gmail</span></div></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="card-title">Simulación de Fotogramas Remotion 9:16 (Contraste Oscuro → Blanco Editorial)</div>
+        <div class="frames-wrap">
+          <div class="phone-frame-box">
+            <span class="phone-label">Escena 0:01 · Hook Oscuro</span>
+            <div class="remotion-916" style="background:#0F172A;">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#94A3B8;text-align:center;">CORREO RECIBIDO</div>
+              <div>
+                <div class="email-alert-card" style="border-color:rgba(220,38,38,0.5);">
+                  <div style="font-size:11px;color:#fca5a5;font-family:'JetBrains Mono',monospace;margin-bottom:6px;">DE: constructora.lopez2015@gmail.com</div>
+                  <div style="font-size:14px;font-weight:700;margin-bottom:6px;">Cotización Nave Industrial</div>
+                  <div style="font-size:20px;font-weight:800;color:#ffffff;font-family:'Manrope',sans-serif;">$480,000 MXN</div>
+                </div>
+                <div style="text-align:center;margin-top:16px;">
+                  <div class="stamp-red">¿LE DARÍAS EL ANTICIPO?</div>
+                </div>
+              </div>
+              <div style="text-align:center;font-size:12px;color:#94A3B8;">El cliente duda antes de abrir tu PDF</div>
+            </div>
+          </div>
+
+          <div class="phone-frame-box">
+            <span class="phone-label">Escena 0:12 · Solución Editorial</span>
+            <div class="remotion-916" style="background:#F8FAFC;color:#0F172A;border-color:#cbd5e1;">
+              <div style="text-align:center;">
+                <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#1D4ED8;letter-spacing:0.12em;font-weight:700;">SOLUCIÓN EN</div>
+                <div style="font-family:'Manrope',sans-serif;font-weight:800;font-size:40px;color:#0F172A;margin-top:2px;">72 HRS</div>
+              </div>
+              <div style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:14px;box-shadow:0 10px 25px rgba(15,23,42,0.08);">
+                <div style="font-size:10px;color:#1D4ED8;font-family:'JetBrains Mono',monospace;font-weight:700;margin-bottom:4px;">CORREO OFICIAL</div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:#0F172A;margin-bottom:10px;">cotizaciones@lopezindustrial.com.mx</div>
+                <div class="pill-row">
+                  <span class="pill-green-light">SPF ✓</span>
+                  <span class="pill-green-light">DKIM ✓</span>
+                  <span class="pill-green-light">DMARC ✓</span>
+                </div>
+              </div>
+              <div style="text-align:center;">
+                <div style="font-family:'Manrope',sans-serif;font-weight:800;font-size:14px;color:#0F172A;">Web + Maps + WhatsApp + PDF</div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#1D4ED8;font-weight:700;margin-top:6px;">presenciacorporativa.com.mx</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Firma HTML Corporativa (Ejemplo en Correo Real)</div>
+        <div class="sig-preview">
+          <table cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,sans-serif;color:#0F172A;">
+            <tr>
+              <td style="padding-right:16px;border-right:3px solid #1D4ED8;vertical-align:middle;">
+                <div style="width:46px;height:46px;border-radius:50%;background:#0F172A;color:#FFFFFF;font-weight:800;font-size:17px;line-height:46px;text-align:center;">PC</div>
+              </td>
+              <td style="padding-left:16px;vertical-align:middle;">
+                <div style="font-size:15px;font-weight:700;color:#0F172A;">Ing. Alejandro Morales</div>
+                <div style="font-size:12px;font-weight:600;color:#1D4ED8;margin-bottom:6px;">Dirección Comercial · Presencia Corporativa</div>
+                <div style="font-size:12px;color:#475569;">Tel/WhatsApp: 722 000 0000 · hola@presenciacorporativa.com.mx</div>
+                <div style="font-size:12px;color:#0F172A;font-weight:600;margin-top:2px;">www.presenciacorporativa.com.mx</div>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function showTab(id, btn) {
+      document.querySelectorAll('.proposal-section').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    function setFontA(fontFamily, label, btn) {
+      document.querySelectorAll('.font-btn').forEach(el => el.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('active-font-name').textContent = label;
+      document.querySelectorAll('.dynamic-font-a').forEach(el => {
+        el.style.fontFamily = fontFamily;
+      });
+      document.querySelectorAll('.svg-font-a').forEach(el => {
+        el.setAttribute('font-family', fontFamily);
+      });
+    }
+  </script>
+</body>
+</html>
