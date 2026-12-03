@@ -9,16 +9,16 @@ const SITE_CONFIG = {
   showPrices: false,
   plans: {
     plan1: {
-      price: "$6,500 MXN/año",
-      note: "Pago anual único · 5 correos corporativos",
+      price: "$6,500 MXN + IVA",
+      note: "Año 1 · 5 correos · Renovación Año 2+: $4,500 + IVA",
     },
     plan2: {
-      price: "$9,500 MXN/año",
-      note: "Pago anual único · El más elegido B2B",
+      price: "$9,500 MXN + IVA",
+      note: "Año 1 · 10 correos · Renovación Año 2+: $6,500 + IVA",
     },
     plan3: {
-      price: "$12,500 MXN/año",
-      note: "Pago anual único · Hasta 15 buzones",
+      price: "$12,500 MXN + IVA",
+      note: "Año 1 · 15 correos · Renovación Año 2+: $8,500 + IVA",
     },
   },
 };
