@@ -6,3 +6,7 @@ WhatsApp Unknown*/
 .DS_Store
 Thumbs.db
 *.log
+
+# Internal business documents and markdown notes
+documentos_negocio/
+*.md

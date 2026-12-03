@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aviso de Privacidad | Presencia Corporativa</title>
+  <meta
+    name="description"
+    content="Aviso de Privacidad Integral de Presencia Corporativa conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (México)."
+  />
+  <meta name="robots" content="index, follow" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("pc-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? "dark" : "light");
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    .privacy-section {
+      padding: 72px 0 96px;
+    }
+
+    .privacy-container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .privacy-header {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 36px;
+    }
+
+    .privacy-header h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(30px, 4vw, 42px);
+      line-height: 1.15;
+      margin: 10px 0 12px;
+    }
+
+    .privacy-meta {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .privacy-body {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .privacy-block h2 {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .privacy-block p,
+    .privacy-block li {
+      font-size: 15.5px;
+      line-height: 1.7;
+      color: var(--ink-muted);
+    }
+
+    .privacy-block ul {
+      margin-top: 8px;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .privacy-note {
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background-color: var(--surface);
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .privacy-back {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .privacy-back:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand-lockup" aria-label="Presencia Corporativa inicio">
+        <svg width="38" height="38" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <rect x="8" y="8" width="104" height="104" rx="24" fill="#0B1120" stroke="#2563EB" stroke-width="3.5" />
+          <path d="M60 25L88 37.5V59C88 76.2 75.8 90.8 60 95.5C44.2 90.8 32 76.2 32 59V37.5L60 25Z" fill="#2563EB" fill-opacity="0.16" stroke="#38BDF8" stroke-width="4" stroke-linejoin="round" />
+          <path d="M47 59.5L56.5 69L74.5 50.5" stroke="#10B981" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">PRESENCIA</span>
+          <span class="brand-sub">CORPORATIVA</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="./index.html#propuesta">Propuesta</a>
+        <a href="./index.html#paquetes">Paquetes</a>
+        <a href="./index.html#faq">Preguntas</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Cambiar a modo oscuro"
+          aria-pressed="false"
+          title="Cambiar tema"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <a href="./index.html#muestra" class="btn btn-primary btn-sm">Solicitar muestra</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Abrir menú"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="./index.html#propuesta">Propuesta</a>
+      <a href="./index.html#paquetes">Paquetes</a>
+      <a href="./index.html#faq">Preguntas</a>
+      <a href="./index.html#muestra" class="btn btn-primary">Solicitar muestra gratis</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="privacy-section">
+      <div class="container privacy-container">
+        <header class="privacy-header">
+          <div class="eyebrow">LFPDPPP · PROTECCIÓN DE DATOS PERSONALES</div>
+          <h1>Aviso de Privacidad Integral</h1>
+          <p class="privacy-meta">Última actualización: diciembre de 2026 · presenciacorporativa.com.mx</p>
+        </header>
+
+        <div class="privacy-body">
+          <article class="privacy-block">
+            <h2>1. Identidad y domicilio del responsable</h2>
+            <p>
+              <strong>[NOMBRE COMPLETO DEL RESPONSABLE O RAZÓN SOCIAL]</strong>, operando comercialmente bajo el nombre de <strong>Presencia Corporativa</strong>, con domicilio en <strong>[CIUDAD / DOMICILIO FISCAL, ESTADO DE MÉXICO]</strong> y correo electrónico de contacto <code>hola@presenciacorporativa.com.mx</code>, es responsable del uso y protección de los datos personales que nos proporciones, conforme a lo dispuesto por la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).
+            </p>
+          </article>
+
+          <article class="privacy-block">
+            <h2>2. Datos personales que recabamos</h2>
+            <p>Para atender solicitudes de muestra gratuita, cotizaciones e implementación de servicios digitales recabamos exclusivamente datos de identificación, contacto y operación comercial:</p>
+            <ul>
+              <li>Nombre completo y puesto o cargo del contacto autorizado.</li>
+              <li>Nombre comercial, razón social, giro y zona geográfica de la empresa.</li>
+              <li>Teléfono fijo, número de WhatsApp y correo electrónico de contacto.</li>
+              <li>Información necesaria para ejecutar el servicio contratado: lista de nombres para cuentas de correo corporativo, logotipo, descripción de servicios, fotografías comerciales y datos fiscales para emisión de comprobantes o facturas CFDI.</li>
+            </ul>
+            <p style="margin-top: 8px;">No recabamos datos personales sensibles.</p>
+          </article>
+
+          <article class="privacy-block">
+            <h2>3. Finalidades del tratamiento</h2>
+            <p><strong>Finalidades primarias (necesarias para el servicio):</strong></p>
+            <ul>
+              <li>Preparar y enviar la muestra visual personalizada solicitada por WhatsApp o correo.</li>
+              <li>Elaborar cotizaciones, contratos simples, recibos o comprobantes fiscales digitales (CFDI).</li>
+              <li>Registrar dominios, configurar DNS/SSL, aprovisionar cuentas de correo corporativo, publicar sitios web estáticos, optimizar fichas de Google Business Profile y brindar soporte técnico anual.</li>
+              <li>Enviar avisos operativos sobre verificaciones de seguridad y vencimiento o renovación anual del servicio.</li>
+            </ul>
+            <p style="margin-top: 10px;"><strong>Finalidades secundarias (opcionales):</strong></p>
+            <ul>
+              <li>Solicitar reseñas de satisfacción o enviar actualizaciones de mejoras del servicio. Si no deseas que tus datos se utilicen para estas finalidades secundarias, puedes manifestarlo en cualquier momento escribiendo a <code>hola@presenciacorporativa.com.mx</code>.</li>
+            </ul>
+          </article>
+
+          <article class="privacy-block">
+            <h2>4. Transferencia de datos a terceros</h2>
+            <p>
+              Tus datos personales no se venden ni se comparten con fines publicitarios. Únicamente se registran o configuran en los proveedores tecnológicos estrictamente indispensables para prestar el servicio contratado (tales como registradores de dominios como Akky o Porkbun, infraestructura DNS/web en Cloudflare y plataformas de correo corporativo como Zoho Mail, Google Workspace o Microsoft 365), o cuando exista requerimiento legal de autoridad competente.
+            </p>
+          </article>
+
+          <article class="privacy-block">
+            <h2>5. Derechos ARCO y revocación del consentimiento</h2>
+            <p>
+              Tienes derecho a conocer qué datos personales tenemos de ti, para qué los utilizamos y las condiciones del uso que les damos (<strong>Acceso</strong>); solicitar la corrección de tu información (<strong>Rectificación</strong>); pedir que la eliminemos de nuestros registros cuando consideres que no está siendo utilizada adecuadamente (<strong>Cancelación</strong>); así como oponerte al uso de tus datos para fines específicos (<strong>Oposición</strong>), o revocar el consentimiento otorgado.
+            </p>
+            <p style="margin-top: 8px;">
+              Para ejercer cualquiera de estos derechos envía una solicitud al correo <code>hola@presenciacorporativa.com.mx</code> indicando tu nombre completo, medio para recibir respuesta, copia simple de identificación o acreditación de representación, y la descripción clara del derecho ARCO que deseas ejercer. Responderemos en un plazo máximo de 20 días hábiles conforme a la ley aplicable.
+            </p>
+          </article>
+
+          <article class="privacy-block">
+            <h2>6. Uso de almacenamiento local (sin cookies publicitarias)</h2>
+            <p>
+              Este sitio web no utiliza cookies de rastreo ni píxeles publicitarios de terceros. Únicamente emplea almacenamiento local del navegador (<code>localStorage</code> bajo la clave <code>pc-theme</code>) para recordar tu preferencia visual entre modo claro y modo oscuro.
+            </p>
+          </article>
+
+          <article class="privacy-block">
+            <h2>7. Cambios al presente Aviso de Privacidad</h2>
+            <p>
+              El presente Aviso de Privacidad puede sufrir modificaciones o actualizaciones derivadas de requerimientos legales o de mejoras en nuestros servicios. Cualquier cambio estará siempre disponible en esta misma dirección: <code>https://presenciacorporativa.com.mx/aviso-de-privacidad.html</code>.
+            </p>
+          </article>
+
+          <div class="privacy-note">
+            <strong>Dudas sobre privacidad o protección de datos:</strong> escríbenos directamente a <code>hola@presenciacorporativa.com.mx</code>.
+          </div>
+
+          <a href="./index.html" class="privacy-back">← Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-title">PRESENCIA CORPORATIVA</span>
+        <p>Formalidad digital llave en mano para empresas en 72 horas.</p>
+      </div>
+
+      <div class="footer-meta">
+        <a href="mailto:hola@presenciacorporativa.com.mx" id="footer-email">hola@presenciacorporativa.com.mx</a>
+        <a href="./aviso-de-privacidad.html">Aviso de privacidad</a>
+        <span>Valle de Toluca y operación remota en México</span>
+        <span>© <span id="current-year">2026</span> presenciacorporativa.com.mx</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const themeToggle = document.getElementById("theme-toggle");
+
+      function applyTheme(theme, persist) {
+        document.documentElement.dataset.theme = theme;
+        if (persist) {
+          try {
+            localStorage.setItem("pc-theme", theme);
+          } catch (_) {
+            /* ignore storage restrictions */
+          }
+        }
+        if (themeToggle) {
+          const isDark = theme === "dark";
+          themeToggle.setAttribute("aria-pressed", String(isDark));
+          themeToggle.setAttribute(
+            "aria-label",
+            isDark ? "Cambiar a modo claro" : "Cambiar a modo oscuro"
+          );
+        }
+      }
+
+      applyTheme(document.documentElement.dataset.theme || "light", false);
+
+      if (themeToggle) {
+        themeToggle.addEventListener("click", () => {
+          const nextTheme =
+            document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+          applyTheme(nextTheme, true);
+        });
+      }
+
+      const yearEl = document.getElementById("current-year");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      const menuToggle = document.getElementById("menu-toggle");
+      const mobileNav = document.getElementById("mobile-nav");
+      if (menuToggle && mobileNav) {
+        menuToggle.addEventListener("click", () => {
+          const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+          menuToggle.setAttribute("aria-expanded", String(!isOpen));
+          mobileNav.hidden = isOpen;
+        });
+        mobileNav.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            menuToggle.setAttribute("aria-expanded", "false");
+            mobileNav.hidden = true;
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
