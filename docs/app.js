@@ -1,9 +1,8 @@
 /**
  * Configuración central de la landing page (GitHub Pages).
- * Actualiza `whatsappNumber` antes de publicar en producción.
  */
 const SITE_CONFIG = {
-  whatsappNumber: "5217220000000",
+  whatsappNumber: "5217227330557",
   email: "hola@presenciacorporativa.com.mx",
   domain: "presenciacorporativa.com.mx",
   showPrices: false,
