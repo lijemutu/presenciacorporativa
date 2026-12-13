@@ -1,0 +1,42 @@
+---
+import type { SiteConfig } from "../types/site";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+---
+
+<section class="py-10 sm:py-12 border-b" style="background-color: var(--bg-surface); border-color: var(--border-subtle);">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 space-y-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+      {site.metrics.map((metric) => (
+        <div class="space-y-1.5">
+          <div class="font-sans-ui text-3xl sm:text-4xl font-bold tracking-tight" style="color: var(--brand-primary);">
+            {metric.value}
+          </div>
+          <div class="text-[15px] font-semibold" style="color: var(--text-main);">
+            {metric.label}
+          </div>
+          {metric.detail && (
+            <div class="text-sm leading-relaxed" style="color: var(--text-muted);">
+              {metric.detail}
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
+
+    {site.trustStrip.length > 0 && (
+      <div class="pt-6 border-t flex flex-wrap items-center gap-x-8 gap-y-2.5" style="border-color: var(--border-subtle);">
+        {site.trustStrip.map((badge) => (
+          <div class="flex items-center gap-2 text-[13px] font-medium" style="color: var(--text-muted);">
+            <span class="w-1.5 h-1.5 rounded-full shrink-0" style="background-color: var(--brand-accent);"></span>
+            <span>{badge}</span>
+          </div>
+        ))}
+      </div>
+    )}
+  </div>
+</section>

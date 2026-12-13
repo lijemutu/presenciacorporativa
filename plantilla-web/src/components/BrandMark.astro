@@ -1,0 +1,55 @@
+---
+import type { SiteConfig } from "../types/site";
+
+interface Props {
+  site: SiteConfig;
+  size?: "sm" | "md" | "lg";
+}
+
+const { site, size = "md" } = Astro.props;
+
+const boxClass =
+  size === "sm"
+    ? "w-8 h-8 text-xs"
+    : size === "lg"
+      ? "w-12 h-12 text-base"
+      : "w-10 h-10 text-sm";
+
+const preset = site.theme.preset;
+---
+
+{preset === "editorial" && (
+  <span
+    class={`inline-flex items-center justify-center shrink-0 font-display font-semibold tracking-wider border ${boxClass}`}
+    style={`border-color: var(--brand-primary); color: var(--brand-primary); background-color: var(--bg-surface); border-radius: 2px;`}
+    aria-hidden="true"
+  >
+    <span class="border border-current/25 w-[82%] h-[82%] flex items-center justify-center">
+      {site.brand.monogram}
+    </span>
+  </span>
+)}
+
+{preset === "clinico" && (
+  <span
+    class={`inline-flex items-center justify-center shrink-0 font-display text-lg tracking-wide text-white ${boxClass}`}
+    style={`background-color: var(--brand-primary); border-radius: 9999px;`}
+    aria-hidden="true"
+  >
+    {site.brand.monogram}
+  </span>
+)}
+
+{preset === "ejecutivo" && (
+  <span
+    class={`inline-flex items-center justify-center shrink-0 font-mono-tech font-semibold tracking-widest text-white relative ${boxClass}`}
+    style={`background-color: var(--bg-inverse); border: 1px solid var(--brand-primary); border-radius: 3px;`}
+    aria-hidden="true"
+  >
+    <span
+      class="absolute top-0 right-0 w-2 h-2"
+      style="background-color: var(--brand-primary);"
+    ></span>
+    {site.brand.monogram}
+  </span>
+)}

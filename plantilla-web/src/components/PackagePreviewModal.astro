@@ -1,0 +1,264 @@
+---
+import type { SiteConfig } from "../types/site";
+import { buildAgencyWhatsAppUrl, generateSignatureHtml, resolveSitePath } from "../lib/siteLoader";
+
+interface Props {
+  site: SiteConfig;
+  basePath: string;
+}
+
+const { site, basePath } = Astro.props;
+const signatureHtml = generateSignatureHtml(site);
+const dossierHref = resolveSitePath(basePath, "dossier", site.siteMode);
+const agencyWaUrl = buildAgencyWhatsAppUrl(
+  `Hola, revisé el paquete completo de la muestra "${site.brand.name}" y quiero implementar dominio, correos, firma HTML y web para mi empresa.`
+);
+---
+
+<div
+  id="package-preview-modal"
+  hidden
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="package-modal-title"
+  class="no-print fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6"
+  style="background-color: rgba(11, 17, 32, 0.72); backdrop-filter: blur(4px); font-family: 'IBM Plex Sans', system-ui, sans-serif;"
+>
+  <div
+    class="w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-lg border shadow-2xl"
+    style="background-color: #FFFFFF; border-color: #E2E8F0; color: #0F172A;"
+  >
+    <div class="px-6 py-4 border-b flex items-center justify-between gap-4 sticky top-0 bg-white z-10" style="border-color: #E2E8F0;">
+      <div>
+        <div class="text-[11px] font-mono uppercase tracking-wider text-blue-600 font-semibold">
+          Entregables reales del Plan 2 · 72 horas
+        </div>
+        <h2 id="package-modal-title" class="text-lg font-semibold m-0 text-slate-900">
+          Paquete completo para {site.brand.name}
+        </h2>
+      </div>
+      <button
+        id="close-package-modal"
+        type="button"
+        aria-label="Cerrar ventana"
+        class="p-1.5 rounded border border-slate-200 text-slate-500 hover:text-slate-900 cursor-pointer bg-white"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="px-6 pt-4 border-b flex flex-wrap gap-2" style="border-color: #E2E8F0; background-color: #F8FAFC;">
+      <button type="button" data-pkg-tab="correo" class="pkg-tab-btn px-3.5 py-2 text-xs font-semibold rounded-t border border-b-0 cursor-pointer bg-white text-blue-600 border-slate-200">
+        1. Correo Corporativo
+      </button>
+      <button type="button" data-pkg-tab="firma" class="pkg-tab-btn px-3.5 py-2 text-xs font-medium rounded-t border border-b-0 cursor-pointer bg-transparent text-slate-600 border-transparent">
+        2. Firma HTML Real
+      </button>
+      <button type="button" data-pkg-tab="maps" class="pkg-tab-btn px-3.5 py-2 text-xs font-medium rounded-t border border-b-0 cursor-pointer bg-transparent text-slate-600 border-transparent">
+        3. Google Maps
+      </button>
+      <button type="button" data-pkg-tab="dossier" class="pkg-tab-btn px-3.5 py-2 text-xs font-medium rounded-t border border-b-0 cursor-pointer bg-transparent text-slate-600 border-transparent">
+        4. Dossier PDF
+      </button>
+    </div>
+
+    <div class="p-6 space-y-5">
+      <!-- Tab 1: Correo -->
+      <div data-pkg-panel="correo" class="space-y-4">
+        <p class="text-sm text-slate-600 m-0 leading-relaxed">
+          Además del sitio web, entregamos dominio propio <strong>{site.contact.domain}</strong> con cuentas empresariales configuradas en celular y computadora, blindadas con <strong>SPF, DKIM y DMARC</strong> para llegar siempre a Bandeja Principal.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded border border-red-200 bg-red-50/50 space-y-2">
+            <div class="text-[11px] font-mono uppercase text-red-700 font-semibold">Antes · Sin formalización</div>
+            <div class="text-xs font-mono text-slate-800 break-all">
+              {site.slug.replace(/-/g, ".")}2018@gmail.com
+            </div>
+            <div class="text-xs text-slate-600">
+              Sin autenticación propia, sin firma homologada y con riesgo de desconfianza ante áreas de compras o pacientes nuevos.
+            </div>
+          </div>
+
+          <div class="p-4 rounded border border-emerald-200 bg-emerald-50/50 space-y-2">
+            <div class="text-[11px] font-mono uppercase text-emerald-700 font-semibold">Después · Bandeja Principal</div>
+            <div class="text-xs font-mono text-slate-900 font-semibold break-all">
+              {site.contact.email}
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-emerald-100 text-emerald-800 font-semibold">SPF PASS</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-emerald-100 text-emerald-800 font-semibold">DKIM PASS</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-emerald-100 text-emerald-800 font-semibold">DMARC PASS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Firma HTML -->
+      <div data-pkg-panel="firma" hidden class="space-y-4">
+        <p class="text-sm text-slate-600 m-0 leading-relaxed">
+          Cada integrante de su equipo recibe su firma maquetada en <code class="text-xs bg-slate-100 px-1 py-0.5 rounded">&lt;table&gt;</code> con estilos 100% inline para verse perfecta en Gmail, Outlook y Zoho Mail.
+        </p>
+
+        <div class="p-5 rounded border border-slate-200 bg-slate-50 overflow-x-auto">
+          <div class="bg-white p-4 rounded border border-slate-200 inline-block min-w-[320px]" set:html={signatureHtml} />
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <button
+            id="copy-signature-html-btn"
+            type="button"
+            class="px-3.5 py-2 rounded text-xs font-semibold cursor-pointer bg-slate-900 text-white border-0 hover:bg-slate-800"
+          >
+            Copiar código HTML de la firma
+          </button>
+          <span id="copy-signature-status" class="text-xs text-emerald-700 font-medium" hidden>
+            Código HTML copiado al portapapeles.
+          </span>
+        </div>
+        <textarea id="signature-html-source" hidden readonly>{signatureHtml}</textarea>
+      </div>
+
+      <!-- Tab 3: Google Maps -->
+      <div data-pkg-panel="maps" hidden class="space-y-4">
+        <p class="text-sm text-slate-600 m-0 leading-relaxed">
+          Damos de alta o recuperamos su ficha en Google Business Profile conectada a su nuevo dominio oficial, zonas de cobertura y botón de llamadas/WhatsApp.
+        </p>
+
+        <div class="p-5 rounded border border-slate-200 bg-white space-y-3 shadow-sm">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <div class="text-base font-semibold text-slate-900">{site.brand.name}</div>
+              <div class="text-xs text-slate-500">{site.demo.googleMapsPreview.category}</div>
+            </div>
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">
+              {site.demo.googleMapsPreview.verifiedLabel}
+            </span>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs text-slate-700">
+            <span class="font-semibold text-amber-600">{site.demo.googleMapsPreview.rating} ★</span>
+            <span>({site.demo.googleMapsPreview.reviewsCount} reseñas verificadas)</span>
+          </div>
+
+          <p class="text-xs text-slate-600 m-0 leading-relaxed">
+            {site.demo.googleMapsPreview.shortDescription}
+          </p>
+
+          <div class="pt-2 border-t border-slate-100 text-xs text-slate-600 space-y-1">
+            <div><strong>Dirección:</strong> {site.contact.address}</div>
+            <div><strong>Horario:</strong> {site.contact.hours}</div>
+            <div><strong>Sitio web:</strong> https://{site.contact.domain}</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 4: Dossier -->
+      <div data-pkg-panel="dossier" hidden class="space-y-4">
+        <p class="text-sm text-slate-600 m-0 leading-relaxed">
+          Desde el mismo archivo de configuración generamos un <strong>Dossier Corporativo de 5 páginas en PDF</strong> (&lt; 2.5 MB) listo para enviar por WhatsApp o adjuntar en propuestas formales.
+        </p>
+        <div class="p-4 rounded border border-slate-200 bg-slate-50 text-xs text-slate-700 space-y-1.5">
+          <div><strong>Pág. 1:</strong> Portada ejecutiva con identidad y propuesta de valor</div>
+          <div><strong>Pág. 2:</strong> Firma, dirección técnica y diferenciadores</div>
+          <div><strong>Pág. 3:</strong> Catálogo completo de servicios y entregables</div>
+          <div><strong>Pág. 4:</strong> Metodología en 3 pasos + casos representativos</div>
+          <div><strong>Pág. 5:</strong> Contacto directo, cobertura y canales oficiales</div>
+        </div>
+        <div>
+          <a
+            href={dossierHref}
+            class="inline-flex items-center gap-2 px-4 py-2 rounded text-xs font-semibold no-underline bg-blue-600 text-white hover:bg-blue-700"
+          >
+            Abrir Dossier imprimible (5 páginas) →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="px-6 py-4 border-t bg-slate-50 flex flex-wrap items-center justify-between gap-3" style="border-color: #E2E8F0;">
+      <div class="text-xs text-slate-600">
+        Implementación completa en <strong>72 horas</strong> · Un solo pago anual transparente.
+      </div>
+      <a
+        href={agencyWaUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="px-4 py-2 rounded text-xs font-semibold no-underline bg-blue-600 text-white hover:bg-blue-700"
+      >
+        Solicitar esto para mi negocio por WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById("package-preview-modal");
+  const closeBtn = document.getElementById("close-package-modal");
+  const openers = document.querySelectorAll("[data-open-package-modal]");
+  const tabBtns = document.querySelectorAll<HTMLButtonElement>("[data-pkg-tab]");
+  const panels = document.querySelectorAll<HTMLElement>("[data-pkg-panel]");
+  const copyBtn = document.getElementById("copy-signature-html-btn");
+  const copyStatus = document.getElementById("copy-signature-status");
+  const sigSource = document.getElementById("signature-html-source") as HTMLTextAreaElement | null;
+
+  function openModal() {
+    if (!modal) return;
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeModal() {
+    if (!modal) return;
+    modal.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  openers.forEach((btn) => btn.addEventListener("click", openModal));
+  closeBtn?.addEventListener("click", closeModal);
+  modal?.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal && !modal.hidden) closeModal();
+  });
+
+  tabBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = btn.dataset.pkgTab;
+      tabBtns.forEach((b) => {
+        const active = b.dataset.pkgTab === target;
+        b.classList.toggle("bg-white", active);
+        b.classList.toggle("text-blue-600", active);
+        b.classList.toggle("border-slate-200", active);
+        b.classList.toggle("font-semibold", active);
+        b.classList.toggle("bg-transparent", !active);
+        b.classList.toggle("text-slate-600", !active);
+        b.classList.toggle("border-transparent", !active);
+      });
+      panels.forEach((p) => {
+        p.hidden = p.dataset.pkgPanel !== target;
+      });
+    });
+  });
+
+  copyBtn?.addEventListener("click", async () => {
+    if (!sigSource) return;
+    try {
+      await navigator.clipboard.writeText(sigSource.value);
+      if (copyStatus) {
+        copyStatus.hidden = false;
+        setTimeout(() => {
+          copyStatus.hidden = true;
+        }, 2500);
+      }
+    } catch (_) {
+      sigSource.hidden = false;
+      sigSource.select();
+      document.execCommand("copy");
+      sigSource.hidden = true;
+    }
+  });
+</script>

@@ -1,0 +1,14 @@
+---
+import { getActiveClientConfig, getBuildTarget } from "../lib/siteLoader";
+import DemoHub from "../components/DemoHub.astro";
+import HomeView from "../views/HomeView.astro";
+
+const target = getBuildTarget();
+const clientSite = target === "client" ? getActiveClientConfig() : null;
+---
+
+{target === "client" && clientSite ? (
+  <HomeView site={clientSite} />
+) : (
+  <DemoHub />
+)}

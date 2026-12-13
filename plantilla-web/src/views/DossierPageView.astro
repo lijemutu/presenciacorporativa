@@ -1,0 +1,22 @@
+---
+import type { SiteConfig } from "../types/site";
+import { getBasePath } from "../lib/siteLoader";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import DossierView from "../components/DossierView.astro";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+const basePath = getBasePath(site);
+---
+
+<BaseLayout
+  site={site}
+  pageTitle={`Dossier Corporativo | ${site.brand.name}`}
+  pageDescription={site.dossier.subtitle}
+  hideChrome={true}
+>
+  <DossierView site={site} basePath={basePath} />
+</BaseLayout>

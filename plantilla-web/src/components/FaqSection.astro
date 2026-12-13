@@ -1,0 +1,45 @@
+---
+import type { SiteConfig } from "../types/site";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+---
+
+{site.faqSection.enabled && (
+  <section class="py-16 sm:py-20 border-t" style="border-color: var(--border-subtle); background-color: var(--bg-surface);">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 space-y-10">
+      <div class="space-y-3">
+        <div class="eyebrow-label">{site.faqSection.eyebrow}</div>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium leading-tight m-0" style="color: var(--text-main);">
+          {site.faqSection.title}
+        </h2>
+      </div>
+
+      <div class="divide-y border-y" style="border-color: var(--border-subtle);">
+        {site.faqSection.items.map((item) => (
+          <details class="group py-5" style="border-color: var(--border-subtle);">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-medium text-base select-none" style="color: var(--text-main);">
+              <span>{item.question}</span>
+              <svg
+                class="w-4 h-4 shrink-0 transition-transform duration-200 group-open:rotate-45"
+                style="color: var(--brand-primary);"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+              </svg>
+            </summary>
+            <p class="mt-3 mb-0 text-sm leading-relaxed pr-8" style="color: var(--text-muted);">
+              {item.answer}
+            </p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

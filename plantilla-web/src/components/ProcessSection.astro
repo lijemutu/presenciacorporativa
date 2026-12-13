@@ -1,0 +1,180 @@
+---
+import type { SiteConfig } from "../types/site";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+const steps = site.processSection.steps;
+const totalSteps = steps.length;
+const lastStepCode = steps[totalSteps - 1]?.step || `0${totalSteps}`;
+---
+
+<section
+  id="proceso"
+  class="py-20 sm:py-24 border-y relative overflow-hidden"
+  style="background-color: var(--bg-subtle); border-color: var(--border-subtle);"
+>
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 space-y-14">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+      <div class="max-w-2xl space-y-3">
+        <div class="flex items-center gap-2.5">
+          <span class="w-5 h-[2px]" style="background-color: var(--brand-primary);" aria-hidden="true"></span>
+          <span class="eyebrow-label">{site.processSection.eyebrow}</span>
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium leading-tight m-0" style="color: var(--text-main);">
+          {site.processSection.title}
+        </h2>
+        <p class="text-base leading-relaxed m-0" style="color: var(--text-muted);">
+          {site.processSection.subtitle}
+        </p>
+      </div>
+
+      <div
+        class="inline-flex items-center gap-2.5 px-3.5 py-2 border self-start md:self-auto shrink-0"
+        style="background-color: var(--bg-surface); border-color: var(--border-subtle); border-radius: var(--radius-btn);"
+      >
+        <span class="w-2 h-2 rounded-full" style="background-color: var(--brand-primary);" aria-hidden="true"></span>
+        <span class="font-mono-tech text-xs font-semibold" style="color: var(--text-main);">
+          {steps[0]?.step || "01"} → {lastStepCode}
+        </span>
+        <span class="text-xs font-medium" style="color: var(--text-muted);">
+          Flujo de atención
+        </span>
+      </div>
+    </div>
+
+    <div class="relative" data-process-flow data-active-step="0">
+      <!-- Desktop horizontal connector rail -->
+      <div
+        class="hidden md:block absolute top-6 left-12 right-12 h-[2px] overflow-hidden pointer-events-none"
+        style="background-color: var(--border-strong);"
+        aria-hidden="true"
+      >
+        <div class="process-track-fill h-full w-full relative overflow-hidden">
+          <div class="process-flow-shimmer"></div>
+        </div>
+      </div>
+
+      <!-- Mobile vertical connector rail -->
+      <div
+        class="md:hidden absolute top-6 bottom-12 left-6 w-[2px] overflow-hidden pointer-events-none"
+        style="background-color: var(--border-strong);"
+        aria-hidden="true"
+      >
+        <div class="process-track-fill-v h-full w-full"></div>
+      </div>
+
+      <ol class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-7 list-none p-0 m-0 relative z-10">
+        {steps.map((item, index) => {
+          const isLast = index === totalSteps - 1;
+          const delayMs = index * 160 + 80;
+          return (
+            <li
+              class="process-step-item pl-16 md:pl-0 flex flex-col gap-5 relative"
+              style={`--step-delay: ${delayMs}ms;`}
+              data-step-index={index}
+            >
+              <!-- Step node row -->
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="process-step-node absolute left-0 top-0 md:static w-12 h-12 flex items-center justify-center font-mono-tech text-sm font-semibold text-white shrink-0"
+                    style="background-color: var(--brand-primary); border-radius: 9999px; outline: 6px solid var(--bg-subtle);"
+                  >
+                    {item.step}
+                  </div>
+                  {item.duration && (
+                    <span
+                      class="inline-flex items-center px-3 py-1 border font-mono-tech text-xs font-medium"
+                      style="background-color: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main); border-radius: 9999px;"
+                    >
+                      {item.duration}
+                    </span>
+                  )}
+                </div>
+
+                {!isLast && (
+                  <span
+                    class="hidden md:inline-flex items-center justify-center w-7 h-7 border shrink-0"
+                    style="background-color: var(--bg-surface); border-color: var(--border-subtle); color: var(--brand-primary); border-radius: 9999px;"
+                    aria-hidden="true"
+                  >
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                )}
+              </div>
+
+              <!-- Step card -->
+              <div class="process-step-card surface-card overflow-hidden flex-1 flex flex-col">
+                <div class="process-step-accent h-[2px] w-full" aria-hidden="true"></div>
+                <div class="p-7 sm:p-8 space-y-3 flex-1 flex flex-col">
+                  <div class="font-mono-tech text-xs font-semibold uppercase tracking-wider" style="color: var(--brand-primary);">
+                    Etapa {item.step}
+                  </div>
+                  <h3 class="card-title text-lg sm:text-[1.24rem] m-0">
+                    {item.title}
+                  </h3>
+                  <p class="card-body m-0">
+                    {item.description}
+                  </p>
+                </div>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<script>
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const flowContainers = document.querySelectorAll<HTMLElement>("[data-process-flow]");
+
+  flowContainers.forEach((container) => {
+    const items = container.querySelectorAll<HTMLElement>("[data-step-index]");
+    items.forEach((item) => {
+      const idx = item.dataset.stepIndex || "0";
+      item.addEventListener("mouseenter", () => {
+        container.dataset.activeStep = idx;
+      });
+      item.addEventListener("focusin", () => {
+        container.dataset.activeStep = idx;
+      });
+    });
+
+    if (prefersReducedMotion) {
+      container.classList.add("is-visible");
+      return;
+    }
+
+    container.classList.add("process-ready");
+
+    const rect = container.getBoundingClientRect();
+    if (rect.top < window.innerHeight * 0.92 && rect.bottom > 0) {
+      requestAnimationFrame(() => container.classList.add("is-visible"));
+      return;
+    }
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              container.classList.add("is-visible");
+              observer.unobserve(container);
+            }
+          });
+        },
+        { threshold: 0.18 }
+      );
+      observer.observe(container);
+    } else {
+      container.classList.add("is-visible");
+    }
+  });
+</script>

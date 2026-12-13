@@ -1,0 +1,84 @@
+---
+import type { SiteConfig } from "../types/site";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+
+function getInitials(name: string): string {
+  const parts = name
+    .replace(/^(Ing\.|Arq\.|Dr\.|Dra\.|Lic\.|C\.P\.C\.?)\s+/i, "")
+    .trim()
+    .split(/\s+/);
+  return parts
+    .slice(0, 2)
+    .map((p) => p[0]?.toUpperCase() || "")
+    .join("");
+}
+---
+
+{site.testimonialsSection.enabled && (
+  <section class="py-16 sm:py-22 border-t" style="border-color: var(--border-subtle);">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 space-y-10">
+      <div class="max-w-2xl space-y-3">
+        <div class="eyebrow-label">{site.testimonialsSection.eyebrow}</div>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium leading-tight m-0" style="color: var(--text-main);">
+          {site.testimonialsSection.title}
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7">
+        {site.testimonialsSection.items.map((item) => (
+          <figure class="surface-card p-7 sm:p-8 m-0 flex flex-col justify-between gap-6">
+            <div class="space-y-4">
+              <svg
+                class="w-6 h-6 opacity-35"
+                style="color: var(--brand-primary);"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path d="M10 7H6a4 4 0 0 0-4 4v5a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-4H6v-1a2 2 0 0 1 2-2h2V7zm11 0h-4a4 4 0 0 0-4 4v5a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-4h-4v-1a2 2 0 0 1 2-2h2V7z" />
+              </svg>
+              <blockquote class="m-0 text-[15px] sm:text-base leading-[1.7]" style="color: var(--text-main);">
+                “{item.quote}”
+              </blockquote>
+            </div>
+
+            <figcaption class="pt-5 border-t flex items-center gap-3.5" style="border-color: var(--border-subtle);">
+              {item.avatar ? (
+                <img
+                  src={item.avatar}
+                  alt={item.avatarAlt || `Retrato de ${item.author}`}
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                  class="w-14 h-14 rounded-full object-cover object-top border shrink-0"
+                  style="border-color: var(--border-strong);"
+                />
+              ) : (
+                <span
+                  class="w-14 h-14 rounded-full border shrink-0 flex items-center justify-center font-sans-ui text-sm font-semibold"
+                  style="background-color: var(--brand-soft); color: var(--brand-primary); border-color: var(--border-strong);"
+                  aria-hidden="true"
+                >
+                  {getInitials(item.author)}
+                </span>
+              )}
+              <div class="min-w-0">
+                <div class="text-[15px] font-semibold leading-snug" style="color: var(--text-main);">
+                  {item.author}
+                </div>
+                <div class="text-sm leading-snug mt-0.5" style="color: var(--text-muted);">
+                  {item.role} · {item.organization}
+                </div>
+              </div>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

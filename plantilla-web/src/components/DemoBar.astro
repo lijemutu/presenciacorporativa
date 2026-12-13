@@ -1,0 +1,124 @@
+---
+import type { SiteConfig } from "../types/site";
+import { ALL_DEMOS } from "../data/demos";
+import { buildAgencyWhatsAppUrl } from "../lib/siteLoader";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+const agencyWaUrl = buildAgencyWhatsAppUrl(
+  `Hola, vi la demo "${site.brand.name}" (${site.demo.presetLabel}) y quiero cotizar una infraestructura similar para mi empresa.`
+);
+---
+
+<div
+  id="demo-top-bar"
+  data-demo-bar
+  class="no-print border-b text-xs"
+  style="background-color: #0B1120; border-color: #1E293B; color: #E2E8F0; font-family: 'IBM Plex Sans', system-ui, sans-serif;"
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3 min-w-0">
+      <a
+        href="/"
+        class="inline-flex items-center gap-2 text-white no-underline font-medium shrink-0 hover:opacity-85"
+        title="Volver a la galería de muestras"
+      >
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <rect x="8" y="8" width="104" height="104" rx="24" fill="#0B1120" stroke="#2563EB" stroke-width="6" />
+          <path d="M60 25L88 37.5V59C88 76.2 75.8 90.8 60 95.5C44.2 90.8 32 76.2 32 59V37.5L60 25Z" fill="#2563EB" fill-opacity="0.2" stroke="#38BDF8" stroke-width="5" stroke-linejoin="round" />
+          <path d="M47 59.5L56.5 69L74.5 50.5" stroke="#10B981" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="hidden sm:inline tracking-tight">Presencia Corporativa</span>
+      </a>
+
+      <span class="hidden md:inline text-slate-600">|</span>
+
+      <div class="flex items-center gap-1.5 overflow-x-auto">
+        {ALL_DEMOS.map((demo) => {
+          const isCurrent = demo.slug === site.slug;
+          return (
+            <a
+              href={`/${demo.slug}/`}
+              class="px-2.5 py-1 rounded text-[11px] font-medium no-underline whitespace-nowrap transition-colors"
+              style={
+                isCurrent
+                  ? "background-color: #2563EB; color: #FFFFFF;"
+                  : "background-color: #111827; color: #CBD5E1; border: 1px solid #1E293B;"
+              }
+            >
+              {demo.slug === "despacho-altamirano"
+                ? "Despacho Editorial"
+                : demo.slug === "clinica-lumina"
+                  ? "Clínica Minimal"
+                  : "Estudio Ejecutivo"}
+            </a>
+          );
+        })}
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2 ml-auto">
+      <button
+        type="button"
+        data-open-package-modal
+        class="px-2.5 py-1 rounded text-[11px] font-medium cursor-pointer border transition-colors"
+        style="background-color: #111827; color: #38BDF8; border-color: #1E293B;"
+      >
+        Ver paquete completo (Correo + Firma + Maps)
+      </button>
+
+      <a
+        href={agencyWaUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="px-3 py-1 rounded text-[11px] font-semibold no-underline transition-colors"
+        style="background-color: #10B981; color: #052E16;"
+      >
+        Cotizar para mi negocio
+      </a>
+
+      <button
+        id="demo-bar-hide"
+        type="button"
+        class="p-1 rounded text-slate-400 hover:text-white cursor-pointer bg-transparent border-0"
+        title="Ocultar barra de demostración"
+        aria-label="Ocultar barra de demostración"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<button
+  id="demo-bar-restore"
+  type="button"
+  hidden
+  class="no-print fixed bottom-5 left-5 z-40 px-3 py-2 rounded-full text-xs font-medium cursor-pointer border shadow-lg flex items-center gap-2"
+  style="background-color: #0B1120; color: #F8FAFC; border-color: #2563EB; font-family: 'IBM Plex Sans', system-ui, sans-serif;"
+>
+  <span class="w-2 h-2 rounded-full" style="background-color: #38BDF8;"></span>
+  <span>Ver barra demo</span>
+</button>
+
+<script>
+  const bar = document.getElementById("demo-top-bar");
+  const hideBtn = document.getElementById("demo-bar-hide");
+  const restoreBtn = document.getElementById("demo-bar-restore");
+
+  if (bar && hideBtn && restoreBtn) {
+    hideBtn.addEventListener("click", () => {
+      bar.hidden = true;
+      restoreBtn.hidden = false;
+    });
+    restoreBtn.addEventListener("click", () => {
+      bar.hidden = false;
+      restoreBtn.hidden = true;
+    });
+  }
+</script>

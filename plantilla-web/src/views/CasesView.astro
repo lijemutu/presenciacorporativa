@@ -1,0 +1,26 @@
+---
+import type { SiteConfig } from "../types/site";
+import { getBasePath } from "../lib/siteLoader";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CasesSection from "../components/CasesSection.astro";
+import TestimonialsSection from "../components/TestimonialsSection.astro";
+import CtaDossierBanner from "../components/CtaDossierBanner.astro";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+const basePath = getBasePath(site);
+---
+
+<BaseLayout
+  site={site}
+  pageTitle={`Casos y Proyectos | ${site.brand.name}`}
+  pageDescription={site.casesSection.subtitle}
+  currentSection="casos"
+>
+  <CasesSection site={site} basePath={basePath} showAllLink={false} />
+  <TestimonialsSection site={site} />
+  <CtaDossierBanner site={site} basePath={basePath} />
+</BaseLayout>

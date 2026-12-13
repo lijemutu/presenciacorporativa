@@ -1,0 +1,28 @@
+---
+import type { SiteConfig } from "../types/site";
+import { getBasePath } from "../lib/siteLoader";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ServicesSection from "../components/ServicesSection.astro";
+import ProcessSection from "../components/ProcessSection.astro";
+import FaqSection from "../components/FaqSection.astro";
+import CtaDossierBanner from "../components/CtaDossierBanner.astro";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+const basePath = getBasePath(site);
+---
+
+<BaseLayout
+  site={site}
+  pageTitle={`Servicios | ${site.brand.name}`}
+  pageDescription={site.servicesSection.subtitle}
+  currentSection="servicios"
+>
+  <ServicesSection site={site} basePath={basePath} detailed={true} />
+  <ProcessSection site={site} />
+  <FaqSection site={site} />
+  <CtaDossierBanner site={site} basePath={basePath} />
+</BaseLayout>

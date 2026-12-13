@@ -1,0 +1,340 @@
+{
+  "slug": "despacho-altamirano",
+  "siteMode": "multipage",
+  "theme": {
+    "preset": "editorial",
+    "colors": {
+      "primary": "#14213D",
+      "primaryHover": "#0D172B",
+      "accent": "#9A7B4F",
+      "accentSoft": "#EFE9DF"
+    }
+  },
+  "brand": {
+    "name": "Altamirano & Asociados",
+    "shortName": "Altamirano Fiscal",
+    "legalName": "Altamirano Consultores Fiscales y Contables S.C.",
+    "tagline": "Criterio contable, blindaje fiscal y certeza patrimonial para empresas y profesionistas.",
+    "monogram": "AA",
+    "foundedYear": "2011",
+    "credentialBadge": "C.P.C. Certificado IMCP · Registro AGAFF"
+  },
+  "contact": {
+    "domain": "altamiranofiscal.com.mx",
+    "email": "contacto@altamiranofiscal.com.mx",
+    "secondaryEmail": "direccion@altamiranofiscal.com.mx",
+    "phoneDisplay": "+52 722 555 0148",
+    "phoneHref": "tel:+527225550148",
+    "whatsappNumber": "5217227330557",
+    "whatsappPrefill": "Hola, me gustaría agendar una sesión de diagnóstico fiscal con Altamirano & Asociados.",
+    "address": "Av. Tecnológico 1420, Piso 3, Col. Bellavista, Metepec, Estado de México",
+    "city": "Metepec, Estado de México",
+    "zones": ["Metepec", "Toluca", "Lerma", "Santa Fe / CDMX"],
+    "hours": "Lunes a Viernes · 9:00 a 18:30 hrs",
+    "mapsUrl": "https://maps.google.com/?q=Av.+Tecnologico+Metepec+Estado+de+Mexico"
+  },
+  "seo": {
+    "title": "Altamirano & Asociados | Despacho Contable y Estrategia Fiscal en Metepec y Toluca",
+    "description": "Firma contable y fiscal B2B en Metepec y Valle de Toluca. Contabilidad corporativa, planeación fiscal, cumplimiento SAT, REPSE, nómina y dictámenes.",
+    "businessType": "AccountingService",
+    "priceRange": "$$$",
+    "ogImage": "/images/demos/despacho-hero.jpg"
+  },
+  "hero": {
+    "eyebrow": "Firma Contable & Fiscal · Metepec · Toluca · CDMX",
+    "title": "Certeza fiscal y contable para empresas que no pueden improvisar.",
+    "subtitle": "Acompañamos a direcciones generales, constructoras, proveedores industriales y profesionistas de alto ingreso en el cumplimiento puntual ante el SAT, IMSS y auditorías corporativas.",
+    "primaryCtaLabel": "Solicitar diagnóstico fiscal",
+    "secondaryCtaLabel": "Ver áreas de práctica",
+    "image": "/images/demos/despacho-hero.jpg",
+    "imageAlt": "Sala ejecutiva del despacho contable Altamirano & Asociados en Metepec",
+    "imageCaption": "Oficinas Metepec · Atención presencial y consejo remoto en todo México",
+    "highlights": [
+      "Respuestas técnicas directas con socio asignado",
+      "Cumplimiento preventivo ante SAT, IMSS e INFONAVIT",
+      "Reportes financieros ejecutivos los primeros 5 días del mes"
+    ]
+  },
+  "metrics": [
+    {
+      "value": "14+",
+      "label": "Años de práctica fiscal",
+      "detail": "Atención continua desde 2011 en Valle de Toluca"
+    },
+    {
+      "value": "99.4%",
+      "label": "Declaraciones en tiempo",
+      "detail": "Calendario automatizado sin recargos ni multas"
+    },
+    {
+      "value": "48 h",
+      "label": "Diagnóstico preliminar",
+      "detail": "Revisión inicial de opinión de cumplimiento y buzón"
+    },
+    {
+      "value": "100%",
+      "label": "Trazabilidad CFDI 4.0",
+      "detail": "Conciliación mensual SAT vs. estados de cuenta"
+    }
+  ],
+  "trustStrip": [
+    "Colegio de Contadores Públicos del Valle de Toluca",
+    "Certificación Profesional IMCP",
+    "Especialistas en REPSE y Licitaciones B2B",
+    "Facturación CFDI 4.0 y Pólizas Mensuales"
+  ],
+  "servicesSection": {
+    "eyebrow": "Áreas de Práctica",
+    "title": "Servicios diseñados para blindar la operación y el patrimonio.",
+    "subtitle": "Cada cuenta se asigna a un contador titular supervisado por socio, con entregables mensuales claros y comunicación ejecutiva.",
+    "items": [
+      {
+        "id": "contabilidad-corporativa",
+        "title": "Contabilidad Corporativa y CFDI 4.0",
+        "summary": "Registro contable conforme a NIF, conciliación bancaria y revisión preventiva de comprobantes emitidos y recibidos antes del cierre fiscal.",
+        "idealFor": "PyMEs, comercializadoras y prestadores de servicios",
+        "deliverables": [
+          "Estados financieros mensuales antes del día 8",
+          "Conciliación de XML vs. visor de facturas del SAT",
+          "Cálculo y presentación puntual de pagos provisionales"
+        ]
+      },
+      {
+        "id": "planeacion-fiscal",
+        "title": "Planeación y Blindaje Fiscal",
+        "summary": "Estructuración legal de operaciones, revisión de deducciones autorizadas, materialidad y orden societario para optimizar la carga tributaria sin riesgos.",
+        "idealFor": "Socios, grupos familiares y empresas en expansión",
+        "deliverables": [
+          "Evaluación comparativa de regímenes (General vs. RESICO)",
+          "Expedientes de materialidad y razón de negocios",
+          "Proyecciones trimestrales de cierre anual ISR"
+        ]
+      },
+      {
+        "id": "auditoria-dictamen",
+        "title": "Auditoría Financiera y Dictamen",
+        "summary": "Revisión independiente de estados financieros para instituciones bancarias, consejos de administración, licitaciones y cumplimiento estatutario.",
+        "idealFor": "Empresas medianas, contratistas y solicitantes de crédito",
+        "deliverables": [
+          "Dictamen financiero e informe de control interno",
+          "Validación de saldos a favor y devoluciones de IVA",
+          "Depuración de cuentas por cobrar y pasivos fiscales"
+        ]
+      },
+      {
+        "id": "nomina-imss",
+        "title": "Nómina, IMSS e INFONAVIT",
+        "summary": "Administración integral de timbrado de nómina, altas y bajas en IDSE/SUA, cálculo de cuotas obrero-patronales y cumplimiento ante autoridades laborales.",
+        "idealFor": "Empresas con 5 a 150 colaboradores",
+        "deliverables": [
+          "Timbrado de recibos de nómina semanal o quincenal",
+          "Control de incapacidades, finiquitos y prima de riesgo",
+          "Cruce de información ante el visor de nómina del SAT"
+        ]
+      },
+      {
+        "id": "repse-cumplimiento",
+        "title": "Registro REPSE y Cumplimiento ICSOE / SISUB",
+        "summary": "Obtención, renovación y reportes cuatrimestrales para proveedores de servicios especializados que atienden parques industriales y corporativos.",
+        "idealFor": "Proveedores industriales, mantenimiento y logística",
+        "deliverables": [
+          "Gestión integral ante STPS para padrón REPSE",
+          "Presentación puntual de informativas ICSOE y SISUB",
+          "Carpetas mensuales de cumplimiento para clientes tractores"
+        ]
+      },
+      {
+        "id": "atencion-sat",
+        "title": "Atención a Cartas Invitación y Regularización",
+        "summary": "Diagnóstico de discrepancias en Buzón Tributario, aclaraciones ante el SAT, recuperación de opinión 32-D positiva y regularización de ejercicios previos.",
+        "idealFor": "Negocios con requerimientos o diferencias de ejercicios anteriores",
+        "deliverables": [
+          "Auditoría de inconsistencias por los últimos 5 ejercicios",
+          "Escritos de aclaración y seguimiento en Buzón Tributario",
+          "Plan de regularización escalonada y reactivación de sellos"
+        ]
+      }
+    ]
+  },
+  "processSection": {
+    "eyebrow": "Metodología de Atención",
+    "title": "Orden claro desde la primera reunión.",
+    "subtitle": "Evitamos sorpresas de último día mediante revisiones preventivas y un canal directo con el equipo asignado.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Diagnóstico de cumplimiento",
+        "description": "Revisamos su constancia fiscal, opinión 32-D, visor de ingresos/nómina y situación en IMSS para detectar riesgos ocultos antes de cotizar.",
+        "duration": "48 horas hábiles"
+      },
+      {
+        "step": "02",
+        "title": "Migración y orden documental",
+        "description": "Estandarizamos expediente digital, calendario de obligaciones y reglas de facturación para su equipo administrativo sin frenar su operación.",
+        "duration": "Semana 1"
+      },
+      {
+        "step": "03",
+        "title": "Cierre mensual y junta ejecutiva",
+        "description": "Entregamos reportes claros, impuestos validados con anticipación y una revisión ejecutiva trimestral con socio.",
+        "duration": "Operación continua"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "La Firma",
+    "title": "Más de una década respaldando decisiones empresariales con rigor técnico.",
+    "story": [
+      "Altamirano & Asociados nació en Metepec en 2011 con una premisa clara: ofrecer a las PyMEs del Valle de Toluca y Zona Metropolitana el mismo nivel de orden fiscal y cercanía directiva que reciben los grandes corporativos.",
+      "Nuestro equipo combina contadores certificados, especialistas en seguridad social y analistas fiscales que trabajan de forma preventiva. Antes de cada cierre mensual validamos diferencias contra el SAT para que usted tome decisiones con cifras reales y nunca por urgencias."
+    ],
+    "founder": {
+      "name": "C.P.C. Roberto Altamirano Mena",
+      "role": "Socio Director · Estrategia Fiscal y Auditoría",
+      "credentials": "Maestro en Derecho Fiscal · Contador Público Certificado IMCP · Céd. Prof. 6482910",
+      "quote": "Una buena contabilidad no se limita a calcular impuestos el día 17; da tranquilidad al empresario para firmar contratos más grandes sabiendo que su respaldo documental es sólido.",
+      "image": "/images/demos/despacho-director.jpg",
+      "imageAlt": "Retrato editorial del C.P.C. Roberto Altamirano Mena en su despacho"
+    },
+    "differentiators": [
+      {
+        "title": "Cero rotación silenciosa",
+        "description": "Su empresa tiene un socio responsable y un ejecutivo fijo asignado, con respaldo interno documentado."
+      },
+      {
+        "title": "Enfoque B2B y parques industriales",
+        "description": "Conocemos las exigencias documentales de armadoras, constructoras y áreas de compras en Toluca, Lerma y CDMX."
+      },
+      {
+        "title": "Lenguaje ejecutivo claro",
+        "description": "Traducimos criterios complejos del SAT e IMSS en decisiones concretas de flujo, contratos y rentabilidad."
+      }
+    ]
+  },
+  "casesSection": {
+    "enabled": true,
+    "eyebrow": "Casos Representativos",
+    "title": "Resultados verificables en orden fiscal y cumplimiento.",
+    "subtitle": "Ejemplos ilustrativos de intervención en empresas de servicios, manufactura y profesionistas del Valle de Toluca.",
+    "items": [
+      {
+        "id": "caso-maquinados",
+        "category": "Manufactura Industrial · Lerma",
+        "title": "Recuperación de opinión 32-D y alta REPSE para proveedor automotriz",
+        "location": "Parque Industrial Lerma",
+        "meta": "Regularización en 18 días hábiles",
+        "challenge": "Un proveedor de mantenimiento industrial perdió el acceso a dos licitaciones por diferencias en retenciones de nómina de ejercicios pasados y falta de registro REPSE.",
+        "approach": "Se conciliaron 24 meses de visores SAT contra timbrado real, se presentaron aclaraciones documentadas y se integró el expediente ante la STPS.",
+        "outcome": "Opinión positiva restablecida en 3 semanas y aprobación como proveedor formal ante planta Tier-1."
+      },
+      {
+        "id": "caso-constructora",
+        "category": "Construcción & Obra · Metepec",
+        "title": "Control SIROC-IMSS y expediente de materialidad para contratista",
+        "location": "Metepec, Edo. de Méx.",
+        "meta": "Cero multas en inspección laboral",
+        "challenge": "Desorden en registro de obras privadas, subcontratistas sin documentación vigente y riesgo de no deducibilidad en estimaciones.",
+        "approach": "Implementamos checklist mensual previo al pago a subcontratistas, alta puntual en SIROC y archivo digital de contratos y entregables.",
+        "outcome": "Reducción del 100% de observaciones administrativas y cierre anual auditado sin contingencias."
+      },
+      {
+        "id": "caso-clinica",
+        "category": "Servicios Médicos · Toluca",
+        "title": "Reestructura societaria y planeación patrimonial para grupo médico",
+        "location": "Toluca Centro",
+        "meta": "Ahorro fiscal legal y flujo ordenado",
+        "challenge": "Tres especialistas operaban mezclando ingresos personales y gastos de clínica bajo esquemas desordenados sin facturación corporativa a aseguradoras.",
+        "approach": "Se constituyó una sociedad civil con reglas claras de retiro de utilidades, control de CFDI con aseguradoras y calendario fiscal integrado.",
+        "outcome": "Separación patrimonial limpia y habilitación para convenios directos con aseguradoras nacionales."
+      }
+    ]
+  },
+  "testimonialsSection": {
+    "enabled": true,
+    "eyebrow": "Confianza de Clientes",
+    "title": "Lo que valoran quienes trabajan con la firma.",
+    "items": [
+      {
+        "quote": "Llevábamos años cambiando de despacho por falta de seguimiento. Con Altamirano tenemos estados financieros el día 6 de cada mes y tranquilidad total en las revisiones de nuestros clientes industriales.",
+        "author": "Ing. Mauricio Salgado",
+        "role": "Director General",
+        "organization": "Maquinados y Montajes del Centro",
+        "avatar": "/images/demos/testimonials/despacho-testimonio-1.jpg",
+        "avatarAlt": "Retrato del Ing. Mauricio Salgado, Director General de Maquinados y Montajes del Centro"
+      },
+      {
+        "quote": "Nos ayudaron a ordenar la nómina, el REPSE y un requerimiento antiguo del Buzón Tributario sin frenar nuestras obras. Su criterio técnico siempre es directo y sin rodeos.",
+        "author": "Arq. Gabriela Espinosa",
+        "role": "Socia Administradora",
+        "organization": "Grupo Constructor Valle Alto",
+        "avatar": "/images/demos/testimonials/despacho-testimonio-2.jpg",
+        "avatarAlt": "Retrato de la Arq. Gabriela Espinosa, Socia Administradora de Grupo Constructor Valle Alto"
+      },
+      {
+        "quote": "Como despacho médico necesitábamos alguien que entendiera honorarios, sociedades y deducciones reales. La comunicación con el C.P. Altamirano nos ahorró muchos dolores de cabeza.",
+        "author": "Dr. Fernando Uribe",
+        "role": "Director Médico",
+        "organization": "Unidad Diagnóstica Toluca",
+        "avatar": "/images/demos/testimonials/despacho-testimonio-3.jpg",
+        "avatarAlt": "Retrato del Dr. Fernando Uribe, Director Médico de Unidad Diagnóstica Toluca"
+      }
+    ]
+  },
+  "faqSection": {
+    "enabled": true,
+    "eyebrow": "Preguntas Frecuentes",
+    "title": "Claridad antes de iniciar relación profesional.",
+    "items": [
+      {
+        "question": "¿Cómo es el proceso para cambiar de despacho contable sin perder información?",
+        "answer": "Realizamos una transición ordenada en 5 días hábiles. Solicitamos únicamente sus accesos fiscales vigentes (e.firma, CIEC y respaldo de contabilidad previa si existe) y descargamos directamente del SAT todos sus XML históricos para validar saldos desde cero."
+      },
+      {
+        "question": "¿Atienden únicamente empresas en Metepec y Toluca o también en CDMX y otros estados?",
+        "answer": "Aunque nuestras oficinas están en Metepec, trabajamos de forma habitual con empresas en Lerma, Toluca, Santa Fe, CDMX y Querétaro mediante sesiones ejecutivas remotas y carpeta fiscal en la nube."
+      },
+      {
+        "question": "¿Con qué anticipación nos informan los impuestos a pagar cada mes?",
+        "answer": "Enviamos la pre-liquidación de impuestos y conciliación de ingresos/egresos entre el día 10 y el 13 de cada mes, para que dirección autorice flujo con holgura antes del día 17."
+      },
+      {
+        "question": "¿Pueden revisar nuestra situación actual antes de contratar una póliza mensual?",
+        "answer": "Sí. Ofrecemos una sesión de diagnóstico fiscal donde evaluamos su opinión de cumplimiento, buzón tributario, visor de nómina y obligaciones pendientes para entregarle un plan concreto."
+      },
+      {
+        "question": "¿Emiten factura CFDI y firman contrato de confidencialidad?",
+        "answer": "En todos los servicios firmamos contrato de prestación de servicios profesionales, acuerdo de confidencialidad (NDA) y emitimos CFDI 4.0 mensual o anual según la modalidad contratada."
+      }
+    ]
+  },
+  "dossier": {
+    "enabled": true,
+    "subtitle": "Presentación Ejecutiva de Servicios Contables, Fiscales y de Cumplimiento Corporativo",
+    "closingNote": "Documento corporativo de uso informativo. Solicite una sesión de diagnóstico confidencial con nuestro equipo de socios."
+  },
+  "privacy": {
+    "responsiblePerson": "Altamirano Consultores Fiscales y Contables S.C.",
+    "lastUpdated": "Diciembre de 2026"
+  },
+  "demo": {
+    "enabled": true,
+    "verticalLabel": "Despacho Contable y Fiscal",
+    "presetLabel": "Preset Editorial Patrimonial",
+    "planLabel": "Plan 2 · Multipágina + Dossier",
+    "paletteSwatches": ["#F7F5F0", "#14213D", "#9A7B4F"],
+    "signaturePerson": {
+      "name": "C.P.C. Roberto Altamirano",
+      "role": "Socio Director · Estrategia Fiscal",
+      "credential": "IMCP · Céd. Prof. 6482910",
+      "directPhone": "+52 722 555 0148",
+      "email": "r.altamirano@altamiranofiscal.com.mx"
+    },
+    "googleMapsPreview": {
+      "category": "Despacho de contadores y asesoría fiscal",
+      "rating": "4.9",
+      "reviewsCount": "42",
+      "verifiedLabel": "Perfil verificado en Google Maps",
+      "shortDescription": "Firma contable y fiscal en Metepec especializada en PyMEs B2B, REPSE, auditoría, nómina IMSS y planeación tributaria."
+    }
+  }
+}

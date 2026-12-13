@@ -1,0 +1,338 @@
+{
+  "slug": "estudio-kora",
+  "siteMode": "multipage",
+  "theme": {
+    "preset": "ejecutivo",
+    "colors": {
+      "primary": "#1D4ED8",
+      "primaryHover": "#1E40AF",
+      "accent": "#0F172A",
+      "accentSoft": "#EFF6FF"
+    }
+  },
+  "brand": {
+    "name": "Kora Arquitectura",
+    "shortName": "Kora Estudio",
+    "legalName": "Kora Arquitectura e Ingeniería de Obra S.A. de C.V.",
+    "tagline": "Proyecto arquitectónico, ingeniería ejecutiva BIM y dirección de obra con control de presupuesto y calendario.",
+    "monogram": "KR",
+    "foundedYear": "2015",
+    "credentialBadge": "DRO Certificado · Metodología BIM"
+  },
+  "contact": {
+    "domain": "estudiokora.com.mx",
+    "email": "proyectos@estudiokora.com.mx",
+    "secondaryEmail": "licitaciones@estudiokora.com.mx",
+    "phoneDisplay": "+52 722 555 0374",
+    "phoneHref": "tel:+527225550374",
+    "whatsappNumber": "5217227330557",
+    "whatsappPrefill": "Hola, quisiera agendar una reunión técnica sobre un proyecto con Kora Arquitectura.",
+    "address": "Calle Hidalgo Pte. 612, Int. 204, Centro, Toluca, Estado de México",
+    "city": "Toluca, Estado de México",
+    "zones": ["Toluca", "Metepec", "Valle de Bravo", "Poniente CDMX"],
+    "hours": "Lunes a Viernes · 9:00 a 18:00 hrs",
+    "mapsUrl": "https://maps.google.com/?q=Toluca+Centro+Estado+de+Mexico"
+  },
+  "seo": {
+    "title": "Kora Arquitectura & Dirección de Obra | Proyectos Residenciales y Corporativos",
+    "description": "Estudio de arquitectura e ingeniería ejecutiva en Toluca, Metepec y Valle de Bravo. Diseño residencial, oficinas corporativas, coordinación BIM y supervisión de obra.",
+    "businessType": "ArchitecturalService",
+    "priceRange": "$$$$",
+    "ogImage": "/images/demos/arquitectura-hero.jpg"
+  },
+  "hero": {
+    "eyebrow": "Arquitectura & Ingeniería de Obra · Toluca · Valle de Bravo · CDMX",
+    "title": "Arquitectura de alto nivel ejecutada con control financiero y precisión técnica.",
+    "subtitle": "Unimos diseño arquitectónico atemporal con ingeniería BIM y dirección de obra semanal para que su residencia, clínica o edificio corporativo se entregue en tiempo y sin desviaciones ocultas.",
+    "primaryCtaLabel": "Agendar junta de proyecto",
+    "secondaryCtaLabel": "Explorar proyectos",
+    "image": "/images/demos/arquitectura-hero.jpg",
+    "imageAlt": "Residencia contemporánea de concreto, cristal y madera diseñada por Kora Arquitectura",
+    "imageCaption": "Casa Mirador · Valle de Bravo · 480 m² · Proyecto y Dirección de Obra",
+    "highlights": [
+      "Modelado BIM para evitar cruces y retrabajos en campo",
+      "Catálogo de conceptos y explosión de insumos transparente",
+      "Reportes semanales de avance físico vs. financiero"
+    ]
+  },
+  "metrics": [
+    {
+      "value": "38,000+",
+      "label": "m² proyectados y dirigidos",
+      "detail": "Residencial, comercial, clínicas y naves corporativas"
+    },
+    {
+      "value": "±3%",
+      "label": "Variación presupuestal",
+      "detail": "Control estricto mediante catálogo de conceptos cerrado"
+    },
+    {
+      "value": "100%",
+      "label": "Coordinación BIM",
+      "detail": "Cruce estructural, hidrosanitario, eléctrico y HVAC"
+    },
+    {
+      "value": "9 años",
+      "label": "Trayectoria continua",
+      "detail": "Firma activa en Valle de Toluca y Poniente CDMX"
+    }
+  ],
+  "trustStrip": [
+    "Director Responsable de Obra (DRO) Vigente",
+    "Coordinación Ejecutiva Revit / BIM",
+    "Supervisión Fotográfica y Bitácora Semanal",
+    "Facturación CFDI 4.0 y Pólizas de Obra"
+  ],
+  "servicesSection": {
+    "eyebrow": "Alcance Técnico",
+    "title": "Del anteproyecto conceptual al cierre de bitácora y entrega de llaves.",
+    "subtitle": "Estructuramos cada proyecto en fases contratables con entregables auditables, protegiendo tanto la estética como la inversión del cliente.",
+    "items": [
+      {
+        "id": "proyecto-residencial",
+        "title": "Proyecto Arquitectónico Residencial",
+        "summary": "Diseño a medida adaptado a topografía, orientación solar, privacidad y materiales regionales duraderos como concreto aparente, piedra y madera.",
+        "idealFor": "Terrenos residenciales en Metepec, Toluca y Valle de Bravo",
+        "deliverables": [
+          "Levantamiento topográfico y análisis bioclimático",
+          "Anteproyecto arquitectónico con recorridos 3D fotorrealistas",
+          "Definición de paleta de acabados y carpintería"
+        ]
+      },
+      {
+        "id": "espacios-corporativos",
+        "title": "Arquitectura Corporativa, Oficinas y Clínicas",
+        "summary": "Adecuación de pisos corporativos, consultorios médicos y showrooms que optimizan flujos de operación, acústica e imagen de marca.",
+        "idealFor": "Empresas, consultorios médicos y desarrolladores",
+        "deliverables": [
+          "Zonificación operativa y cumplimiento normativo/protección civil",
+          "Diseño de iluminación técnica, voz/datos y climatización",
+          "Ejecución nocturna o por etapas en edificios en operación"
+        ]
+      },
+      {
+        "id": "proyecto-ejecutivo-bim",
+        "title": "Proyecto Ejecutivo e Ingeniería BIM",
+        "summary": "Desarrollo completo de ingenierías (estructural, eléctrica, hidrosanitaria, voz y datos) coordinadas en modelo 3D antes de excavar.",
+        "idealFor": "Clientes que desean licitar obra con contratistas sin sorpresas",
+        "deliverables": [
+          "Carpeta ejecutiva completa lista para licencia de construcción",
+          "Detección previa de interferencias entre instalaciones",
+          "Catálogo de conceptos, volumetrías y presupuesto base"
+        ]
+      },
+      {
+        "id": "direccion-obra",
+        "title": "Dirección y Administración de Obra",
+        "summary": "Conducción técnica y financiera en sitio mediante licitación de partidas, control de estimaciones semanales y verificación de calidad constructiva.",
+        "idealFor": "Propietarios que no pueden supervisar la obra diariamente",
+        "deliverables": [
+          "Bitácora digital semanal con evidencia fotográfica y programa Gantt",
+          "Validación técnica de estimaciones antes de cada pago",
+          "Pruebas de laboratorio en concretos, acero e instalaciones"
+        ]
+      },
+      {
+        "id": "remodelacion-llave",
+        "title": "Remodelación Integral Llave en Mano",
+        "summary": "Transformación estructural y estética de inmuebles existentes bajo contrato a precio y plazo pactado, con un solo responsable frente al cliente.",
+        "idealFor": "Residencia existente o local comercial en reconversión",
+        "deliverables": [
+          "Dictamen estructural y factibilidad de instalaciones previas",
+          "Programa acelerado de obra limpia",
+          "Garantía escrita de acabados e impermeabilización"
+        ]
+      },
+      {
+        "id": "gestoria-dro",
+        "title": "Gestoría, Licencias y Dictámenes DRO",
+        "summary": "Trámites municipales y estatales de alineamiento, uso de suelo, licencia de construcción, visto bueno de seguridad y terminación de obra.",
+        "idealFor": "Particulares, desarrolladores e inversionistas",
+        "deliverables": [
+          "Integración de expediente técnico ante desarrollo urbano",
+          "Firma de responsiva DRO y memorias de cálculo",
+          "Seguimiento de dictámenes hasta liberación oficial"
+        ]
+      }
+    ]
+  },
+  "processSection": {
+    "eyebrow": "Flujo de Trabajo",
+    "title": "Tres etapas claras para construir sin incertidumbre.",
+    "subtitle": "Separar diseño, ingeniería y ejecución permite tomar decisiones informadas antes de comprometer el presupuesto completo de obra.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Factibilidad y Programa",
+        "description": "Visitamos el predio o inmueble, revisamos normatividad municipal, orientaciones y definimos rango presupuestal realista.",
+        "duration": "Semanas 1–2"
+      },
+      {
+        "step": "02",
+        "title": "Diseño + Ejecutivo BIM",
+        "description": "Aprobado el proyecto arquitectónico, modelamos todas las ingenierías y generamos el catálogo exacto de conceptos para cotizar al centavo.",
+        "duration": "Semanas 3–10"
+      },
+      {
+        "step": "03",
+        "title": "Obra con Reporte Semanal",
+        "description": "Ejecutamos o supervisamos cada partida contra programa y entregamos reporte ejecutivo semanal de avance físico y financiero.",
+        "duration": "Ejecución en sitio"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "El Estudio",
+    "title": "Disciplina constructiva al servicio de una arquitectura honesta.",
+    "story": [
+      "Kora Arquitectura integra en un mismo estudio el oficio proyectual y el rigor de la ingeniería de costos. Sabemos que el mayor miedo al construir o adecuar un espacio corporativo es perder el control del presupuesto y los tiempos de entrega.",
+      "Desde 2015 trabajamos proyectos residenciales, médicos y corporativos en Toluca, Metepec, Valle de Bravo y el poniente de la Ciudad de México, respaldados por modelado BIM, contratos transparentes y bitácoras semanales auditables."
+    ],
+    "founder": {
+      "name": "Arq. Diego Navarro Solís",
+      "role": "Socio Fundador · Arquitectura y Dirección Técnica",
+      "credentials": "Maestro en Administración de la Construcción · DRO Registro EdoMéx · Céd. Prof. 7193405",
+      "quote": "Un buen plano no solo se ve bien en un render; resiste la realidad de la obra, envejece con dignidad y respeta el presupuesto acordado desde el día uno.",
+      "image": "/images/demos/arquitectura-estudio.jpg",
+      "imageAlt": "Mesa de trabajo con planos técnicos, muestras de materiales y maqueta en Kora Arquitectura"
+    },
+    "differentiators": [
+      {
+        "title": "Presupuesto abierto y auditable",
+        "description": "Desglosamos materiales, mano de obra y honorarios desde el catálogo de conceptos para eliminar sobrecostos sorpresa."
+      },
+      {
+        "title": "Cero improvisación en campo",
+        "description": "Resolvemos los cruces de estructura, ductos y luminarias en modelo digital BIM antes de iniciar excavación."
+      },
+      {
+        "title": "Un solo responsable técnico",
+        "description": "Desde la licencia municipal y firma DRO hasta la entrega final de garantías de obra."
+      }
+    ]
+  },
+  "casesSection": {
+    "enabled": true,
+    "eyebrow": "Obra y Proyectos",
+    "title": "Selección reciente de proyectos ejecutados.",
+    "subtitle": "Cada obra documenta superficie, ubicación y el reto técnico resuelto en diseño o ejecución.",
+    "items": [
+      {
+        "id": "casa-mirador",
+        "category": "Residencial · Valle de Bravo",
+        "title": "Casa Mirador Avándaro",
+        "location": "Avándaro, Valle de Bravo",
+        "meta": "480 m² · Entrega en 11 meses",
+        "challenge": "Terreno con pendiente pronunciada de 28% y alta humedad estacional que exigía cimentación escalonada y mínimo mantenimiento exterior.",
+        "approach": "Volumetría en dos niveles anclada con muros de contención en concreto aparente enduelado, techumbres ventiladas de acero y tzalam.",
+        "outcome": "Obra entregada dentro del 2.4% del presupuesto base y ahorro térmico pasivo durante todo el año."
+      },
+      {
+        "id": "torre-corporativa",
+        "category": "Oficinas Corporativas · Metepec",
+        "title": "Oficinas Centrales Grupo Balam",
+        "location": "Zona Comercial Metepec",
+        "meta": "720 m² · Adecuación en 14 semanas",
+        "challenge": "Acondicionar dos plantas en edificio corporativo activo para 45 colaboradores, salas de consejo acústicas y centro de datos sin afectar pisos vecinos.",
+        "approach": "Trabajo por turnos nocturnos con cancelería doble acristalada acústica, iluminación DALI regulable y modelado BIM de HVAC.",
+        "outcome": "Inicio de operaciones en fecha contractual exacta sin observaciones de administración del edificio."
+      },
+      {
+        "id": "clinica-norte",
+        "category": "Infraestructura Médica · Toluca",
+        "title": "Centro Quirúrgico Ambulatorio Santa Elena",
+        "location": "Toluca, Edo. de Méx.",
+        "meta": "390 m² · Cumplimiento COFEPRIS",
+        "challenge": "Convertir una edificación existente en clínica ambulatoria cumpliendo normativa sanitaria de flujos limpios/sucios y respaldo eléctrico.",
+        "approach": "Redistribución estructural ligera, acabados epóxicos sanitarios con curva sanitaria, planta de emergencia y dossier completo para dictamen.",
+        "outcome": "Autorización sanitaria obtenida en primera inspección y operación continua sin fallas."
+      }
+    ]
+  },
+  "testimonialsSection": {
+    "enabled": true,
+    "eyebrow": "Referencias de Clientes",
+    "title": "Respaldo de quienes nos confiaron su patrimonio o inversión.",
+    "items": [
+      {
+        "quote": "Cada viernes recibíamos el reporte con fotos, comparativo de presupuesto y avance real. Fue la primera obra en la que no tuvimos que perseguir al arquitecto ni sufrir aumentos inesperados.",
+        "author": "Ing. Carlos Montiel",
+        "role": "Propietario",
+        "organization": "Casa Mirador Avándaro",
+        "avatar": "/images/demos/testimonials/arquitectura-testimonio-1.jpg",
+        "avatarAlt": "Retrato del Ing. Carlos Montiel, propietario de Casa Mirador Avándaro"
+      },
+      {
+        "quote": "Entendieron nuestras necesidades de operación corporativa y acústica desde el primer boceto. Entregaron las oficinas listas para operar en la fecha exacta de nuestro cambio.",
+        "author": "Lic. Patricia Herrera",
+        "role": "Directora Administrativa",
+        "organization": "Grupo Balam",
+        "avatar": "/images/demos/testimonials/arquitectura-testimonio-2.jpg",
+        "avatarAlt": "Retrato de la Lic. Patricia Herrera, Directora Administrativa de Grupo Balam"
+      },
+      {
+        "quote": "Su coordinación BIM nos ahorró semanas de demoliciones en sitio porque cada ducto médico y línea eléctrica llegó resuelta en plano ejecutivo.",
+        "author": "Dr. Eduardo Santillán",
+        "role": "Socio Director",
+        "organization": "Centro Quirúrgico Santa Elena"
+      }
+    ]
+  },
+  "faqSection": {
+    "enabled": true,
+    "eyebrow": "Preguntas Frecuentes",
+    "title": "Criterios de contratación y alcance técnico.",
+    "items": [
+      {
+        "question": "¿Puedo contratar únicamente el Proyecto Arquitectónico y Ejecutivo sin construir con ustedes?",
+        "answer": "Sí. Nuestras fases son independientes. Entregamos la carpeta ejecutiva completa (planos arquitectónicos, ingenierías BIM, catálogo de conceptos y presupuesto paramétrico) para que pueda licitar o construir con quien prefiera."
+      },
+      {
+        "question": "¿Cuál es el costo aproximado de un proyecto ejecutivo completo?",
+        "answer": "Se cotiza por metro cuadrado y complejidad técnica tras revisar su terreno o inmueble. En la primera junta sin costo definimos un estimado paramétrico tanto de honorarios de proyecto como de costo estimado de construcción."
+      },
+      {
+        "question": "¿Cómo garantizan que el presupuesto de obra no se dispare a mitad de la construcción?",
+        "answer": "Trabajamos con proyecto ejecutivo terminado antes de arrancar obra, catálogo cerrado de conceptos y aprobaciones escritas para cualquier cambio solicitado por el cliente durante el proceso."
+      },
+      {
+        "question": "¿Tramitan las licencias de construcción y firma de DRO?",
+        "answer": "Sí, incluimos la integración de expediente y gestoría municipal en Toluca, Metepec, Valle de Bravo y alcaldías de CDMX, respaldado por nuestro registro vigente de Director Responsable de Obra."
+      },
+      {
+        "question": "¿Qué cobertura geográfica manejan para dirección y supervisión de obra?",
+        "answer": "Atendemos de manera presencial semanal Toluca, Metepec, Lerma, Valle de Bravo, Santa Fe y Poniente de la CDMX; para proyectos ejecutivos puros trabajamos en toda la República."
+      }
+    ]
+  },
+  "dossier": {
+    "enabled": true,
+    "subtitle": "Portafolio Técnico de Arquitectura, Ingeniería BIM y Dirección de Obra",
+    "closingNote": "Kora Arquitectura e Ingeniería de Obra · Solicite una sesión técnica inicial para evaluar su terreno o inmueble."
+  },
+  "privacy": {
+    "responsiblePerson": "Kora Arquitectura e Ingeniería de Obra S.A. de C.V.",
+    "lastUpdated": "Diciembre de 2026"
+  },
+  "demo": {
+    "enabled": true,
+    "verticalLabel": "Estudio de Arquitectura e Ingeniería",
+    "presetLabel": "Preset Ejecutivo Contemporáneo",
+    "planLabel": "Plan 2 · Multipágina + Dossier",
+    "paletteSwatches": ["#0B1120", "#1D4ED8", "#F8FAFC"],
+    "signaturePerson": {
+      "name": "Arq. Diego Navarro Solís",
+      "role": "Socio Fundador · Dirección Técnica",
+      "credential": "DRO EdoMéx · Céd. Prof. 7193405",
+      "directPhone": "+52 722 555 0374",
+      "email": "d.navarro@estudiokora.com.mx"
+    },
+    "googleMapsPreview": {
+      "category": "Estudio de arquitectura y dirección de obra",
+      "rating": "5.0",
+      "reviewsCount": "29",
+      "verifiedLabel": "Perfil verificado en Google Maps",
+      "shortDescription": "Arquitectura residencial y corporativa, ingeniería ejecutiva BIM, gestoría DRO y administración semanal de obra en Toluca y Valle de Bravo."
+    }
+  }
+}

@@ -10,3 +10,9 @@ Thumbs.db
 # Internal business documents and markdown notes
 documentos_negocio/
 *.md
+!plantilla-web/README.md
+
+# Plantilla web Astro (build & dependencies)
+plantilla-web/node_modules/
+plantilla-web/dist/
+plantilla-web/.astro/

@@ -1,0 +1,88 @@
+---
+import type { SiteConfig } from "../types/site";
+import { resolveSitePath } from "../lib/siteLoader";
+
+interface Props {
+  site: SiteConfig;
+  basePath: string;
+  showAllLink?: boolean;
+}
+
+const { site, basePath, showAllLink = true } = Astro.props;
+const casesHref = resolveSitePath(basePath, "casos", site.siteMode);
+---
+
+{site.casesSection.enabled && (
+  <section id="casos" class="py-16 sm:py-22 border-t" style="border-color: var(--border-subtle); background-color: var(--bg-surface);">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 space-y-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="max-w-2xl space-y-3">
+          <div class="eyebrow-label">{site.casesSection.eyebrow}</div>
+          <h2 class="font-display text-3xl sm:text-4xl font-medium leading-tight m-0" style="color: var(--text-main);">
+            {site.casesSection.title}
+          </h2>
+          <p class="text-base leading-relaxed m-0" style="color: var(--text-muted);">
+            {site.casesSection.subtitle}
+          </p>
+        </div>
+        {showAllLink && site.siteMode === "multipage" && (
+          <a href={casesHref} class="btn-secondary shrink-0">
+            Ver todos los casos
+          </a>
+        )}
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-7">
+        {site.casesSection.items.map((item) => (
+          <article class="surface-subtle p-7 sm:p-8 flex flex-col justify-between gap-6">
+            <div class="space-y-4">
+              <div class="flex flex-col gap-1 pb-3.5 border-b" style="border-color: var(--border-subtle);">
+                <span class="text-xs font-semibold uppercase tracking-wider" style="color: var(--brand-primary);">
+                  {item.category}
+                </span>
+                <span class="font-mono-tech text-xs" style="color: var(--text-muted);">
+                  {item.meta}
+                </span>
+              </div>
+
+              <h3 class="card-title text-lg sm:text-[1.22rem] m-0">
+                {item.title}
+              </h3>
+
+              <div class="space-y-3.5">
+                <div>
+                  <span class="text-xs font-semibold uppercase tracking-wider block mb-1" style="color: var(--text-main);">
+                    Reto inicial
+                  </span>
+                  <p class="text-sm sm:text-[15px] leading-relaxed m-0" style="color: var(--text-muted);">
+                    {item.challenge}
+                  </p>
+                </div>
+                <div>
+                  <span class="text-xs font-semibold uppercase tracking-wider block mb-1" style="color: var(--text-main);">
+                    Intervención
+                  </span>
+                  <p class="text-sm sm:text-[15px] leading-relaxed m-0" style="color: var(--text-muted);">
+                    {item.approach}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="p-4 border border-l-2"
+              style="background-color: var(--bg-surface); border-color: var(--border-subtle); border-left-color: var(--brand-primary); border-radius: var(--radius-btn);"
+            >
+              <span class="text-xs font-semibold uppercase tracking-wider block mb-1" style="color: var(--brand-primary);">
+                Resultado
+              </span>
+              <p class="text-sm sm:text-[15px] font-medium leading-relaxed m-0" style="color: var(--text-main);">
+                {item.outcome}
+              </p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

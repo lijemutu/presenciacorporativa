@@ -1,0 +1,28 @@
+---
+import type { SiteConfig } from "../types/site";
+import { getBasePath } from "../lib/siteLoader";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import AboutFounderSection from "../components/AboutFounderSection.astro";
+import MetricsTrustBand from "../components/MetricsTrustBand.astro";
+import TestimonialsSection from "../components/TestimonialsSection.astro";
+import CtaDossierBanner from "../components/CtaDossierBanner.astro";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+const basePath = getBasePath(site);
+---
+
+<BaseLayout
+  site={site}
+  pageTitle={`Firma y Dirección | ${site.brand.name}`}
+  pageDescription={site.about.title}
+  currentSection="nosotros"
+>
+  <AboutFounderSection site={site} basePath={basePath} showLinkToAbout={false} />
+  <MetricsTrustBand site={site} />
+  <TestimonialsSection site={site} />
+  <CtaDossierBanner site={site} basePath={basePath} />
+</BaseLayout>

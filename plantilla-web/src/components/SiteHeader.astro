@@ -1,0 +1,149 @@
+---
+import type { SiteConfig } from "../types/site";
+import { buildWhatsAppUrl, resolveSitePath } from "../lib/siteLoader";
+import BrandMark from "./BrandMark.astro";
+
+interface Props {
+  site: SiteConfig;
+  basePath: string;
+  currentSection?: string;
+}
+
+const { site, basePath, currentSection = "home" } = Astro.props;
+
+const navLinks = [
+  { key: "home", label: "Inicio", href: resolveSitePath(basePath, "home", site.siteMode) },
+  { key: "servicios", label: "Servicios", href: resolveSitePath(basePath, "servicios", site.siteMode) },
+  { key: "nosotros", label: "Firma", href: resolveSitePath(basePath, "nosotros", site.siteMode) },
+  ...(site.casesSection.enabled
+    ? [{ key: "casos", label: "Casos", href: resolveSitePath(basePath, "casos", site.siteMode) }]
+    : []),
+  { key: "contacto", label: "Contacto", href: resolveSitePath(basePath, "contacto", site.siteMode) },
+];
+
+const waHref = buildWhatsAppUrl(site.contact.whatsappNumber, site.contact.whatsappPrefill);
+---
+
+<header
+  class="sticky top-0 z-40 backdrop-blur-md border-b transition-colors"
+  style="background-color: color-mix(in srgb, var(--bg-page) 90%, transparent); border-color: var(--border-subtle);"
+>
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 h-18 flex items-center justify-between gap-4">
+    <a
+      href={resolveSitePath(basePath, "home", site.siteMode)}
+      class="flex items-center gap-3 text-left group no-underline"
+      style="color: var(--text-main);"
+    >
+      <BrandMark site={site} size="md" />
+      <div class="leading-tight">
+        <div class="font-display text-lg sm:text-[1.2rem] font-semibold tracking-tight group-hover:opacity-80 transition-opacity">
+          {site.brand.name}
+        </div>
+        <div class="font-mono-tech text-[10px] tracking-[0.12em] uppercase" style="color: var(--text-muted);">
+          {site.contact.city}
+        </div>
+      </div>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-7" aria-label="Navegación principal">
+      {navLinks.map((item) => {
+        const active = currentSection === item.key;
+        return (
+          <a
+            href={item.href}
+            class="text-sm font-medium transition-colors py-1 relative no-underline"
+            style={`color: ${active ? "var(--brand-primary)" : "var(--text-muted)"};`}
+          >
+            {item.label}
+            {active && (
+              <span
+                class="absolute left-0 right-0 -bottom-0.5 h-[1.5px]"
+                style="background-color: var(--brand-primary);"
+              ></span>
+            )}
+          </a>
+        );
+      })}
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <a
+        href={site.contact.phoneHref}
+        class="hidden md:inline-flex items-center gap-1.5 text-xs font-mono-tech no-underline"
+        style="color: var(--text-muted);"
+      >
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        {site.contact.phoneDisplay}
+      </a>
+
+      <a
+        href={waHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="hidden sm:inline-flex btn-primary text-xs sm:text-sm py-2.5 px-4"
+      >
+        {site.hero.primaryCtaLabel}
+      </a>
+
+      <button
+        id="mobile-menu-toggle"
+        type="button"
+        class="lg:hidden inline-flex items-center justify-center w-10 h-10 border"
+        style="border-color: var(--border-strong); border-radius: var(--radius-btn); color: var(--text-main);"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+        aria-label="Abrir menú de navegación"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div
+    id="mobile-nav-drawer"
+    class="hidden lg:hidden border-t px-5 py-5"
+    style="background-color: var(--bg-surface); border-color: var(--border-subtle);"
+  >
+    <div class="flex flex-col gap-3">
+      {navLinks.map((item) => (
+        <a
+          href={item.href}
+          class="text-base font-medium py-1.5 no-underline border-b"
+          style={`color: ${currentSection === item.key ? "var(--brand-primary)" : "var(--text-main)"}; border-color: var(--border-subtle);`}
+        >
+          {item.label}
+        </a>
+      ))}
+      <a
+        href={waHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-primary mt-2 w-full justify-center"
+      >
+        {site.hero.primaryCtaLabel}
+      </a>
+    </div>
+  </div>
+</header>
+
+<script>
+  const toggleBtn = document.getElementById("mobile-menu-toggle");
+  const drawer = document.getElementById("mobile-nav-drawer");
+  if (toggleBtn && drawer) {
+    toggleBtn.addEventListener("click", () => {
+      const isHidden = drawer.classList.contains("hidden");
+      drawer.classList.toggle("hidden", !isHidden);
+      toggleBtn.setAttribute("aria-expanded", String(isHidden));
+    });
+    drawer.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        drawer.classList.add("hidden");
+        toggleBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+</script>

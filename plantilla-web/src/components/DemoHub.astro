@@ -1,0 +1,214 @@
+---
+import "../styles/global.css";
+import { ALL_DEMOS } from "../data/demos";
+import { AGENCY_BRAND, buildAgencyWhatsAppUrl } from "../lib/siteLoader";
+
+const waGeneralUrl = buildAgencyWhatsAppUrl();
+const faviconSvg = encodeURIComponent(
+  `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect x='8' y='8' width='104' height='104' rx='24' fill='#0B1120' stroke='#2563EB' stroke-width='6'/><path d='M60 25L88 37.5V59C88 76.2 75.8 90.8 60 95.5C44.2 90.8 32 76.2 32 59V37.5L60 25Z' fill='#2563EB' fill-opacity='0.2' stroke='#38BDF8' stroke-width='5' stroke-linejoin='round'/><path d='M47 59.5L56.5 69L74.5 50.5' stroke='#10B981' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>`
+);
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muestras Vivas para Profesionistas | Presencia Corporativa</title>
+    <meta
+      name="description"
+      content="Explora 3 sitios corporativos reales en vivo para despachos contables/jurídicos, clínicas médicas/dentales y estudios de arquitectura e ingeniería."
+    />
+    <link rel="icon" type="image/svg+xml" href={`data:image/svg+xml,${faviconSvg}`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="min-h-screen flex flex-col"
+    style="background-color: #0B1120; color: #F8FAFC; font-family: 'IBM Plex Sans', system-ui, sans-serif;"
+  >
+    <header class="border-b sticky top-0 z-30 backdrop-blur-md" style="border-color: #1E293B; background-color: rgba(11, 17, 32, 0.88);">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+        <a href={`https://${AGENCY_BRAND.domain}`} class="flex items-center gap-3 no-underline text-white">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <rect x="8" y="8" width="104" height="104" rx="24" fill="#0B1120" stroke="#2563EB" stroke-width="6" />
+            <path d="M60 25L88 37.5V59C88 76.2 75.8 90.8 60 95.5C44.2 90.8 32 76.2 32 59V37.5L60 25Z" fill="#2563EB" fill-opacity="0.2" stroke="#38BDF8" stroke-width="5" stroke-linejoin="round" />
+            <path d="M47 59.5L56.5 69L74.5 50.5" stroke="#10B981" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div class="leading-tight">
+            <div style="font-family: 'IBM Plex Serif', Georgia, serif;" class="text-sm sm:text-base font-bold tracking-wide">
+              PRESENCIA <span style="color: #38BDF8;">CORPORATIVA</span>
+            </div>
+            <div style="font-family: 'IBM Plex Mono', monospace;" class="text-[10px] text-slate-400">
+              {AGENCY_BRAND.demoDomain}
+            </div>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-3">
+          <a
+            href={`https://${AGENCY_BRAND.domain}`}
+            class="hidden sm:inline-block text-xs text-slate-300 hover:text-white no-underline"
+          >
+            Sitio principal
+          </a>
+          <a
+            href={waGeneralUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2 rounded text-xs font-semibold no-underline text-white transition-colors"
+            style="background-color: #2563EB;"
+          >
+            Cotizar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="pt-14 pb-12 sm:pt-20 sm:pb-16 border-b bg-arch-grid" style="border-color: #1E293B;">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 space-y-6">
+          <div style="font-family: 'IBM Plex Mono', monospace; color: #38BDF8;" class="text-xs uppercase tracking-[0.16em] font-semibold">
+            Muestras en vivo · Profesionistas y Firmas de Servicios
+          </div>
+
+          <h1
+            style="font-family: 'IBM Plex Serif', Georgia, serif;"
+            class="text-3xl sm:text-5xl font-semibold leading-[1.1] max-w-3xl m-0 text-white"
+          >
+            Así se ve su firma profesional cuando proyecta autoridad desde el primer clic.
+          </h1>
+
+          <p class="text-base sm:text-lg leading-relaxed max-w-2xl m-0 text-slate-300">
+            Cada muestra corresponde a un estilo visual distinto sobre nuestra infraestructura llave en mano en <strong class="text-white">72 horas</strong>: sitio multipágina, correos corporativos en bandeja principal, firma HTML, Google Maps verificado y Dossier PDF.
+          </p>
+        </div>
+      </section>
+
+      <section class="py-14 sm:py-18">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-3 gap-7">
+          {ALL_DEMOS.map((demo) => {
+            const demoWaUrl = buildAgencyWhatsAppUrl(
+              `Hola, quiero un sitio y paquete corporativo como la muestra "${demo.brand.name}" (${demo.demo.presetLabel}).`
+            );
+            return (
+              <article
+                class="rounded-md border overflow-hidden flex flex-col justify-between transition-transform hover:-translate-y-0.5"
+                style="background-color: #111827; border-color: #1E293B;"
+              >
+                <div>
+                  <a href={`/${demo.slug}/`} class="block overflow-hidden aspect-[4/3] border-b" style="border-color: #1E293B;">
+                    <img
+                      src={demo.hero.image}
+                      alt={demo.hero.imageAlt}
+                      class="w-full h-full object-cover block"
+                      loading="eager"
+                    />
+                  </a>
+
+                  <div class="p-6 sm:p-7 space-y-4">
+                    <div class="flex items-center justify-between gap-2">
+                      <span style="font-family: 'IBM Plex Mono', monospace; color: #38BDF8;" class="text-xs uppercase tracking-wider font-semibold">
+                        {demo.demo.presetLabel}
+                      </span>
+                      <div class="flex items-center gap-1.5" title="Paleta de muestra">
+                        {demo.demo.paletteSwatches.map((hex) => (
+                          <span
+                            class="w-3.5 h-3.5 rounded-full border border-slate-600"
+                            style={`background-color: ${hex};`}
+                          ></span>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div>
+                      <div class="text-sm text-slate-300 mb-1">{demo.demo.verticalLabel}</div>
+                      <h2 class="text-xl sm:text-[1.35rem] font-semibold text-white m-0 tracking-tight">
+                        {demo.brand.name}
+                      </h2>
+                    </div>
+
+                    <p class="text-[15px] text-slate-200 leading-relaxed m-0">
+                      {demo.brand.tagline}
+                    </p>
+
+                    <div class="pt-3.5 border-t text-[13px] space-y-1.5 text-slate-300" style="border-color: #1E293B; font-family: 'IBM Plex Mono', monospace;">
+                      <div>Dominio: <span class="text-white">{demo.contact.domain}</span></div>
+                      <div>Correo: <span class="text-emerald-400">{demo.contact.email}</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="px-6 sm:px-7 pb-7 pt-2 flex flex-col gap-2.5">
+                  <a
+                    href={`/${demo.slug}/`}
+                    class="w-full py-2.5 px-4 rounded text-center text-sm font-semibold no-underline text-white transition-colors"
+                    style="background-color: #2563EB;"
+                  >
+                    Explorar sitio completo →
+                  </a>
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <a
+                      href={`/${demo.slug}/dossier/`}
+                      class="py-2 px-3 rounded text-center text-[13px] font-medium no-underline border text-slate-200 hover:bg-slate-800"
+                      style="border-color: #1E293B;"
+                    >
+                      Ver Dossier PDF
+                    </a>
+                    <a
+                      href={demoWaUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="py-2 px-3 rounded text-center text-[13px] font-medium no-underline border text-emerald-300 hover:bg-slate-800"
+                      style="border-color: #1E293B;"
+                    >
+                      Cotizar similar
+                    </a>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      <section class="py-12 border-t" style="border-color: #1E293B; background-color: #0F172A;">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+          <div class="space-y-2">
+            <div style="font-family: 'IBM Plex Mono', monospace; color: #38BDF8;" class="text-xs uppercase tracking-wider">
+              Qué incluye cualquier implementación
+            </div>
+            <h2 style="font-family: 'IBM Plex Serif', Georgia, serif;" class="text-2xl font-semibold text-white m-0">
+              Adaptamos el diseño a su logotipo, especialidad y ciudad en 72 horas.
+            </h2>
+            <p class="text-sm text-slate-300 m-0 leading-relaxed">
+              Disponible en modalidad <strong>Plan 1 (Landing Page de 1 página + 5 correos)</strong> o <strong>Plan 2 (Multipágina como estas demos + 10 correos + Dossier PDF)</strong>.
+            </p>
+          </div>
+          <div class="flex flex-wrap md:justify-end gap-3">
+            <a
+              href={waGeneralUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-5 py-3 rounded text-sm font-semibold no-underline text-white"
+              style="background-color: #2563EB;"
+            >
+              Pedir muestra con mi nombre por WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t py-6 text-xs text-slate-400" style="border-color: #1E293B;">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+        <span>Presencia Corporativa · {AGENCY_BRAND.domain} · {AGENCY_BRAND.email}</span>
+        <span>WhatsApp comercial: {AGENCY_BRAND.whatsappDisplay}</span>
+      </div>
+    </footer>
+  </body>
+</html>

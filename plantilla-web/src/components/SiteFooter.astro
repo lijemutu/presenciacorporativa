@@ -1,0 +1,131 @@
+---
+import type { SiteConfig } from "../types/site";
+import { buildWhatsAppUrl, resolveSitePath } from "../lib/siteLoader";
+import BrandMark from "./BrandMark.astro";
+
+interface Props {
+  site: SiteConfig;
+  basePath: string;
+}
+
+const { site, basePath } = Astro.props;
+const year = new Date().getFullYear();
+const waHref = buildWhatsAppUrl(site.contact.whatsappNumber, site.contact.whatsappPrefill);
+---
+
+<footer
+  class="border-t mt-20"
+  style="background-color: var(--bg-surface); border-color: var(--border-subtle);"
+>
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
+    <div class="md:col-span-5 space-y-4">
+      <div class="flex items-center gap-3">
+        <BrandMark site={site} size="md" />
+        <div>
+          <div class="font-display text-lg font-semibold" style="color: var(--text-main);">
+            {site.brand.name}
+          </div>
+          <div class="text-xs font-mono-tech" style="color: var(--text-muted);">
+            {site.brand.credentialBadge}
+          </div>
+        </div>
+      </div>
+      <p class="text-sm leading-relaxed max-w-md" style="color: var(--text-muted);">
+        {site.brand.tagline}
+      </p>
+      <div class="text-xs font-mono-tech pt-1" style="color: var(--text-muted);">
+        {site.brand.legalName}
+      </div>
+    </div>
+
+    <div class="md:col-span-3 space-y-3">
+      <div class="eyebrow-label">Navegación</div>
+      <ul class="space-y-2 text-sm list-none p-0 m-0">
+        <li>
+          <a href={resolveSitePath(basePath, "home", site.siteMode)} class="no-underline hover:underline" style="color: var(--text-main);">
+            Inicio
+          </a>
+        </li>
+        <li>
+          <a href={resolveSitePath(basePath, "servicios", site.siteMode)} class="no-underline hover:underline" style="color: var(--text-main);">
+            Servicios
+          </a>
+        </li>
+        <li>
+          <a href={resolveSitePath(basePath, "nosotros", site.siteMode)} class="no-underline hover:underline" style="color: var(--text-main);">
+            Firma y Dirección
+          </a>
+        </li>
+        {site.casesSection.enabled && (
+          <li>
+            <a href={resolveSitePath(basePath, "casos", site.siteMode)} class="no-underline hover:underline" style="color: var(--text-main);">
+              Casos Representativos
+            </a>
+          </li>
+        )}
+        <li>
+          <a href={resolveSitePath(basePath, "contacto", site.siteMode)} class="no-underline hover:underline" style="color: var(--text-main);">
+            Contacto
+          </a>
+        </li>
+        {site.dossier.enabled && (
+          <li>
+            <a href={resolveSitePath(basePath, "dossier", site.siteMode)} class="no-underline hover:underline font-medium" style="color: var(--brand-primary);">
+              Dossier Corporativo (PDF)
+            </a>
+          </li>
+        )}
+      </ul>
+    </div>
+
+    <div class="md:col-span-4 space-y-3">
+      <div class="eyebrow-label">Contacto Corporativo</div>
+      <div class="space-y-2 text-sm" style="color: var(--text-muted);">
+        <p class="m-0">
+          <a href={`mailto:${site.contact.email}`} class="font-mono-tech font-medium no-underline hover:underline" style="color: var(--text-main);">
+            {site.contact.email}
+          </a>
+        </p>
+        <p class="m-0">
+          <a href={site.contact.phoneHref} class="no-underline hover:underline" style="color: var(--text-main);">
+            {site.contact.phoneDisplay}
+          </a>
+          {" · "}
+          <a href={waHref} target="_blank" rel="noopener noreferrer" class="font-medium no-underline hover:underline" style="color: var(--brand-primary);">
+            WhatsApp Directo
+          </a>
+        </p>
+        <p class="m-0 leading-relaxed">{site.contact.address}</p>
+        <p class="m-0 text-xs">{site.contact.hours}</p>
+        <p class="m-0 text-xs pt-1">
+          Cobertura: {site.contact.zones.join(" · ")}
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="border-t" style="border-color: var(--border-subtle);">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs" style="color: var(--text-muted);">
+      <div>
+        © {year} {site.brand.legalName}. Todos los derechos reservados.
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a
+          href={resolveSitePath(basePath, "aviso-de-privacidad", site.siteMode)}
+          class="no-underline hover:underline"
+          style="color: var(--text-main);"
+        >
+          Aviso de Privacidad
+        </a>
+        {site.demo.enabled && (
+          <span class="font-mono-tech text-[11px] opacity-80">
+            Muestra ilustrativa · Arquitectura por{" "}
+            <a href="https://presenciacorporativa.com.mx" target="_blank" rel="noopener noreferrer" class="underline" style="color: var(--brand-primary);">
+              Presencia Corporativa
+            </a>
+          </span>
+        )}
+      </div>
+    </div>
+  </div>
+</footer>

@@ -810,6 +810,134 @@ section {
   color: var(--ink-muted);
 }
 
+/* Live Demos Showcase Grid */
+.live-demos-wrap {
+  padding-top: 16px;
+}
+
+.live-demos-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.live-demos-head-copy {
+  max-width: 640px;
+}
+
+.live-demos-head-copy h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 600;
+  line-height: 1.18;
+  margin-bottom: 10px;
+}
+
+.live-demos-head-copy p {
+  font-size: 16px;
+  line-height: 1.62;
+  color: var(--ink-muted);
+}
+
+.demos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.demo-card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.demo-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.demo-thumb {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+
+.demo-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.demo-card-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px;
+}
+
+.demo-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.demo-preset-tag {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.demo-vertical {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.demo-card-body h4 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.28;
+  color: var(--ink);
+  margin-top: 2px;
+}
+
+.demo-card-body p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+.demo-card-meta {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--ink);
+  padding-top: 10px;
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+}
+
+.demo-card-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  padding-top: 6px;
+}
+
 /* 4. Packages & 3-Step Timeline */
 .packages-section {
   border-top: 1px solid var(--line);
@@ -1156,6 +1284,7 @@ section {
 
   .hero-grid,
   .outcomes-grid,
+  .demos-grid,
   .pricing-grid,
   .process-strip,
   .sample-grid {

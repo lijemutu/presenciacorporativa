@@ -1,0 +1,22 @@
+---
+import type { SiteConfig } from "../types/site";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ContactSection from "../components/ContactSection.astro";
+import FaqSection from "../components/FaqSection.astro";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+---
+
+<BaseLayout
+  site={site}
+  pageTitle={`Contacto | ${site.brand.name}`}
+  pageDescription={`Contacto directo con ${site.brand.name} en ${site.contact.city}.`}
+  currentSection="contacto"
+>
+  <ContactSection site={site} />
+  <FaqSection site={site} />
+</BaseLayout>

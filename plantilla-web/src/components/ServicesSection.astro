@@ -1,0 +1,83 @@
+---
+import type { SiteConfig } from "../types/site";
+import { resolveSitePath } from "../lib/siteLoader";
+
+interface Props {
+  site: SiteConfig;
+  basePath: string;
+  detailed?: boolean;
+}
+
+const { site, basePath, detailed = false } = Astro.props;
+const servicesHref = resolveSitePath(basePath, "servicios", site.siteMode);
+const contactHref = resolveSitePath(basePath, "contacto", site.siteMode);
+---
+
+<section id="servicios" class="py-16 sm:py-22">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 space-y-12">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+      <div class="max-w-2xl space-y-3">
+        <div class="eyebrow-label">{site.servicesSection.eyebrow}</div>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium leading-tight m-0" style="color: var(--text-main);">
+          {site.servicesSection.title}
+        </h2>
+        <p class="text-base leading-relaxed m-0" style="color: var(--text-muted);">
+          {site.servicesSection.subtitle}
+        </p>
+      </div>
+      {!detailed && site.siteMode === "multipage" && (
+        <a href={servicesHref} class="btn-secondary shrink-0">
+          Ver detalle de servicios
+        </a>
+      )}
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+      {site.servicesSection.items.map((service, index) => (
+        <article class="surface-card p-7 sm:p-8 flex flex-col justify-between gap-6 transition-colors">
+          <div class="space-y-4">
+            <div class="space-y-2.5">
+              <span
+                class="inline-flex items-center px-2.5 py-0.5 font-mono-tech text-xs font-semibold"
+                style="background-color: var(--brand-soft); color: var(--brand-primary); border-radius: var(--radius-btn);"
+              >
+                0{index + 1}
+              </span>
+              <h3 class="card-title text-lg sm:text-[1.22rem] m-0">
+                {service.title}
+              </h3>
+              <p class="text-xs font-medium m-0" style="color: var(--brand-primary);">
+                Ideal para: <span style="color: var(--text-muted);">{service.idealFor}</span>
+              </p>
+            </div>
+
+            <p class="card-body m-0">
+              {service.summary}
+            </p>
+          </div>
+
+          <div class="pt-5 border-t space-y-2.5" style="border-color: var(--border-subtle);">
+            <div class="text-xs font-semibold uppercase tracking-wider" style="color: var(--text-main);">
+              {detailed ? "Entregables incluidos" : "Alcance clave"}
+            </div>
+            <ul class="space-y-2 list-none p-0 m-0">
+              {(detailed ? service.deliverables : service.deliverables.slice(0, 2)).map((item) => (
+                <li class="flex items-start gap-2.5 text-sm leading-relaxed" style="color: var(--text-muted);">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full shrink-0" style="background-color: var(--brand-primary);"></span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            {detailed && (
+              <div class="pt-3">
+                <a href={contactHref} class="text-sm font-semibold no-underline hover:underline" style="color: var(--brand-primary);">
+                  Solicitar este servicio →
+                </a>
+              </div>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

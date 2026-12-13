@@ -1,0 +1,41 @@
+---
+import type { SiteConfig } from "../types/site";
+import { getBasePath } from "../lib/siteLoader";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HeroSection from "../components/HeroSection.astro";
+import MetricsTrustBand from "../components/MetricsTrustBand.astro";
+import ServicesSection from "../components/ServicesSection.astro";
+import ProcessSection from "../components/ProcessSection.astro";
+import AboutFounderSection from "../components/AboutFounderSection.astro";
+import CasesSection from "../components/CasesSection.astro";
+import TestimonialsSection from "../components/TestimonialsSection.astro";
+import FaqSection from "../components/FaqSection.astro";
+import CtaDossierBanner from "../components/CtaDossierBanner.astro";
+import ContactSection from "../components/ContactSection.astro";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+const basePath = getBasePath(site);
+---
+
+<BaseLayout site={site} currentSection="home">
+  <HeroSection site={site} basePath={basePath} />
+  <MetricsTrustBand site={site} />
+  <ServicesSection site={site} basePath={basePath} detailed={site.siteMode === "landing"} />
+  <ProcessSection site={site} />
+  <AboutFounderSection site={site} basePath={basePath} showLinkToAbout={site.siteMode === "multipage"} />
+  <CasesSection site={site} basePath={basePath} showAllLink={site.siteMode === "multipage"} />
+  <TestimonialsSection site={site} />
+  <FaqSection site={site} />
+  {site.siteMode === "multipage" ? (
+    <CtaDossierBanner site={site} basePath={basePath} />
+  ) : (
+    <>
+      <CtaDossierBanner site={site} basePath={basePath} />
+      <ContactSection site={site} />
+    </>
+  )}
+</BaseLayout>

@@ -1,0 +1,340 @@
+{
+  "slug": "clinica-lumina",
+  "siteMode": "multipage",
+  "theme": {
+    "preset": "clinico",
+    "colors": {
+      "primary": "#1E5B55",
+      "primaryHover": "#164641",
+      "accent": "#B8956A",
+      "accentSoft": "#EBF2F0"
+    }
+  },
+  "brand": {
+    "name": "Lúmina Odontología",
+    "shortName": "Lúmina Dental",
+    "legalName": "Lúmina Especialidades Odontológicas S.A. de C.V.",
+    "tagline": "Odontología restaurativa, implantología digital y estética conservadora con trato sereno y transparente.",
+    "monogram": "LÚ",
+    "foundedYear": "2017",
+    "credentialBadge": "Especialistas Certificados UNAM · Escáner 3D"
+  },
+  "contact": {
+    "domain": "clinicalumina.com.mx",
+    "email": "citas@clinicalumina.com.mx",
+    "secondaryEmail": "recepcion@clinicalumina.com.mx",
+    "phoneDisplay": "+52 722 555 0291",
+    "phoneHref": "tel:+527225550291",
+    "whatsappNumber": "5217227330557",
+    "whatsappPrefill": "Hola, me gustaría agendar una cita de valoración en Lúmina Odontología.",
+    "address": "Paseo San Isidro 418, Col. Providencia, Metepec, Estado de México",
+    "city": "Metepec, Estado de México",
+    "zones": ["Providencia Metepec", "Toluca", "San Mateo Atenco", "Galaxia / Zona Dorada"],
+    "hours": "Lun a Vie 9:30–19:30 hrs · Sáb 9:00–14:30 hrs",
+    "mapsUrl": "https://maps.google.com/?q=Providencia+Metepec+Estado+de+Mexico"
+  },
+  "seo": {
+    "title": "Lúmina Odontología Especializada | Clínica Dental Boutique en Metepec",
+    "description": "Clínica dental de especialidades en Providencia, Metepec. Diseño de sonrisa conservador, implantes guiados 3D, ortodoncia invisible y endodoncia microscópica.",
+    "businessType": "Dentist",
+    "priceRange": "$$$",
+    "ogImage": "/images/demos/clinica-hero.jpg"
+  },
+  "hero": {
+    "eyebrow": "Clínica Dental de Especialidades · Providencia, Metepec",
+    "title": "Odontología de alta precisión en un entorno diseñado para su tranquilidad.",
+    "subtitle": "Integramos diagnóstico digital 3D, especialistas certificados en un mismo lugar y planes de tratamiento explicados con claridad desde la primera cita.",
+    "primaryCtaLabel": "Agendar valoración digital",
+    "secondaryCtaLabel": "Conocer especialidades",
+    "image": "/images/demos/clinica-hero.jpg",
+    "imageAlt": "Consultorio minimalista iluminado con luz natural en Lúmina Odontología",
+    "imageCaption": "Protocolos de esterilización hospitalaria · Estacionamiento privado en Providencia",
+    "highlights": [
+      "Escaneo intraoral 3D sin pastas incómodas",
+      "Presupuesto cerrado y por etapas antes de iniciar",
+      "Citas puntuales sin salas de espera saturadas"
+    ]
+  },
+  "metrics": [
+    {
+      "value": "4.9★",
+      "label": "Valoración de pacientes",
+      "detail": "Basada en reseñas verificadas en Google Maps"
+    },
+    {
+      "value": "4",
+      "label": "Especialistas en sede",
+      "detail": "Rehabilitación, endodoncia, periodoncia y ortodoncia"
+    },
+    {
+      "value": "3D",
+      "label": "Flujo digital completo",
+      "detail": "Simulación estética y planeación guiada por tomografía"
+    },
+    {
+      "value": "0",
+      "label": "Sorpresas de presupuesto",
+      "detail": "Plan escrito con alternativas y tiempos reales"
+    }
+  ],
+  "trustStrip": [
+    "Especialistas egresados UNAM y UIC",
+    "Esterilización clase B trazable por paciente",
+    "Facturación CFDI inmediata para deducibilidad médica",
+    "Convenio con aseguradoras de reembolso"
+  ],
+  "servicesSection": {
+    "eyebrow": "Especialidades Clínicas",
+    "title": "Tratamientos conservadores centrados en función y estética natural.",
+    "subtitle": "Trabajamos bajo criterios mínimamente invasivos para preservar la estructura dental natural y lograr resultados armónicos.",
+    "items": [
+      {
+        "id": "diseno-sonrisa",
+        "title": "Diseño de Sonrisa y Carillas Cerámicas",
+        "summary": "Rehabilitación estética ultrafina planeada digitalmente para armonizar proporciones faciales sin desgastes innecesarios ni resultados artificiales.",
+        "idealFor": "Pacientes que buscan corregir color, forma o desgaste dental",
+        "deliverables": [
+          "Prueba estética previa en boca (Mock-up) antes de tocar el diente",
+          "Cerámica feldespática o disilicato de litio de laboratorio certificado",
+          "Fotografía clínica y seguimiento post-cementado"
+        ]
+      },
+      {
+        "id": "implantologia-guiada",
+        "title": "Implantología Guiada por Computadora",
+        "summary": "Reposición fija de piezas dentales mediante guías quirúrgicas 3D impresas a medida, logrando cirugías más precisas y recuperaciones confortables.",
+        "idealFor": "Pérdida unitaria o múltiple de piezas dentales",
+        "deliverables": [
+          "Evaluación ósea con tomografía volumétrica CBCT",
+          "Implantes de titanio grado médico con garantía de fabricante",
+          "Corona definitiva libre de metal en tono natural"
+        ]
+      },
+      {
+        "id": "ortodoncia-invisible",
+        "title": "Ortodoncia Invisible con Alineadores",
+        "summary": "Alineación dental discreta, removible e higiénica mediante secuencias digitales personalizadas, ideal para adultos y ejecutivos.",
+        "idealFor": "Apiñamiento, mordida cruzada o recidiva de brackets",
+        "deliverables": [
+          "Simulación 3D del resultado esperado desde la cita de diagnóstico",
+          "Controles programados cada 6 a 8 semanas",
+          "Juego de retenedores digitales al finalizar"
+        ]
+      },
+      {
+        "id": "endodoncia-microscopica",
+        "title": "Endodoncia bajo Microscopio Clínico",
+        "summary": "Tratamiento de conductos asistido por magnificación óptica y ultrasonido para salvar piezas comprometidas con máxima precisión y confort.",
+        "idealFor": "Dolor agudo, infecciones periapicales o retratamientos",
+        "deliverables": [
+          "Anestesia local confortable y aislamiento absoluto",
+          "Localización de conductos accesorios bajo microscopio",
+          "Sellado biocerámico y reporte radiográfico para su rehabilitador"
+        ]
+      },
+      {
+        "id": "periodoncia-estetica",
+        "title": "Periodoncia y Microcirugía Gingival",
+        "summary": "Control integral de encías, tratamiento de recesiones y mantenimiento periodontal para proteger el soporte óseo de dientes e implantes.",
+        "idealFor": "Sangrado gingival, movilidad dental o sonrisa gingival",
+        "deliverables": [
+          "Sondeo periodontal digital pieza por pieza",
+          "Terapia ultrasónica indolora y profilaxis guiada",
+          "Programa semestral de mantenimiento preventivo"
+        ]
+      },
+      {
+        "id": "diagnostico-digital",
+        "title": "Valoración Integral y Check-up Digital",
+        "summary": "Primera consulta estructurada de 45 minutos con fotografía clínica, escaneo 3D y explicación visual en pantalla de cada hallazgo.",
+        "idealFor": "Pacientes nuevos o segundas opiniones clínicas",
+        "deliverables": [
+          "Modelo digital 3D de su dentadura en minutos",
+          "Plan maestro priorizado por urgencia médica y estética",
+          "Cotización desglosada y factura deducible"
+        ]
+      }
+    ]
+  },
+  "processSection": {
+    "eyebrow": "Experiencia Lúmina",
+    "title": "Tres pasos claros desde su primera visita.",
+    "subtitle": "Sabemos que ir al odontólogo puede generar incertidumbre; por eso explicamos cada etapa sin prisas ni tecnicismos.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Valoración y escaneo 3D",
+        "description": "Conversamos sobre sus objetivos, tomamos registro fotográfico y escaneamos su sonrisa en 5 minutos sin moldes de pasta.",
+        "duration": "45 minutos"
+      },
+      {
+        "step": "02",
+        "title": "Diagnóstico visual y presupuesto",
+        "description": "Revisamos juntos sus imágenes en pantalla y le entregamos un plan escrito por fases, tiempos reales y opciones claras.",
+        "duration": "Mismo día"
+      },
+      {
+        "step": "03",
+        "title": "Atención coordinada entre especialistas",
+        "description": "Si su caso requiere más de un especialista, todos trabajan sobre el mismo expediente digital en la misma clínica.",
+        "duration": "Citas puntuales"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Dirección Clínica",
+    "title": "Precisión médica acompañada de trato humano y calma.",
+    "story": [
+      "Lúmina Odontología nació en Metepec para sustituir la experiencia apresurada de las franquicias dentales por una práctica clínica serena, honesta y altamente especializada.",
+      "Cada paciente es atendido en cubículos privados con luz natural, protocolos estrictos de bioseguridad y materiales de laboratorio cerámico de primera línea. Creemos en explicar lo que realmente necesita su boca y evitar sobretratamientos."
+    ],
+    "founder": {
+      "name": "Dra. Valeria Mendoza Ríos",
+      "role": "Directora Clínica · Rehabilitación Oral y Estética",
+      "credentials": "Especialidad en Prótesis Bucal e Implantología (UNAM) · Céd. Esp. 8914022",
+      "quote": "La mejor odontología es la que pasa desapercibida: dientes sanos, encías estables y una sonrisa natural que respeta los rasgos propios de cada persona.",
+      "image": "/images/demos/clinica-doctora.jpg",
+      "imageAlt": "Retrato editorial de la Dra. Valeria Mendoza Ríos en Lúmina Odontología"
+    },
+    "differentiators": [
+      {
+        "title": "Criterio conservador honesto",
+        "description": "Priorizamos preservar su diente natural mediante técnicas adhesivas antes de proponer coronas o extracciones innecesarias."
+      },
+      {
+        "title": "Tiempo exclusivo para usted",
+        "description": "Agendamos con márgenes amplios para que nunca espere más de 10 minutos ni sienta prisa durante su consulta."
+      },
+      {
+        "title": "Trazabilidad y factura médica",
+        "description": "Entregamos certificados de materiales e implantes junto con su CFDI 4.0 listo para deducción anual o reembolso."
+      }
+    ]
+  },
+  "casesSection": {
+    "enabled": true,
+    "eyebrow": "Casos Clínicos",
+    "title": "Rehabilitaciones planeadas con enfoque conservador.",
+    "subtitle": "Ejemplos reales de coordinación interdisciplinaria entre nuestros especialistas en sede.",
+    "items": [
+      {
+        "id": "caso-carillas",
+        "category": "Estética Dental · Metepec",
+        "title": "Armonización anterior con 6 carillas cerámicas ultrafinas",
+        "location": "Rehabilitación Oral",
+        "meta": "3 citas · Cero sensibilidad postoperatoria",
+        "challenge": "Paciente ejecutiva con fracturas incisales antiguas y manchas en resinas previas que buscaba mejorar su sonrisa sin lucir artificial.",
+        "approach": "Blanqueamiento conservador previo, prueba estética en boca (mock-up) aprobada por la paciente y carillas feldespáticas de 0.3 mm.",
+        "outcome": "Integración natural de color y textura con preservación de más del 90% del esmalte dental."
+      },
+      {
+        "id": "caso-implante",
+        "category": "Implantología Digital · Toluca",
+        "title": "Implante unitario con guía quirúrgica 3D y provisional inmediato",
+        "location": "Cirugía e Implantología",
+        "meta": "Cirugía de 35 min sin suturas extensas",
+        "challenge": "Pérdida de premolar superior por fractura vertical en paciente con agenda laboral saturada y temor a inflamación.",
+        "approach": "Planeación digital cruzando tomografía CBCT y escaneo intraoral para fabricar guía quirúrgica exacta de inserción.",
+        "outcome": "Colocación atraumática en una sola sesión, mínima molestia y corona definitiva de zirconia a las 12 semanas."
+      },
+      {
+        "id": "caso-ortodoncia",
+        "category": "Ortodoncia Invisible · Providencia",
+        "title": "Corrección de apiñamiento adulto en 10 meses con alineadores",
+        "location": "Ortodoncia Digital",
+        "meta": "Sin brackets ni urgencias por alambres",
+        "challenge": "Directivo que viajaba cada dos semanas y requería corregir apiñamiento inferior y desgaste por mala oclusión.",
+        "approach": "Secuencia de 20 pares de alineadores transparentes con monitoreo clínico bimestral y guarda oclusal nocturna al término.",
+        "outcome": "Alineación funcional completa y alivio de sobrecarga muscular mandibular."
+      }
+    ]
+  },
+  "testimonialsSection": {
+    "enabled": true,
+    "eyebrow": "Experiencias de Pacientes",
+    "title": "Lo que más destacan quienes nos visitan.",
+    "items": [
+      {
+        "quote": "Desde que entras sientes paz, nada que ver con un consultorio frío. La Dra. Valeria me enseñó mis dientes en 3D y por primera vez entendí exactamente qué necesitaba y qué no.",
+        "author": "Sofía Villalobos",
+        "role": "Paciente de Rehabilitación Estética",
+        "organization": "Metepec",
+        "avatar": "/images/demos/testimonials/clinica-testimonio-1.jpg",
+        "avatarAlt": "Retrato de Sofía Villalobos, paciente de Rehabilitación Estética en Lúmina Odontología"
+      },
+      {
+        "quote": "Me atendieron un implante con cirugía guiada y al día siguiente pude trabajar normal. La puntualidad y el seguimiento por WhatsApp fueron impecables.",
+        "author": "Lic. Alejandro Reyes",
+        "role": "Paciente de Implantología",
+        "organization": "Toluca",
+        "avatar": "/images/demos/testimonials/clinica-testimonio-2.jpg",
+        "avatarAlt": "Retrato del Lic. Alejandro Reyes, paciente de Implantología en Lúmina Odontología"
+      },
+      {
+        "quote": "Llevo a toda mi familia por la transparencia en precios y la higiene del lugar. Siempre cumplen con los horarios y entregan factura al instante.",
+        "author": "Mariana Castellanos",
+        "role": "Paciente de Ortodoncia",
+        "organization": "San Mateo Atenco",
+        "avatar": "/images/demos/testimonials/clinica-testimonio-3.jpg",
+        "avatarAlt": "Retrato de Mariana Castellanos, paciente de Ortodoncia en Lúmina Odontología"
+      }
+    ]
+  },
+  "faqSection": {
+    "enabled": true,
+    "eyebrow": "Dudas Frecuentes",
+    "title": "Información práctica antes de su cita.",
+    "items": [
+      {
+        "question": "¿Qué incluye la primera cita de valoración?",
+        "answer": "Incluye historia clínica completa, exploración con cámara intraoral, escaneo digital 3D cuando el caso lo requiere y la entrega de un plan de tratamiento por escrito con presupuesto transparente."
+      },
+      {
+        "question": "¿Cuentan con estacionamiento y acceso cómodo?",
+        "answer": "Sí, nuestra clínica en Col. Providencia, Metepec cuenta con cajones de estacionamiento privados a pie de calle para su comodidad y seguridad."
+      },
+      {
+        "question": "¿Emiten factura electrónica para deducción personal o seguros de gastos médicos?",
+        "answer": "Sí. Emitimos CFDI 4.0 con clave fiscal de honorarios médicos/dentales el mismo día de su pago y proporcionamos informes médicos firmados para trámites de reembolso."
+      },
+      {
+        "question": "¿Ofrecen planes de pago por etapas o meses sin intereses?",
+        "answer": "Los tratamientos de ortodoncia, implantes y rehabilitación se estructuran por etapas clínicas conforme avanza el procedimiento, y aceptamos tarjetas participantes a meses sin intereses."
+      },
+      {
+        "question": "¿Atienden urgencias dentales?",
+        "answer": "Reservamos espacios diarios para dolor agudo, fracturas dentales o descementado de coronas. Escríbanos por WhatsApp para asignarle el primer horario disponible del día."
+      }
+    ]
+  },
+  "dossier": {
+    "enabled": true,
+    "subtitle": "Guía de Especialidades Clínicas, Tecnología 3D y Protocolos de Atención",
+    "closingNote": "Lúmina Odontología Especializada · Citas programadas en Providencia, Metepec. Solicite su valoración por WhatsApp."
+  },
+  "privacy": {
+    "responsiblePerson": "Lúmina Especialidades Odontológicas S.A. de C.V.",
+    "lastUpdated": "Diciembre de 2026"
+  },
+  "demo": {
+    "enabled": true,
+    "verticalLabel": "Clínica Dental de Especialidades",
+    "presetLabel": "Preset Clínico-Arquitectónico",
+    "planLabel": "Plan 2 · Multipágina + Dossier",
+    "paletteSwatches": ["#FAFBF9", "#1E5B55", "#B8956A"],
+    "signaturePerson": {
+      "name": "Dra. Valeria Mendoza Ríos",
+      "role": "Directora Clínica · Rehabilitación Oral",
+      "credential": "UNAM · Céd. Esp. 8914022",
+      "directPhone": "+52 722 555 0291",
+      "email": "dra.mendoza@clinicalumina.com.mx"
+    },
+    "googleMapsPreview": {
+      "category": "Clínica dental · Rehabilitación e Implantes",
+      "rating": "4.9",
+      "reviewsCount": "118",
+      "verifiedLabel": "Perfil verificado en Google Maps",
+      "shortDescription": "Clínica dental boutique en Providencia, Metepec. Escáner 3D, diseño de sonrisa conservador, implantes guiados y ortodoncia invisible."
+    }
+  }
+}

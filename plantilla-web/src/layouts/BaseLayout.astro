@@ -1,0 +1,108 @@
+---
+import "../styles/global.css";
+import type { SiteConfig } from "../types/site";
+import { getBasePath } from "../lib/siteLoader";
+import DemoBar from "../components/DemoBar.astro";
+import PackagePreviewModal from "../components/PackagePreviewModal.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import FloatingWhatsApp from "../components/FloatingWhatsApp.astro";
+
+interface Props {
+  site: SiteConfig;
+  pageTitle?: string;
+  pageDescription?: string;
+  currentSection?: "home" | "servicios" | "nosotros" | "casos" | "contacto" | "privacidad";
+  hideChrome?: boolean;
+}
+
+const {
+  site,
+  pageTitle = site.seo.title,
+  pageDescription = site.seo.description,
+  currentSection = "home",
+  hideChrome = false,
+} = Astro.props;
+
+const basePath = getBasePath(site);
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site || `https://${site.contact.domain}`).toString();
+const ogImageUrl = new URL(
+  site.seo.ogImage || site.hero.image,
+  Astro.site || `https://${site.contact.domain}`
+).toString();
+
+const inlineBrandVars = [
+  `--brand-primary: ${site.theme.colors.primary}`,
+  `--brand-primary-hover: ${site.theme.colors.primaryHover}`,
+  `--brand-accent: ${site.theme.colors.accent}`,
+  `--brand-soft: ${site.theme.colors.accentSoft || "#EFF6FF"}`,
+].join("; ");
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": site.seo.businessType || "LocalBusiness",
+  name: site.brand.name,
+  legalName: site.brand.legalName,
+  description: site.seo.description,
+  url: canonicalUrl,
+  telephone: site.contact.phoneDisplay,
+  email: site.contact.email,
+  priceRange: site.seo.priceRange || "$$$",
+  areaServed: site.contact.zones,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: site.contact.address,
+    addressLocality: site.contact.city,
+    addressCountry: "MX",
+  },
+  openingHours: site.contact.hours,
+  image: ogImageUrl,
+};
+
+const faviconSvg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='${encodeURIComponent(site.theme.colors.primary)}'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='24' font-weight='bold' fill='%23FFFFFF'>${encodeURIComponent(site.brand.monogram)}</text></svg>`;
+---
+
+<!doctype html>
+<html lang="es-MX" data-preset={site.theme.preset} style={inlineBrandVars}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href={`data:image/svg+xml,${faviconSvg}`} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    {!hideChrome && site.demo.enabled && <DemoBar site={site} />}
+    {!hideChrome && <SiteHeader site={site} basePath={basePath} currentSection={currentSection} />}
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    {!hideChrome && <SiteFooter site={site} basePath={basePath} />}
+    {!hideChrome && <FloatingWhatsApp site={site} />}
+    {!hideChrome && site.demo.enabled && <PackagePreviewModal site={site} basePath={basePath} />}
+  </body>
+</html>

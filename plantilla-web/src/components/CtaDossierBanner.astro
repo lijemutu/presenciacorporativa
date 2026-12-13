@@ -1,0 +1,58 @@
+---
+import type { SiteConfig } from "../types/site";
+import { buildWhatsAppUrl, resolveSitePath } from "../lib/siteLoader";
+
+interface Props {
+  site: SiteConfig;
+  basePath: string;
+}
+
+const { site, basePath } = Astro.props;
+const waHref = buildWhatsAppUrl(site.contact.whatsappNumber, site.contact.whatsappPrefill);
+const dossierHref = resolveSitePath(basePath, "dossier", site.siteMode);
+const contactHref = resolveSitePath(basePath, "contacto", site.siteMode);
+---
+
+<section class="py-16 sm:py-20">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <div
+      class="p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8"
+      style="background-color: var(--bg-inverse); color: var(--text-inverse); border-radius: var(--radius-card);"
+    >
+      <div class="max-w-2xl space-y-3">
+        <div class="font-mono-tech text-xs uppercase tracking-[0.14em]" style="color: #93C5FD;">
+          {site.brand.name} · {site.contact.city}
+        </div>
+        <h2 class="font-display text-2xl sm:text-4xl font-medium leading-tight m-0 text-white">
+          ¿Listo para dar el siguiente paso con respaldo formal?
+        </h2>
+        <p class="text-sm sm:text-base leading-relaxed m-0" style="color: #CBD5E1;">
+          Escríbanos directamente por WhatsApp, envíenos su consulta desde la sección de contacto o descargue nuestro Dossier Corporativo en PDF.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 shrink-0">
+        <a href={waHref} target="_blank" rel="noopener noreferrer" class="btn-primary">
+          {site.hero.primaryCtaLabel}
+        </a>
+        {site.dossier.enabled ? (
+          <a
+            href={dossierHref}
+            class="btn-secondary"
+            style="color: #F8FAFC; border-color: rgba(248, 250, 252, 0.35); background-color: transparent;"
+          >
+            Ver Dossier PDF
+          </a>
+        ) : (
+          <a
+            href={contactHref}
+            class="btn-secondary"
+            style="color: #F8FAFC; border-color: rgba(248, 250, 252, 0.35); background-color: transparent;"
+          >
+            Ir a Contacto
+          </a>
+        )}
+      </div>
+    </div>
+  </div>
+</section>

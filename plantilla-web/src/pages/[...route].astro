@@ -1,0 +1,80 @@
+---
+import type { SiteConfig } from "../types/site";
+import { ALL_DEMOS } from "../data/demos";
+import { getActiveClientConfig, getBuildTarget } from "../lib/siteLoader";
+import HomeView from "../views/HomeView.astro";
+import ServicesView from "../views/ServicesView.astro";
+import AboutView from "../views/AboutView.astro";
+import CasesView from "../views/CasesView.astro";
+import ContactView from "../views/ContactView.astro";
+import PrivacyView from "../views/PrivacyView.astro";
+import DossierPageView from "../views/DossierPageView.astro";
+
+type RouteSection =
+  | "home"
+  | "servicios"
+  | "nosotros"
+  | "casos"
+  | "contacto"
+  | "aviso-de-privacidad"
+  | "dossier";
+
+interface PathProps {
+  site: SiteConfig;
+  section: RouteSection;
+}
+
+export function getStaticPaths() {
+  const target = getBuildTarget();
+  const paths: Array<{ params: { route: string }; props: PathProps }> = [];
+
+  if (target === "client") {
+    const site = getActiveClientConfig();
+    if (site.siteMode === "multipage") {
+      paths.push({ params: { route: "servicios" }, props: { site, section: "servicios" } });
+      paths.push({ params: { route: "nosotros" }, props: { site, section: "nosotros" } });
+      if (site.casesSection.enabled) {
+        paths.push({ params: { route: "casos" }, props: { site, section: "casos" } });
+      }
+      paths.push({ params: { route: "contacto" }, props: { site, section: "contacto" } });
+    }
+    paths.push({
+      params: { route: "aviso-de-privacidad" },
+      props: { site, section: "aviso-de-privacidad" },
+    });
+    if (site.dossier.enabled) {
+      paths.push({ params: { route: "dossier" }, props: { site, section: "dossier" } });
+    }
+    return paths;
+  }
+
+  for (const demo of ALL_DEMOS) {
+    paths.push({ params: { route: demo.slug }, props: { site: demo, section: "home" } });
+    paths.push({ params: { route: `${demo.slug}/servicios` }, props: { site: demo, section: "servicios" } });
+    paths.push({ params: { route: `${demo.slug}/nosotros` }, props: { site: demo, section: "nosotros" } });
+    if (demo.casesSection.enabled) {
+      paths.push({ params: { route: `${demo.slug}/casos` }, props: { site: demo, section: "casos" } });
+    }
+    paths.push({ params: { route: `${demo.slug}/contacto` }, props: { site: demo, section: "contacto" } });
+    paths.push({
+      params: { route: `${demo.slug}/aviso-de-privacidad` },
+      props: { site: demo, section: "aviso-de-privacidad" },
+    });
+    if (demo.dossier.enabled) {
+      paths.push({ params: { route: `${demo.slug}/dossier` }, props: { site: demo, section: "dossier" } });
+    }
+  }
+
+  return paths;
+}
+
+const { site, section } = Astro.props as PathProps;
+---
+
+{section === "home" && <HomeView site={site} />}
+{section === "servicios" && <ServicesView site={site} />}
+{section === "nosotros" && <AboutView site={site} />}
+{section === "casos" && <CasesView site={site} />}
+{section === "contacto" && <ContactView site={site} />}
+{section === "aviso-de-privacidad" && <PrivacyView site={site} />}
+{section === "dossier" && <DossierPageView site={site} />}
