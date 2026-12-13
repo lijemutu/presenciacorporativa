@@ -1,5 +1,6 @@
 ---
 import type { SiteConfig } from "../types/site";
+import { withBase } from "../lib/siteLoader";
 
 interface Props {
   site: SiteConfig;
@@ -50,7 +51,7 @@ function getInitials(name: string): string {
             <figcaption class="pt-5 border-t flex items-center gap-3.5" style="border-color: var(--border-subtle);">
               {item.avatar ? (
                 <img
-                  src={item.avatar}
+                  src={withBase(item.avatar)}
                   alt={item.avatarAlt || `Retrato de ${item.author}`}
                   width="56"
                   height="56"

@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "build:gh-pages": "SITE_URL=https://presenciacorporativa.com.mx SITE_BASE=/demos OUT_DIR=../docs/demos astro build",
     "preview": "astro preview",
     "check": "astro check"
   },

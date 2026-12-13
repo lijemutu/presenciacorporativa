@@ -1,6 +1,6 @@
 ---
 import type { SiteConfig } from "../types/site";
-import { buildWhatsAppUrl, resolveSitePath } from "../lib/siteLoader";
+import { buildWhatsAppUrl, resolveSitePath, withBase } from "../lib/siteLoader";
 
 interface Props {
   site: SiteConfig;
@@ -11,6 +11,7 @@ const { site, basePath } = Astro.props;
 const preset = site.theme.preset;
 const waHref = buildWhatsAppUrl(site.contact.whatsappNumber, site.contact.whatsappPrefill);
 const servicesHref = resolveSitePath(basePath, "servicios", site.siteMode);
+const heroImgSrc = withBase(site.hero.image);
 ---
 
 {preset === "editorial" && (
@@ -57,7 +58,7 @@ const servicesHref = resolveSitePath(basePath, "servicios", site.siteMode);
           <figure class="m-0 surface-card p-2.5">
             <div class="overflow-hidden aspect-[4/3]" style="border-radius: var(--radius-media);">
               <img
-                src={site.hero.image}
+                src={heroImgSrc}
                 alt={site.hero.imageAlt}
                 class="w-full h-full object-cover block"
                 loading="eager"
@@ -122,7 +123,7 @@ const servicesHref = resolveSitePath(basePath, "servicios", site.siteMode);
             style="border-radius: var(--radius-media); border-color: var(--border-subtle); box-shadow: var(--shadow-elevated);"
           >
             <img
-              src={site.hero.image}
+              src={heroImgSrc}
               alt={site.hero.imageAlt}
               class="w-full h-full object-cover block"
               loading="eager"
@@ -193,7 +194,7 @@ const servicesHref = resolveSitePath(basePath, "servicios", site.siteMode);
           <figure class="m-0 border p-2" style="border-color: rgba(148, 163, 184, 0.25); background-color: rgba(15, 23, 42, 0.85); border-radius: 4px;">
             <div class="overflow-hidden aspect-[4/3]">
               <img
-                src={site.hero.image}
+                src={heroImgSrc}
                 alt={site.hero.imageAlt}
                 class="w-full h-full object-cover block"
                 loading="eager"

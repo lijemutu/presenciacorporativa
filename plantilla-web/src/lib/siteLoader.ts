@@ -4,11 +4,26 @@ import type { SiteConfig, SiteMode } from "../types/site";
 export const AGENCY_BRAND = {
   name: "Presencia Corporativa",
   domain: "presenciacorporativa.com.mx",
-  demoDomain: "demo.presenciacorporativa.com.mx",
+  demoDomain: "presenciacorporativa.com.mx/demos",
   email: "hola@presenciacorporativa.com.mx",
   whatsappNumber: "5217227330557",
   whatsappDisplay: "+52 722 733 0557",
 };
+
+export function getSiteBase(): string {
+  const raw = (import.meta.env.BASE_URL || "/").trim();
+  if (!raw || raw === "/") return "";
+  return raw.endsWith("/") ? raw.slice(0, -1) : raw;
+}
+
+export function withBase(path: string): string {
+  if (/^(https?:\/\/|mailto:|tel:|data:|#)/i.test(path)) return path;
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  const base = getSiteBase();
+  if (!base) return normalized;
+  if (normalized === base || normalized.startsWith(`${base}/`)) return normalized;
+  return `${base}${normalized}`;
+}
 
 export function getBuildTarget(): "demos" | "client" {
   const raw = (import.meta.env.BUILD_TARGET ?? process.env.BUILD_TARGET ?? "demos")
@@ -45,7 +60,8 @@ export function getActiveClientConfig(): SiteConfig {
 }
 
 export function getBasePath(site: SiteConfig): string {
-  return getBuildTarget() === "client" ? "" : `/${site.slug}`;
+  const siteBase = getSiteBase();
+  return getBuildTarget() === "client" ? siteBase : `${siteBase}/${site.slug}`;
 }
 
 export function resolveSitePath(

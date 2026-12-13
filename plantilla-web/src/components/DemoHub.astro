@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
 import { ALL_DEMOS } from "../data/demos";
-import { AGENCY_BRAND, buildAgencyWhatsAppUrl } from "../lib/siteLoader";
+import { AGENCY_BRAND, buildAgencyWhatsAppUrl, withBase } from "../lib/siteLoader";
 
 const waGeneralUrl = buildAgencyWhatsAppUrl();
 const faviconSvg = encodeURIComponent(
@@ -101,9 +101,9 @@ const faviconSvg = encodeURIComponent(
                 style="background-color: #111827; border-color: #1E293B;"
               >
                 <div>
-                  <a href={`/${demo.slug}/`} class="block overflow-hidden aspect-[4/3] border-b" style="border-color: #1E293B;">
+                  <a href={withBase(`/${demo.slug}/`)} class="block overflow-hidden aspect-[4/3] border-b" style="border-color: #1E293B;">
                     <img
-                      src={demo.hero.image}
+                      src={withBase(demo.hero.image)}
                       alt={demo.hero.imageAlt}
                       class="w-full h-full object-cover block"
                       loading="eager"
@@ -145,7 +145,7 @@ const faviconSvg = encodeURIComponent(
 
                 <div class="px-6 sm:px-7 pb-7 pt-2 flex flex-col gap-2.5">
                   <a
-                    href={`/${demo.slug}/`}
+                    href={withBase(`/${demo.slug}/`)}
                     class="w-full py-2.5 px-4 rounded text-center text-sm font-semibold no-underline text-white transition-colors"
                     style="background-color: #2563EB;"
                   >
@@ -153,7 +153,7 @@ const faviconSvg = encodeURIComponent(
                   </a>
                   <div class="grid grid-cols-2 gap-2.5">
                     <a
-                      href={`/${demo.slug}/dossier/`}
+                      href={withBase(`/${demo.slug}/dossier/`)}
                       class="py-2 px-3 rounded text-center text-[13px] font-medium no-underline border text-slate-200 hover:bg-slate-800"
                       style="border-color: #1E293B;"
                     >

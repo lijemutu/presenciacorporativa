@@ -1,6 +1,6 @@
 ---
 import type { SiteConfig } from "../types/site";
-import { resolveSitePath } from "../lib/siteLoader";
+import { resolveSitePath, withBase } from "../lib/siteLoader";
 
 interface Props {
   site: SiteConfig;
@@ -18,7 +18,7 @@ const aboutHref = resolveSitePath(basePath, "nosotros", site.siteMode);
       <figure class="m-0 surface-card p-3.5">
         <div class="overflow-hidden aspect-[3/4]" style="border-radius: var(--radius-media);">
           <img
-            src={site.about.founder.image}
+            src={withBase(site.about.founder.image)}
             alt={site.about.founder.imageAlt}
             class="w-full h-full object-cover block"
             loading="lazy"

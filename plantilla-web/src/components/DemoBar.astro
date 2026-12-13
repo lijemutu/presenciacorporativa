@@ -1,7 +1,7 @@
 ---
 import type { SiteConfig } from "../types/site";
 import { ALL_DEMOS } from "../data/demos";
-import { buildAgencyWhatsAppUrl } from "../lib/siteLoader";
+import { buildAgencyWhatsAppUrl, withBase } from "../lib/siteLoader";
 
 interface Props {
   site: SiteConfig;
@@ -22,7 +22,7 @@ const agencyWaUrl = buildAgencyWhatsAppUrl(
   <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
     <div class="flex items-center gap-3 min-w-0">
       <a
-        href="/"
+        href={withBase("/")}
         class="inline-flex items-center gap-2 text-white no-underline font-medium shrink-0 hover:opacity-85"
         title="Volver a la galería de muestras"
       >
@@ -41,7 +41,7 @@ const agencyWaUrl = buildAgencyWhatsAppUrl(
           const isCurrent = demo.slug === site.slug;
           return (
             <a
-              href={`/${demo.slug}/`}
+              href={withBase(`/${demo.slug}/`)}
               class="px-2.5 py-1 rounded text-[11px] font-medium no-underline whitespace-nowrap transition-colors"
               style={
                 isCurrent

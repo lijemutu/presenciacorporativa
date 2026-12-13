@@ -1,6 +1,6 @@
 ---
 import type { SiteConfig } from "../types/site";
-import { buildWhatsAppUrl, resolveSitePath } from "../lib/siteLoader";
+import { buildWhatsAppUrl, resolveSitePath, withBase } from "../lib/siteLoader";
 import BrandMark from "./BrandMark.astro";
 
 interface Props {
@@ -56,7 +56,7 @@ const waHref = buildWhatsAppUrl(site.contact.whatsappNumber, site.contact.whatsa
         {site.dossier.subtitle}
       </p>
       <div class="overflow-hidden aspect-[16/10] border border-slate-200 mt-4" style="border-radius: var(--radius-media);">
-        <img src={site.hero.image} alt={site.hero.imageAlt} class="w-full h-full object-cover block" />
+        <img src={withBase(site.hero.image)} alt={site.hero.imageAlt} class="w-full h-full object-cover block" />
       </div>
     </div>
 
@@ -84,7 +84,7 @@ const waHref = buildWhatsAppUrl(site.contact.whatsappNumber, site.contact.whatsa
       <div class="grid grid-cols-12 gap-6 p-6 border bg-slate-50" style="border-color: var(--border-subtle); border-radius: var(--radius-card);">
         <div class="col-span-4">
           <img
-            src={site.about.founder.image}
+            src={withBase(site.about.founder.image)}
             alt={site.about.founder.imageAlt}
             class="w-full aspect-[3/4] object-cover block"
             style="border-radius: var(--radius-media);"

@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
 import type { SiteConfig } from "../types/site";
-import { getBasePath } from "../lib/siteLoader";
+import { getBasePath, withBase } from "../lib/siteLoader";
 import DemoBar from "../components/DemoBar.astro";
 import PackagePreviewModal from "../components/PackagePreviewModal.astro";
 import SiteHeader from "../components/SiteHeader.astro";
@@ -27,7 +27,7 @@ const {
 const basePath = getBasePath(site);
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site || `https://${site.contact.domain}`).toString();
 const ogImageUrl = new URL(
-  site.seo.ogImage || site.hero.image,
+  withBase(site.seo.ogImage || site.hero.image),
   Astro.site || `https://${site.contact.domain}`
 ).toString();
 
