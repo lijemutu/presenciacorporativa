@@ -1,17 +1,20 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Presencia Corporativa | Formalidad digital para empresas B2B</title>
+  <title>Correos Corporativos y Sitio Web en 72 h | Presencia Corporativa</title>
   <meta
     name="description"
-    content="Convierte la seriedad de tu empresa en confianza digital en 72 horas: correos corporativos con tu dominio, sitio web profesional, Google Maps verificado y un solo pago anual."
+    content="Correos corporativos con dominio .com.mx en bandeja principal, sitio web profesional y Google Maps verificado en 72 horas. Un solo pago anual en México."
   />
   <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://presenciacorporativa.com.mx/" />
 
   <!-- Open Graph / WhatsApp / LinkedIn -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Presencia Corporativa" />
+  <meta property="og:url" content="https://presenciacorporativa.com.mx/" />
   <meta property="og:title" content="Presencia Corporativa | Tu trabajo es serio. Tu presencia digital también." />
   <meta
     property="og:description"
@@ -54,12 +57,119 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Presencia Corporativa",
-      "url": "https://presenciacorporativa.com.mx",
-      "email": "hola@presenciacorporativa.com.mx",
-      "areaServed": "MX",
-      "description": "Formalización digital llave en mano para empresas B2B en 72 horas: dominio propio, correos corporativos, sitio web profesional y Google Business Profile."
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://presenciacorporativa.com.mx/#organization",
+          "name": "Presencia Corporativa",
+          "url": "https://presenciacorporativa.com.mx/",
+          "logo": "https://presenciacorporativa.com.mx/assets/og-image.png",
+          "image": "https://presenciacorporativa.com.mx/assets/og-image.png",
+          "email": "hola@presenciacorporativa.com.mx",
+          "telephone": "+52 722 733 0557",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Toluca",
+            "addressRegion": "Estado de México",
+            "addressCountry": "MX"
+          },
+          "areaServed": [
+            "Toluca",
+            "Metepec",
+            "Lerma",
+            "Estado de México",
+            "México"
+          ],
+          "description": "Formalización digital llave en mano para empresas B2B en 72 horas: dominio .com.mx, correos corporativos en bandeja principal, sitio web profesional, Dossier PDF, WhatsApp Business y Google Business Profile.",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Paquetes anuales de formalización digital B2B",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Plan 1 · Credibilidad Esencial",
+                  "description": "Dominio propio .com.mx, 5 correos corporativos con firma HTML, página de presentación corporativa, ficha verificada en Google Maps y vinculación de WhatsApp Business."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Plan 2 · Empresa Formal B2B",
+                  "description": "Dominio propio .com.mx, 10 correos corporativos con firma HTML, sitio web completo de 4 a 5 secciones, dossier corporativo en PDF, Google Maps, WhatsApp Business y soporte anual para altas y bajas de personal."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Plan 3 · Suite Corporativa Plus",
+                  "description": "Dominio propio .com.mx, 15 correos corporativos con firma HTML, portal empresarial completo de hasta 8 páginas, dossier PDF, Google Maps, WhatsApp Business y póliza anual prioritaria."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://presenciacorporativa.com.mx/#website",
+          "url": "https://presenciacorporativa.com.mx/",
+          "name": "Presencia Corporativa",
+          "inLanguage": "es-MX",
+          "publisher": {
+            "@id": "https://presenciacorporativa.com.mx/#organization"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://presenciacorporativa.com.mx/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Cómo accedemos al correo? ¿Se pueden añadir Google Workspace o Microsoft 365?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Dejamos tus cuentas listas para abrirse desde navegador, celular (iPhone o Android), Gmail u Outlook. Si tu equipo requiere además herramientas de colaboración (Google Drive y Meet, o OneDrive y Teams), podemos añadir Google Workspace o Microsoft 365 bajo pedido en cualquiera de nuestros paquetes, ya sea desde el arranque o mediante migración posterior sin perder un solo correo."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿El dominio y los correos son propiedad de mi empresa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, son 100% tuyos. Nosotros gestionamos la administración anual para que no te preocupes por configuraciones ni vencimientos, conservando siempre la titularidad de tu marca."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Mis correos llegarán a bandeja principal y no a Spam?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí. Configuramos y verificamos los sellos de autenticidad exigidos por Gmail, Outlook y servidores corporativos antes de entregarte las cuentas funcionando."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Existen mensualidades o cobros ocultos después de contratar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Todo funciona bajo un solo pago anual claro (50% al iniciar y 50% contra entrega en 72 horas), y a partir del Año 2 aplica una tarifa preferencial de renovación para mantener activos tu dominio, correos, sitio web y soporte. No hay rentas mensuales ni mantenimiento obligatorio de servidores."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué necesito entregar para recibir todo en 72 horas?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Únicamente el 50% de anticipo, tu logotipo, tus servicios principales y la lista de nombres con los correos que necesita tu equipo."
+              }
+            }
+          ]
+        }
+      ]
     }
   </script>
 </head>
@@ -83,6 +193,7 @@
         <a href="#propuesta">Propuesta</a>
         <a href="#demos">Muestras</a>
         <a href="#paquetes">Paquetes</a>
+        <a href="./guias/">Guías</a>
         <a href="#faq">Preguntas</a>
       </nav>
 
@@ -125,6 +236,7 @@
       <a href="#propuesta">Propuesta</a>
       <a href="#demos">Muestras</a>
       <a href="#paquetes">Paquetes</a>
+      <a href="./guias/">Guías</a>
       <a href="#faq">Preguntas</a>
       <a href="#muestra" class="btn btn-primary">Solicitar muestra gratis</a>
     </div>
@@ -135,7 +247,7 @@
     <section class="hero-section">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow">FORMALIZACIÓN DIGITAL B2B · 72 HORAS</div>
+          <div class="eyebrow">CORREOS CORPORATIVOS Y SITIO WEB B2B · 72 HORAS</div>
           <h1>
             Tu trabajo es serio.
             <span class="headline-contrast">Tu presencia digital también debería serlo.</span>
@@ -693,6 +805,7 @@
       <div class="footer-meta">
         <a href="mailto:hola@presenciacorporativa.com.mx" id="footer-email">hola@presenciacorporativa.com.mx</a>
         <a href="./demos/">Muestras en vivo</a>
+        <a href="./guias/">Guías y recursos</a>
         <a href="./aviso-de-privacidad.html">Aviso de privacidad</a>
         <span>Valle de Toluca y operación remota en México</span>
         <span>© <span id="current-year">2026</span> presenciacorporativa.com.mx</span>

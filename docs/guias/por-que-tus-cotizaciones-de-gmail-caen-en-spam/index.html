@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Por qué tus cotizaciones desde Gmail caen en Spam (y cómo evitarlo) | Presencia Corporativa</title>
+  <meta
+    name="description"
+    content="Descubre por qué tus cotizaciones desde @gmail.com o hosting barato caen en Spam y aprende a configurar SPF, DKIM y DMARC para llegar a bandeja principal."
+  />
+  <meta name="robots" content="index, follow" />
+  <link
+    rel="canonical"
+    href="https://presenciacorporativa.com.mx/guias/por-que-tus-cotizaciones-de-gmail-caen-en-spam/"
+  />
+
+  <!-- Open Graph / WhatsApp / LinkedIn -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Presencia Corporativa" />
+  <meta
+    property="og:url"
+    content="https://presenciacorporativa.com.mx/guias/por-que-tus-cotizaciones-de-gmail-caen-en-spam/"
+  />
+  <meta
+    property="og:title"
+    content="Por qué tus cotizaciones desde Gmail caen en Spam (y cómo evitarlo)"
+  />
+  <meta
+    property="og:description"
+    content="Causas técnicas reales de entregabilidad B2B y lista paso a paso con dominio .com.mx, SPF, DKIM 2048-bit y DMARC para no perder ventas en Spam."
+  />
+  <meta property="og:image" content="https://presenciacorporativa.com.mx/assets/og-image.png" />
+  <meta property="og:locale" content="es_MX" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta
+    name="twitter:title"
+    content="Por qué tus cotizaciones desde Gmail caen en Spam (y cómo evitarlo)"
+  />
+  <meta
+    name="twitter:description"
+    content="Checklist técnico de SPF, DKIM, DMARC y buenas prácticas para que tus propuestas B2B lleguen siempre a bandeja principal."
+  />
+  <meta name="twitter:image" content="https://presenciacorporativa.com.mx/assets/og-image.png" />
+
+  <!-- Prevent flash of wrong theme before styles load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("pc-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? "dark" : "light");
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../../styles.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://presenciacorporativa.com.mx/guias/por-que-tus-cotizaciones-de-gmail-caen-en-spam/#article",
+          "headline": "Por qué tus cotizaciones desde Gmail caen en Spam (y cómo evitarlo)",
+          "description": "Causas por las que las cotizaciones B2B enviadas desde @gmail.com o servidores compartidos mal configurados terminan en Spam, y guía técnica paso a paso para autenticar SPF, DKIM y DMARC.",
+          "inLanguage": "es-MX",
+          "datePublished": "2026-03-15",
+          "dateModified": "2026-03-15",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://presenciacorporativa.com.mx/guias/por-que-tus-cotizaciones-de-gmail-caen-en-spam/"
+          },
+          "author": {
+            "@type": "Organization",
+            "name": "Presencia Corporativa",
+            "url": "https://presenciacorporativa.com.mx/"
+          },
+          "publisher": {
+            "@id": "https://presenciacorporativa.com.mx/#organization"
+          },
+          "image": "https://presenciacorporativa.com.mx/assets/og-image.png"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://presenciacorporativa.com.mx/guias/por-que-tus-cotizaciones-de-gmail-caen-en-spam/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://presenciacorporativa.com.mx/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guías y recursos",
+              "item": "https://presenciacorporativa.com.mx/guias/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Cotizaciones en Spam desde Gmail",
+              "item": "https://presenciacorporativa.com.mx/guias/por-que-tus-cotizaciones-de-gmail-caen-en-spam/"
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand-lockup" aria-label="Presencia Corporativa inicio">
+        <svg width="38" height="38" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <rect x="8" y="8" width="104" height="104" rx="24" fill="#0B1120" stroke="#2563EB" stroke-width="3.5" />
+          <path d="M60 25L88 37.5V59C88 76.2 75.8 90.8 60 95.5C44.2 90.8 32 76.2 32 59V37.5L60 25Z" fill="#2563EB" fill-opacity="0.16" stroke="#38BDF8" stroke-width="4" stroke-linejoin="round" />
+          <path d="M47 59.5L56.5 69L74.5 50.5" stroke="#10B981" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">PRESENCIA</span>
+          <span class="brand-sub">CORPORATIVA</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="../../index.html#propuesta">Propuesta</a>
+        <a href="../../index.html#demos">Muestras</a>
+        <a href="../../index.html#paquetes">Paquetes</a>
+        <a href="../" aria-current="page">Guías</a>
+        <a href="../../index.html#faq">Preguntas</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Cambiar a modo oscuro"
+          aria-pressed="false"
+          title="Cambiar tema"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <a href="../../index.html#muestra" class="btn btn-primary btn-sm">Solicitar muestra</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Abrir menú"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="../../index.html#propuesta">Propuesta</a>
+      <a href="../../index.html#demos">Muestras</a>
+      <a href="../../index.html#paquetes">Paquetes</a>
+      <a href="../" aria-current="page">Guías</a>
+      <a href="../../index.html#faq">Preguntas</a>
+      <a href="../../index.html#muestra" class="btn btn-primary">Solicitar muestra gratis</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Ruta de navegación">
+          <a href="../../index.html">Inicio</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <a href="../">Guías y recursos</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">Cotizaciones en Spam</span>
+        </nav>
+
+        <span class="eyebrow">GUÍA TÉCNICA · ENTREGABILIDAD B2B</span>
+        <h1>Por qué tus cotizaciones desde Gmail caen en Spam (y cómo evitarlo).</h1>
+        <p class="hero-lead">
+          Enviar una propuesta de alto valor desde <code>@gmail.com</code> o desde un hosting
+          compartido mal configurado activa filtros automáticos en los buzones de compras.
+          Aquí tienes las causas exactas y el plan técnico para llegar siempre a bandeja
+          principal.
+        </p>
+
+        <div class="page-meta">
+          <span>Lectura: 6 minutos</span>
+          <span>SPF · DKIM · DMARC</span>
+          <span>Guía práctica para empresas B2B</span>
+        </div>
+
+        <div class="hero-actions">
+          <a
+            href="../../index.html#muestra"
+            class="btn btn-primary btn-lg"
+            data-wa-plan="Muestra gratis"
+          >
+            Pedir muestra de correo verificado
+          </a>
+          <a href="../../correos-corporativos/" class="link-quiet">Ver servicio de correos →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container article-layout">
+        <article class="article-body prose">
+          <h2>1. El problema silencioso: cuando compras nunca ve tu propuesta</h2>
+          <p>
+            Muchas empresas industriales, constructoras y despachos en México preparan una
+            cotización detallada durante días, la exportan en PDF y la envían desde una cuenta
+            gratuita como <code>empresa.ventas2018@gmail.com</code> o desde un correo ligado a un
+            hosting económico. Cuando no reciben respuesta, asumen que el cliente eligió a la
+            competencia; en muchos casos, el correo simplemente quedó retenido en
+            <strong>Correo no deseado</strong>, en la pestaña de Promociones o en cuarentena
+            corporativa.
+          </p>
+          <p>
+            Los filtros antispam de Microsoft Exchange, Google Workspace y los firewalls
+            corporativos evalúan en milisegundos tres factores: la identidad verificada del
+            remitente, la reputación de la dirección IP que envía el mensaje y la coherencia
+            entre tu dominio, tus adjuntos y tu firma.
+          </p>
+
+          <div class="callout callout-warn">
+            <strong class="callout-title">Lo que ocurre del lado del comprador B2B</strong>
+            <p>
+              Un departamento de compras recibe decenas de propuestas al día. Si tu remitente
+              no tiene dominio propio verificable ni firma alineada a un sitio web existente, el
+              sistema lo clasifica como remitente no confiable o el propio comprador desconfía
+              antes de autorizar un anticipo.
+            </p>
+          </div>
+
+          <h2>2. Cinco causas reales por las que tus cotizaciones terminan en Spam</h2>
+
+          <h3>Causa 1: Falta de alineación de dominio (remitente gratuito vs. empresa formal)</h3>
+          <p>
+            Cuando envías desde <code>@gmail.com</code>, <code>@hotmail.com</code> o
+            <code>@outlook.com</code>, tu empresa no es dueña de la reputación del dominio
+            remitente. Compartes el mismo sufijo que millones de cuentas automatizadas y de
+            phishing. Además, si escribes en tu correo un sitio web o una razón social distinta
+            al dominio del remitente, los motores de análisis detectan inconsistencia de
+            identidad.
+          </p>
+
+          <h3>Causa 2: Ausencia de registros SPF, DKIM y DMARC</h3>
+          <p>
+            Incluso empresas que ya tienen dominio <code>.com.mx</code> caen en Spam porque su
+            diseñador anterior solo creó la cuenta en el servidor, sin publicar los tres
+            registros <code>TXT</code> en el DNS que prueban que el correo es auténtico. Sin
+            <strong>SPF</strong>, <strong>DKIM</strong> y <strong>DMARC</strong>, Gmail y
+            Microsoft 365 aplican las reglas más estrictas vigentes desde 2024–2026 y degradan
+            el mensaje automáticamente.
+          </p>
+
+          <h3>Causa 3: IP compartida "sucia" en hosting barato (cPanel)</h3>
+          <p>
+            Un error muy frecuente es alojar la página web y los correos dentro del mismo
+            paquete económico de hosting compartido. En esos servidores, cientos de sitios
+            comparten la misma dirección IP saliente. Si uno solo de tus vecinos tiene un
+            WordPress infectado que envía spam masivo, las listas negras bloquean la IP
+            completa y tus cotizaciones dejan de llegar, aunque tú no hayas hecho nada malo.
+          </p>
+
+          <h3>Causa 4: Adjuntos pesados sin optimizar y asunto con señales de alerta</h3>
+          <p>
+            Adjuntar un PDF de 12 MB lleno de imágenes sin comprimir, usar archivos
+            comprimidos <code>.zip</code> o <code>.rar</code>, escribir asuntos en MAYÚSCULAS
+            con signos de exclamación (<code>¡¡COTIZACIÓN URGENTE!!</code>) o enviar un correo
+            compuesto por una sola imagen sin texto plano eleva de inmediato el puntaje de
+            riesgo antispam.
+          </p>
+
+          <h3>Causa 5: Carencia de señales de confianza corporativa</h3>
+          <p>
+            Los filtros modernos cruzan la información de tu firma y tu dominio. Un correo sin
+            firma estructurada, con enlaces acortados (tipo <code>bit.ly</code>), o que apunta
+            a un dominio sin sitio web activo ni certificado HTTPS válido, pierde credibilidad
+            frente a los analizadores automáticos y frente al lector humano.
+          </p>
+
+          <div class="comparison-table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Factor evaluado</th>
+                  <th>Correo @gmail / Hosting compartido</th>
+                  <th>Arquitectura corporativa blindada</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Dominio remitente</strong></td>
+                  <td>Genérico o sin alineación DNS</td>
+                  <td><strong>Propio</strong> (<code>ventas@tuempresa.com.mx</code>)</td>
+                </tr>
+                <tr>
+                  <td><strong>Autenticación DNS</strong></td>
+                  <td>Incompleta o ausente</td>
+                  <td><strong>SPF + DKIM 2048-bit + DMARC</strong> activos</td>
+                </tr>
+                <tr>
+                  <td><strong>Reputación de servidor</strong></td>
+                  <td>IP compartida con sitios vulnerables</td>
+                  <td>Motor dedicado (Zoho Mail, Google Workspace o M365)</td>
+                </tr>
+                <tr>
+                  <td><strong>Envío de catálogo</strong></td>
+                  <td>Adjunto pesado que bloquea buzones</td>
+                  <td>PDF ligero (&lt; 2.5 MB) o enlace directo en tu dominio</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>3. Checklist paso a paso para blindar tus cotizaciones</h2>
+          <p>
+            Para corregir de raíz el problema de entregabilidad no basta con "cambiar de
+            asunto". Necesitas ordenar la infraestructura en cinco pasos concretos:
+          </p>
+
+          <h3>Paso 1: Adopta un dominio propio (.com.mx o .com)</h3>
+          <p>
+            Registra el dominio a nombre legal de tu empresa y define cuentas departamentales
+            claras: <code>cotizaciones@</code>, <code>ventas@</code>,
+            <code>facturacion@</code> y <code>direccion@</code>. Si todavía no tienes dominio o
+            temes perder el control frente a terceros, revisa nuestra guía sobre
+            <a href="../como-registrar-dominio-com-mx-a-nombre-de-tu-empresa/">cómo registrar un dominio .com.mx a nombre de tu empresa</a>.
+          </p>
+
+          <h3>Paso 2: Separa tu página web de un proveedor de correo dedicado</h3>
+          <p>
+            Nunca mezcles el correo de tu empresa con el servidor de una página web en cPanel.
+            Mantén tu DNS centralizado en <strong>Cloudflare</strong>, tu sitio web en un
+            alojamiento estático rápido y tus correos en un motor especializado con reputación
+            limpia: <strong>Zoho Mail Lite</strong>, <strong>Google Workspace</strong> o
+            <strong>Microsoft 365</strong>.
+          </p>
+
+          <h3>Paso 3: Publica SPF, DKIM (2048 bits) y DMARC progresivo</h3>
+          <p>
+            Dentro de tu panel DNS (por ejemplo en Cloudflare, siempre en modo
+            <em>DNS Only</em> / nube gris para registros de correo), configura estos tres
+            candados criptográficos:
+          </p>
+          <ul>
+            <li>
+              <strong>SPF (<code>TXT</code> en <code>@</code>):</strong> autoriza únicamente a
+              los servidores de tu proveedor de correo para enviar en nombre de tu dominio.
+            </li>
+            <li>
+              <strong>DKIM (<code>TXT</code> en <code>&lt;selector&gt;._domainkey</code>):</strong>
+              genera una llave RSA de <strong>2048 bits</strong> desde la consola de tu correo
+              y verifica que quede autenticada en verde.
+            </li>
+            <li>
+              <strong>DMARC (<code>TXT</code> en <code>_dmarc</code>):</strong> inicia los
+              primeros 14 días en modo monitoreo (<code>p=none</code>) para validar reportes y
+              luego escala a protección activa (<code>p=quarantine</code>) para bloquear
+              suplantaciones.
+            </li>
+          </ul>
+
+          <pre><code>; Ejemplo de registros TXT base (referencia para Zoho Mail)
+@               TXT  "v=spf1 include:zoho.com ~all"
+zmail._domainkey TXT  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEF..."
+_dmarc          TXT  "v=DMARC1; p=none; rua=mailto:admin@tuempresa.com.mx"
+; Después de 15 días sin incidencias:
+_dmarc          TXT  "v=DMARC1; p=quarantine; pct=100; rua=mailto:admin@tuempresa.com.mx"</code></pre>
+
+          <h3>Paso 4: Verifica que las cabeceras marquen PASS antes de cotizar</h3>
+          <p>
+            No asumas que "quedó bien" solo porque ya puedes enviar mensajes. Envía un correo
+            real hacia una cuenta personal de Gmail y una de Outlook, abre la opción
+            <strong>Mostrar original</strong> y confirma explícitamente que los tres campos
+            indiquen:
+          </p>
+          <ul>
+            <li><code>SPF: PASS</code></li>
+            <li><code>DKIM: PASS</code></li>
+            <li><code>DMARC: PASS</code></li>
+          </ul>
+          <p>
+            Complementa con una prueba en herramientas de diagnóstico como
+            <code>mail-tester.com</code> buscando una calificación de 9/10 o 10/10.
+          </p>
+
+          <h3>Paso 5: Firma HTML limpia y Dossier PDF alojado en tu dominio</h3>
+          <p>
+            Sustituye las firmas hechas con una sola imagen gigante por una
+            <strong>firma HTML maquetada en tabla</strong> con texto real (nombre, puesto,
+            teléfono, enlace directo a WhatsApp y sitio web) y logotipo optimizado en tu propio
+            dominio. Para catálogos o presentaciones amplias, en lugar de adjuntar archivos
+            pesados, aloja tu <strong>Dossier PDF</strong> comprimido (menor a 2.5 MB) en
+            <code>https://tuempresa.com.mx/dossier.pdf</code> e incluye el enlace limpio dentro
+            del correo.
+          </p>
+
+          <div class="callout callout-ok">
+            <strong class="callout-title">¿Quieres resolverlo en 72 horas sin tocar DNS?</strong>
+            <p>
+              En <strong>Presencia Corporativa</strong> entregamos tu dominio
+              <code>.com.mx</code>, correos corporativos con SPF, DKIM y DMARC verificados en
+              <code>PASS</code>, firma HTML y sitio web profesional funcionando en celular y
+              computadora en 72 horas hábiles bajo un solo pago anual. Conoce más en nuestra
+              página de <a href="../../correos-corporativos/">Correos Corporativos B2B</a>.
+            </p>
+          </div>
+        </article>
+
+        <aside class="article-aside">
+          <div class="aside-card">
+            <span class="eyebrow">SOLUCIÓN EN 72 HORAS</span>
+            <h3>Deja de perder cotizaciones en Spam</h3>
+            <p>
+              Implementamos tus correos corporativos con dominio <code>.com.mx</code>, DNS en
+              Cloudflare y candados SPF, DKIM y DMARC verificados antes de entregarte.
+            </p>
+            <ul class="aside-list">
+              <li>Compatible con web, celular, Gmail y Outlook</li>
+              <li>Opción a Google Workspace o Microsoft 365</li>
+              <li>Firma HTML corporativa incluida</li>
+              <li>Un solo pago anual, sin mensualidades</li>
+            </ul>
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+              <a
+                href="../../index.html#muestra"
+                class="btn btn-primary btn-full"
+                data-wa-plan="Muestra gratis · Correos antibloqueo"
+              >
+                Solicitar muestra gratis
+              </a>
+              <a href="../../index.html#paquetes" class="btn btn-outline btn-full">
+                Ver paquetes anuales
+              </a>
+            </div>
+          </div>
+
+          <div class="aside-card">
+            <h3>Recursos relacionados</h3>
+            <ul class="aside-links">
+              <li><a href="../../correos-corporativos/">Servicio de Correos Corporativos</a></li>
+              <li><a href="../../sitios-web-b2b/">Sitios Web B2B (Toluca y México)</a></li>
+              <li><a href="../cuanto-cuesta-correo-corporativo-y-pagina-web-mexico/">Guía de costos reales en México (2026)</a></li>
+              <li><a href="../como-registrar-dominio-com-mx-a-nombre-de-tu-empresa/">Cómo registrar un dominio .com.mx</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <div class="cta-band-copy">
+          <span class="eyebrow">CORREOS VERIFICADOS + SITIO WEB EN 72 HORAS</span>
+          <h2>Comprueba hoy cómo se vería tu próxima cotización con dominio propio.</h2>
+          <p class="cta-sub">
+            Preparamos una muestra gratuita con el nombre de tu empresa por WhatsApp y te
+            recomendamos el paquete anual adecuado para tu equipo.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a
+            href="../../index.html#muestra"
+            class="btn btn-primary btn-lg"
+            data-wa-plan="Muestra gratis"
+          >
+            Solicitar muestra gratis
+          </a>
+          <a href="../../index.html#paquetes" class="btn btn-outline btn-lg">
+            Ver paquetes anuales
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-title">PRESENCIA CORPORATIVA</span>
+        <p>Formalidad digital llave en mano para empresas en 72 horas.</p>
+      </div>
+
+      <div class="footer-meta">
+        <a href="mailto:hola@presenciacorporativa.com.mx" id="footer-email">hola@presenciacorporativa.com.mx</a>
+        <a href="../../demos/">Muestras en vivo</a>
+        <a href="../">Guías y recursos</a>
+        <a href="../../aviso-de-privacidad.html">Aviso de privacidad</a>
+        <span>Valle de Toluca y operación remota en México</span>
+        <span>© <span id="current-year">2026</span> presenciacorporativa.com.mx</span>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    href="../../index.html#muestra"
+    class="wa-float"
+    aria-label="Solicitar muestra por WhatsApp"
+    data-wa-plan="Muestra gratis"
+  >
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M4 19l1.3-3.8A7.5 7.5 0 1 1 12 19.5a7.7 7.7 0 0 1-3.5-.8L4 19Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="../../app.js"></script>
+</body>
+</html>
