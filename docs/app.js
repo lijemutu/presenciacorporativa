@@ -163,11 +163,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 7. FAQ Accordion
+  // 7. FAQ Accordion (progressive enhancement: answers stay in static DOM for non-JS & AI crawlers)
   document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+    const panel = trigger.nextElementSibling;
+    const initiallyExpanded = trigger.getAttribute("aria-expanded") === "true";
+    if (panel) panel.hidden = !initiallyExpanded;
+
     trigger.addEventListener("click", () => {
       const expanded = trigger.getAttribute("aria-expanded") === "true";
-      const panel = trigger.nextElementSibling;
       const icon = trigger.querySelector(".faq-icon");
 
       trigger.setAttribute("aria-expanded", String(!expanded));

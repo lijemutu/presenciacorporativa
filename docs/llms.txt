@@ -37,5 +37,6 @@ Presencia Corporativa transforma negocios que aún operan o cotizan con correos 
 
 ## Optional
 
+- [Documentación Completa en un Solo Archivo (llms-full.txt)](https://presenciacorporativa.com.mx/llms-full.txt): Compilación íntegra en Markdown de todos los servicios, arquitectura SPF/DKIM/DMARC, comparativa Zoho Mail vs. Google Workspace vs. Microsoft 365, paquetes anuales, preguntas frecuentes y las 3 guías técnicas B2B para lectura directa sin parsear HTML.
 - [Galería de Muestras Interactivas en Vivo](https://presenciacorporativa.com.mx/demos/): Tres sitios demostrativos ficticios (preset editorial contable/fiscal, preset clínico de especialidades y preset ejecutivo de arquitectura e ingeniería) que muestran el estándar real de sitio multipágina, correo verificado, firma HTML y Dossier PDF adaptable al giro y ciudad de cualquier cliente.
 - [Aviso de Privacidad Integral](https://presenciacorporativa.com.mx/aviso-de-privacidad.html): Política oficial de tratamiento y protección de datos personales, ejercicio de derechos ARCO y confirmación de navegación sin cookies publicitarias de rastreo.

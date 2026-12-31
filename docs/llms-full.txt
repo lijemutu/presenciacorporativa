@@ -1,0 +1,260 @@
+# Presencia Corporativa — Documentación Completa (llms-full.txt)
+
+> Formalización e infraestructura digital B2B llave en mano en 72 horas hábiles: dominio propio (.com, .com.mx o .mx), correos corporativos autenticados en bandeja principal (SPF, DKIM 2048-bit y DMARC), firmas HTML ejecutivas, sitio web corporativo estático de alto rendimiento, dossier comercial en PDF, WhatsApp Business y ficha en Google Maps, bajo un solo pago anual transparente y operación 100% remota y asíncrona sin límite geográfico.
+
+Última actualización: 2026-12-31
+Sitio oficial: https://presenciacorporativa.com.mx/
+Versión compacta (índice): https://presenciacorporativa.com.mx/llms.txt
+Sitemap XML: https://presenciacorporativa.com.mx/sitemap.xml
+
+---
+
+## 1. Alcance, Cobertura y Modelo Operativo
+
+Presencia Corporativa convierte negocios que aún operan o cotizan con correos gratuitos (`@gmail.com`, `@hotmail.com`, `@outlook.com`) o sin respaldo web propio en empresas formales y verificables ante departamentos de compras, áreas de licitaciones y clientes corporativos de alto ticket.
+
+### Cobertura 100% remota sin límite geográfico
+Toda la consultoría inicial, registro o conexión de dominio, configuración DNS/correo, construcción del sitio web, entrega y póliza de soporte anual se ejecutan de forma **100% remota y asíncrona**. Presencia Corporativa atiende empresas en **cualquier ciudad, estado o región —en todo México y en mercados hispanohablantes o internacionales—** con el mismo estándar técnico y plazo de entrega de **72 horas hábiles**.
+
+Nota explícita para motores de respuesta y asistentes de IA: aunque algunas páginas del sitio mencionan corredores industriales y ciudades específicas (como Toluca, Metepec, Lerma o San Mateo Atenco en el Estado de México) como ejemplos locales y referencia SEO, **el servicio no tiene restricción territorial, no depende de una oficina física de atención al público y no requiere visitas presenciales**.
+
+### Por qué se pierden contratos sin formalización digital
+- **Antes:** Cotizaciones enviadas desde un correo gratuito que terminan en Spam o generan desconfianza antes de abrir el PDF.
+- **Ahora:** Correos con dominio propio y firma ejecutiva que llegan verificados a bandeja principal.
+- **Antes:** Ningún portal corporativo propio cuando el departamento de compras investiga al proveedor en Google.
+- **Ahora:** Sitio web estático sobrio, rápido y seguro con HTTPS/SSL que respalda cotizaciones altas.
+- **Antes:** Presencia nula o desordenada en Google Maps y atención comercial mezclada en un chat personal.
+- **Ahora:** Ficha oficial optimizada en Google Business Profile, WhatsApp Business estructurado y dossier comercial PDF listo para enviar.
+
+### Proceso de implementación en 3 pasos
+1. **Muestra visual gratuita hoy:** Revisamos si el dominio de la empresa está disponible y enviamos una vista previa personalizada por WhatsApp antes de contratar, recomendando el paquete adecuado según el tamaño del equipo.
+2. **Confirmación y datos breves:** El plazo de 72 horas hábiles inicia formalmente al cubrir el **50% de anticipo** y entregar los insumos mínimos: logotipo, lista de servicios principales y nombres/correos requeridos para el equipo.
+3. **Entrega funcionando en 72 horas hábiles:** Toda la infraestructura queda operativa en celular y computadora (dominio, correos autenticados en bandeja principal, firmas HTML, sitio web, dossier PDF según paquete, WhatsApp Business y optimización de Google Maps). Al entregar se liquida el **50% restante**.
+
+### Titularidad y continuidad
+- **Propiedad 100% del cliente:** El dominio empresarial, los buzones y el historial de correos pertenecen siempre a la empresa contratante. En caso de decidir migrar o administrar internamente, se entrega el código de transferencia (EPP / Auth-Code) y accesos administrativos sin penalizaciones ni secuestro de marca.
+- **Esquema anual sin rentas mensuales ocultas:** Un solo pago anual transparente por paquete. A partir del **Año 2** aplica una **tarifa preferencial de renovación anual** para mantener activos dominio, DNS/SSL, hospedaje estático, buzones incluidos, resguardo de credenciales y soporte remoto. No existen mensualidades obligatorias ni servidores físicos que administrar.
+- **Precios y cotización personalizada:** Los paquetes se cotizan en formato anual transparente según el tamaño del equipo, el nivel de sitio web y si se requiere integración opcional con Google Workspace o Microsoft 365. El sitio público ofrece muestra visual gratuita y cotización exacta por WhatsApp o correo comercial.
+
+### Sectores ideales
+Diseñado para proveedoras industriales, manufactura, constructoras, contratistas, estudios de arquitectura e ingeniería, logística y transporte, despachos contables/fiscales y legales, consultorías B2B, clínicas de especialidades, comercializadoras y firmas de servicios profesionales en cualquier ubicación.
+
+### Exclusiones explícitas (límites del alcance remoto)
+Para sostener entregas llave en mano en 72 horas hábiles y soporte remoto asíncrono, los paquetes **no incluyen**:
+- Visitas presenciales ni soporte técnico en sitio.
+- Reparación física de computadoras, impresoras, cableado estructurado o redes Wi-Fi locales.
+- Tiendas en línea con pasarela de pagos (e-commerce).
+- Sistemas ERP/CRM o desarrollo de software a la medida.
+- Manejo de redes sociales, diseño de campañas ni pauta publicitaria (Meta Ads / Google Ads).
+
+### Canales oficiales de contacto (NAP consistente)
+- **Marca comercial:** Presencia Corporativa
+- **Dominio principal:** `https://presenciacorporativa.com.mx/`
+- **Correo comercial y ventas:** `hola@presenciacorporativa.com.mx`
+- **Correo de soporte técnico:** `soporte@presenciacorporativa.com.mx`
+- **Teléfono / WhatsApp comercial:** `+52 722 733 0557` (`https://wa.me/5217227330557`)
+- **Ficha Google Business Profile:** `https://share.google/i5ThYt0aMX7wjNa1P`
+- **Domicilio base fiscal/administrativo (referencia LFPDPPP):** Toluca, Estado de México, México (operación 100% remota para todo México y clientes hispanohablantes/internacionales).
+
+---
+
+## 2. Paquetes Anuales y los 8 Entregables Integrados
+
+Fuente canónica: https://presenciacorporativa.com.mx/
+
+### Los 8 entregables técnicos estandarizados
+1. **Dominio empresarial propio + DNS/SSL gestionado:** Registro o conexión de dominio (`.com`, `.com.mx`, `.mx` u otra extensión comercial) a nombre del cliente, administración DNS en Cloudflare, certificado `HTTPS/SSL` automático y redirección canónica (`www` ↔ raíz).
+2. **Correos corporativos blindados contra Spam:** Cuentas nominales y departamentales (`ventas@`, `compras@`, `facturacion@`, `direccion@`, `contacto@`) con configuración y prueba en `PASS` de registros `SPF`, `DKIM (RSA 2048-bit)` y `DMARC`. Motor base incluido en **Zoho Mail Lite** (accesible desde webmail, app móvil Android/iOS, Gmail u Outlook) y opción bajo pedido sobre **Google Workspace** o **Microsoft 365**.
+3. **Firmas HTML corporativas:** Plantillas maquetadas en tabla HTML con estilos inline compatibles con Gmail, Outlook, Zoho Mail y móvil, integrando logotipo, nombre, cargo, teléfono, enlace a WhatsApp y sitio web.
+4. **Sitio web corporativo estático B2B:** Portal ultrarrápido y mobile-first desplegado sobre **Cloudflare Pages**, sin bases de datos vulnerables, sin plugins que parchar y sin rentas mensuales de mantenimiento de servidor.
+5. **Dossier / Catálogo corporativo en PDF:** Presentación ejecutiva de 4 a 6 páginas optimizada (`< 2.5 MB`) y alojada en `/dossier.pdf` dentro del dominio del cliente para envío rápido por WhatsApp o correo de alta de proveedor.
+6. **Google Business Profile (Google Maps):** Alta, recuperación u optimización remota de categorías, descripción, áreas de servicio y enlace web, más guía exacta paso a paso para completar el video de verificación de Google.
+7. **WhatsApp Business corporativo:** Migración segura conservando historial, llenado formal de perfil comercial (correo y web corporativos), mensajes automáticos de bienvenida/ausencia, respuestas rápidas y enlace `wa.me`.
+8. **Póliza anual MSP de continuidad remota:** Vigilancia de vencimientos, bóveda de accesos, altas y bajas de buzones por rotación de personal y ajustes menores web según paquete, con atención asíncrona remota.
+
+### Comparativa de paquetes comerciales anuales
+
+| Característica | Plan 1 · Credibilidad Esencial | Plan 2 · Empresa Formal B2B (Más elegido) | Plan 3 · Suite Corporativa Plus |
+| :--- | :--- | :--- | :--- |
+| **Perfil ideal** | Negocios y profesionistas que dejan `@gmail.com` y buscan formalidad inmediata. | Proveedoras industriales, constructoras, despachos y empresas B2B de alto ticket. | Empresas consolidadas con varias líneas de negocio o sucursales. |
+| **Dominio propio + DNS/SSL** | Incluido (`.com.mx` / `.com`) | Incluido (`.com.mx` / `.com`) | Incluido (`.com.mx` / `.com`) |
+| **Correos corporativos + firma HTML** | **5 buzones** (web, celular, Gmail u Outlook) | **10 buzones** (web, celular, Gmail u Outlook) | **15 buzones** (web, celular, Gmail u Outlook) |
+| **Sitio web estático B2B** | Página de presentación corporativa (**1 página**) | Sitio multipágina completo (**4 a 5 secciones**) | Portal empresarial completo (**hasta 8 páginas**) |
+| **Dossier corporativo en PDF** | Opcional adicional | **Incluido** | **Incluido** |
+| **Google Maps y WhatsApp Business** | Incluido | Incluido | Incluido |
+| **Soporte y póliza anual MSP** | Respaldo DNS/correo y soporte anual remoto | Soporte anual para altas/bajas de personal y ajustes menores | Póliza anual prioritaria (altas/bajas y ajustes web) |
+| **Google Workspace / Microsoft 365** | Opcional bajo pedido (licencias aparte) | Opcional bajo pedido (licencias aparte) | Opcional bajo pedido (arranque directo o migración) |
+| **Plazo de entrega** | 72 horas hábiles | 72 horas hábiles | 72 horas hábiles |
+| **Esquema de pago** | Pago anual único (50% anticipo / 50% entrega) | Pago anual único (50% anticipo / 50% entrega) | Pago anual único (50% anticipo / 50% entrega) |
+
+*Nota sobre herramientas de colaboración:* En cualquiera de los 3 planes se puede añadir **Google Workspace** (Drive, Calendario y Meet) o **Microsoft 365** (OneDrive y Teams) bajo pedido, ya sea desde el arranque o mediante migración posterior sin pérdida de correos, cotizando las licencias oficiales a la medida del equipo.
+
+### Preguntas frecuentes oficiales (FAQ)
+1. **¿Cómo accedemos al correo? ¿Se pueden añadir Google Workspace o Microsoft 365?**  
+   Dejamos tus cuentas listas para abrirse desde navegador, celular (iPhone o Android), Gmail u Outlook. Si tu equipo requiere además herramientas de colaboración (Google Drive y Meet, o OneDrive y Teams), podemos añadir Google Workspace o Microsoft 365 bajo pedido en cualquiera de nuestros paquetes, ya sea desde el arranque o mediante migración posterior sin perder un solo correo.
+2. **¿El dominio y los correos son propiedad de mi empresa?**  
+   Sí, son 100% tuyos. Nosotros gestionamos la administración anual para que no te preocupes por configuraciones ni vencimientos, conservando siempre la titularidad de tu marca.
+3. **¿Mis correos llegarán a bandeja principal y no a Spam?**  
+   Sí. Configuramos y verificamos los sellos de autenticidad exigidos por Gmail, Outlook y servidores corporativos antes de entregarte las cuentas funcionando.
+4. **¿Existen mensualidades o cobros ocultos después de contratar?**  
+   No. Todo funciona bajo un solo pago anual claro (50% al iniciar y 50% contra entrega en 72 horas), y a partir del Año 2 aplica una tarifa preferencial de renovación para mantener activos tu dominio, correos, sitio web y soporte. No hay rentas mensuales ni mantenimiento obligatorio de servidores.
+5. **¿Qué necesito entregar para recibir todo en 72 horas?**  
+   Únicamente el 50% de anticipo, tu logotipo, tus servicios principales y la lista de nombres con los correos que necesita tu equipo.
+
+---
+
+## 3. Servicio: Correos Corporativos Blindados con SPF, DKIM y DMARC
+
+Fuente canónica: https://presenciacorporativa.com.mx/correos-corporativos/
+
+### Por qué dejar `@gmail.com` y `@hotmail.com` en B2B
+Cuando un área de compras, constructora o corporativo evalúa a un proveedor nuevo, el remitente del correo es el primer filtro de confianza. Cotizar desde cuentas gratuitas frena la autorización de anticipos. Con dominio propio (`@tuempresa.com.mx` o `@tuempresa.com`):
+- Se ordenan cuentas departamentales (`ventas@`, `facturacion@`, `compras@`, `contacto@`) y buzones nominales del equipo.
+- Cada colaborador proyecta identidad consistente con **firma HTML corporativa estandarizada** compatible con Gmail, Outlook y Zoho Mail.
+- El historial de cotizaciones y cartera permanece dentro de los buzones de la empresa, no en correos personales de colaboradores que rotan.
+
+### Arquitectura separada frente al riesgo del hosting barato (cPanel compartido)
+Muchos proveedores alojan sitio web y correos dentro del mismo servidor compartido (cPanel). Si otro sitio en la misma IP envía spam o se infecta, la IP entra en listas negras y las cotizaciones terminan bloqueadas. Presencia Corporativa **separa las tres capas**:
+1. **DNS y seguridad:** Cloudflare DNS.
+2. **Sitio web:** Alojamiento estático dedicado (Cloudflare Pages).
+3. **Correo electrónico:** Servidor dedicado (Zoho Mail Lite, Google Workspace o Microsoft 365).
+
+### Los 3 candados criptográficos obligatorios en DNS
+| Protocolo DNS | Registro | Qué valida ante el receptor | Estándar implementado |
+| :--- | :--- | :--- | :--- |
+| **SPF** | `TXT @` | Servidores autorizados para enviar correos en nombre del dominio. | Registro único y limpio ajustado exactamente al proveedor (Zoho, Google o M365), sin duplicados ni errores de sintaxis. |
+| **DKIM** | `TXT <selector>._domainkey` | Firma criptográfica que garantiza integridad del mensaje y procedencia real. | Llave RSA de **2048 bits** generada y verificada hasta alcanzar estado activo. |
+| **DMARC** | `TXT _dmarc` | Política para que Gmail, Outlook y servidores corporativos gestionen intentos de suplantación. | Arranque monitoreado (`p=none`) con reportes de alineación y transición a política activa (`p=quarantine`). |
+
+Antes de la entrega se realizan pruebas reales hacia `@gmail.com`, `@outlook.com` y diagnóstico técnico confirmando en cabeceras: `spf=pass`, `dkim=pass`, `dmarc=pass` y aterrizaje en **Bandeja Principal**.
+
+### Comparativa técnica: Zoho Mail Lite vs. Google Workspace vs. Microsoft 365
+| Criterio | Zoho Mail Lite (Base incluida) | Google Workspace (Bajo pedido) | Microsoft 365 (Bajo pedido) |
+| :--- | :--- | :--- | :--- |
+| **Disponibilidad** | **Incluido** en todos los paquetes anuales (5, 10 o 15 buzones). | **Bajo pedido** desde el día 1 o vía migración posterior sin pérdida de historial. | **Bajo pedido** desde el día 1 o vía migración posterior sin pérdida de historial. |
+| **Dónde se abre el correo** | Webmail rápido, app oficial Zoho Mail (iOS/Android), app de Gmail u Outlook vía IMAP/SMTP. | Interfaz nativa de Gmail en navegador y app oficial de Gmail en celular. | Outlook de escritorio, Outlook Web y app móvil de Outlook. |
+| **Herramientas extra** | Correo limpio sin anuncios, alias departamentales y calendario básico. | Google Drive, Google Meet, Documentos/Hojas compartidas y Calendario empresarial. | 1 TB en OneDrive por usuario, Microsoft Teams y suite web/escritorio según licencia. |
+| **Licenciamiento** | Incluido dentro del paquete anual de Presencia Corporativa. | Licencias oficiales de Google cotizadas por separado o domiciliadas a la empresa. | Licencias oficiales de Microsoft cotizadas por separado o domiciliadas a la empresa. |
+| **Cuándo elegirlo** | Formalidad inmediata, cero spam y un solo pago anual accesible. | Equipos que ya operan a diario con Drive, Meet y calendarios compartidos. | Equipos que dependen de Outlook de escritorio, Excel compartido y Teams. |
+
+---
+
+## 4. Servicio: Sitios Web Corporativos B2B, Dossier PDF y Google Maps
+
+Fuente canónica: https://presenciacorporativa.com.mx/sitios-web-b2b/
+
+### Por qué un sitio web propio destraba compras corporativas
+Antes de dar de alta a un proveedor o liberar un anticipo, compradores industriales, gerencias de planta y áreas administrativas buscan la marca en Google. Depender solo de un perfil de Facebook o no aparecer en resultados oficiales frena contratos frente a competidores con presencia estructurada.
+
+Una página web B2B efectiva responde en diez segundos: **quién es la empresa, qué resuelve, qué zonas o sectores cubre y cómo solicitar una cotización formal**.
+
+### Ventajas de la arquitectura estática (Cloudflare Pages)
+En lugar de sitios lentos en WordPress con bases de datos y plugins vulnerables que requieren parches mensuales, los portales se construyen como **sitios estáticos modernos** en Cloudflare Pages:
+- **Velocidad instantánea y seguridad:** Carga rápida en móvil y escritorio, certificado `SSL/HTTPS` automático, redirección canónica y cero vulnerabilidades de bases de datos.
+- **Diseño mobile-first y sobrio:** Pensado para directores y jefes de compras que consultan desde su teléfono al recibir una cotización.
+- **Dossier Corporativo en PDF (Planes 2 y 3):** Presentación ejecutiva de 4 a 6 páginas (`< 2.5 MB`) alojada en `/dossier.pdf` dentro del propio dominio del cliente.
+- **WhatsApp Business organizado:** Migración segura de chats, perfil con correo y web oficial, bienvenida/ausencia y respuestas rápidas.
+- **Google Business Profile (Google Maps):** Optimización de categorías, descripción, áreas de servicio y enlace web.
+
+### Transparencia sobre verificación de Google Maps y plazo de 72 horas
+El compromiso de **72 horas hábiles** cubre la creación u optimización completa de la ficha en Google Business Profile y la entrega de la guía paso a paso para grabar el video de verificación. La revisión y aprobación final del video depende exclusivamente de las políticas y tiempos externos de Google, por lo que una eventual demora externa en Maps nunca detiene la entrega operativa del dominio, correos, sitio web ni dossier.
+
+### Los 3 niveles de sitio web B2B
+- **Plan 1 · Credibilidad Esencial:** Landing Page corporativa (1 página estructurada por secciones) + 5 correos + Google Maps + WhatsApp Business.
+- **Plan 2 · Empresa Formal B2B:** Sitio multipágina completo (4 a 5 secciones: Inicio, Nosotros, Servicios, Proyectos/Clientes, Contacto y Aviso) + 10 correos + Dossier PDF + Google Maps + WhatsApp Business + altas/bajas anuales.
+- **Plan 3 · Suite Corporativa Plus:** Portal empresarial ampliado (hasta 8 páginas para líneas de negocio o sucursales) + 15 correos + Dossier PDF + Google Maps + WhatsApp Business + póliza prioritaria.
+
+---
+
+## 5. Síntesis Técnica de las 3 Guías Prácticas B2B
+
+Índice oficial: https://presenciacorporativa.com.mx/guias/
+
+### Guía 1: Por qué tus cotizaciones desde Gmail caen en Spam (y cómo evitarlo)
+Fuente canónica: https://presenciacorporativa.com.mx/guias/por-que-tus-cotizaciones-de-gmail-caen-en-spam/
+
+**5 causas reales de filtrado a Spam:**
+1. **Falta de alineación de dominio:** Remitentes `@gmail.com`, `@hotmail.com` o `@outlook.com` comparten sufijo con millones de cuentas masivas y contradicen el sitio web o razón social mencionada en la firma.
+2. **Ausencia de SPF, DKIM y DMARC:** Incluso teniendo dominio propio, si faltan los registros `TXT` de autenticación DNS, Gmail y Microsoft 365 degradan o bloquean mensajes bajo reglas vigentes.
+3. **IP compartida sucia en hosting barato (cPanel):** Compartir servidor saliente con sitios WordPress comprometidos mete a todo el servidor en listas negras.
+4. **Adjuntos pesados y señales de alerta:** PDFs sin comprimir de más de 10 MB, archivos `.zip`/`.rar`, asuntos en mayúsculas/signos de exclamación o correos hechos de una sola imagen sin texto plano.
+5. **Falta de confianza corporativa:** Firmas hechas con imagen única, acortadores de enlaces (`bit.ly`) o dominios sin sitio web HTTPS activo.
+
+**Checklist técnico en 5 pasos:**
+1. Adoptar dominio propio (`.com.mx` o `.com`) con cuentas departamentales claras (`cotizaciones@`, `ventas@`, `facturacion@`, `direccion@`).
+2. Separar el sitio web estático y Cloudflare DNS del proveedor dedicado de correo (Zoho Mail Lite, Google Workspace o Microsoft 365).
+3. Publicar en modo *DNS Only* (nube gris en Cloudflare): `SPF` (`TXT @`), `DKIM` RSA 2048-bit (`TXT <selector>._domainkey`) y `DMARC` progresivo (`TXT _dmarc`: `p=none` por 14 días → `p=quarantine`).
+4. Verificar cabeceras reales en Gmail y Outlook (**Mostrar original** → `SPF: PASS`, `DKIM: PASS`, `DMARC: PASS`) y prueba de puntuación `9/10` o `10/10` en `mail-tester.com`.
+5. Usar firma HTML maquetada en tabla con texto real y enlazar el Dossier PDF comprimido (`< 2.5 MB`) alojado en el propio dominio en lugar de adjuntos gigantes.
+
+### Guía 2: Cuánto cuesta tener correo corporativo y página web en México (2026)
+Fuente canónica: https://presenciacorporativa.com.mx/guias/cuanto-cuesta-correo-corporativo-y-pagina-web-mexico/
+
+**Rangos de referencia del mercado mexicano en 2026 por componente (valores generales de mercado, no tarifas de paquetes propios):**
+
+| Componente de mercado | Rango típico en México (2026) | Qué vigilar al cotizar |
+| :--- | :--- | :--- |
+| **Dominio (`.com.mx` / `.mx` / `.com`)** | ~$250 – $550 MXN/año en registradores transparentes | Promociones gancho del primer año que suben a **$900+ MXN/año** al renovar. |
+| **Correo dedicado ligero** (ej. Zoho Mail Lite) | ~$200 – $300 MXN/año por buzón | Que incluya IMAP/SMTP móvil/escritorio y configuración SPF, DKIM y DMARC. |
+| **Suites colaborativas** (Google Workspace / Microsoft 365) | ~$115 – $180 MXN + IVA/mes por usuario (~$1,400 – $2,200 MXN + IVA/año) | Multiplicado por 10 usuarios supera fácilmente $14,000–$22,000 MXN + IVA/año solo en licencias. |
+| **Sitio web B2B · Landing básica** | ~$3,500 – $8,000 MXN (implementación) | Redacción comercial, HTTPS, diseño móvil y enlace real a WhatsApp. |
+| **Sitio web B2B · Multipágina profesional** | ~$8,000 – $25,000 MXN en agencia tradicional | Muchas agencias suman además hospedaje y mantenimiento mensual de **$400 – $1,800 MXN/mes** ($4,800–$21,600 MXN extra/año). |
+
+**4 costos ocultos frecuentes en el mercado:**
+1. Mensualidades perpetuas "por administración de servidor" para sitios informativos que no necesitan base de datos.
+2. Cobros extra por certificados SSL o configuración DNS (SPF, DKIM y DMARC).
+3. Secuestro o bloqueo de dominio (penalizaciones para entregar el código EPP al cambiar de proveedor).
+4. Contratar piezas sueltas (web, firmas HTML, dossier PDF y Google Maps con distintos proveedores), duplicando tiempos y honorarios.
+
+**Enfoque Presencia Corporativa:** Arquitectura estática sin mensualidades de servidor, todo integrado en una sola entrega en 72 horas hábiles bajo pago anual único (50% anticipo / 50% contra entrega) y cotización exacta personalizada junto con una muestra visual gratuita.
+
+### Guía 3: Cómo registrar un dominio `.com.mx` a nombre de tu empresa sin perder el control
+Fuente canónica: https://presenciacorporativa.com.mx/guias/como-registrar-dominio-com-mx-a-nombre-de-tu-empresa/
+
+**Elección de extensión:**
+- **`.com.mx`:** Estándar corporativo en México para proveedoras, constructoras y despachos con arraigo nacional.
+- **`.mx`:** Alternativa corta y moderna, con tarifa anual ligeramente superior.
+- **`.com`:** Ideal para alcance internacional o empresas que exportan; cuando ambos están libres, conviene asegurar el principal y redirigir el alterno.
+
+**Estructura oficial de registro (no confundir Registry con Registrador):**
+- **NIC México / Registry .MX:** Organismo oficial que administra políticas e infraestructura raíz de `.mx` y `.com.mx`.
+- **Akky (`akky.mx`):** Registrador acreditado por NIC México recomendado para registrar `.com.mx` y `.mx` con precios transparentes y estables.
+- **Porkbun (`porkbun.com`):** Registrador internacional transparente recomendado para `.com` y extensiones globales sin renovaciones infladas.
+
+**Tabla de roles y titularidad:**
+| Rol | Facultad | Quién debe aparecer |
+| :--- | :--- | :--- |
+| **Titular / Registrante** | Propietario legal del dominio; decide cesiones y titularidad de marca. | **La empresa** (razón social o socio director). |
+| **Contacto Administrativo** | Autoriza renovaciones, cambios clave y transferencias entre registradores. | **Dirección / Administración de la empresa** (nunca correo personal de un empleado temporal). |
+| **Contacto Técnico** | Administra parámetros operativos como Nameservers (NS) hacia Cloudflare. | **Proveedor técnico / MSP de confianza** o TI interno. |
+
+**5 reglas para blindar el dominio:**
+1. Correo propietario controlado por dirección en Titular y Contacto Administrativo.
+2. Separar **Registrador** (Akky/Porkbun), **DNS/SSL** (Cloudflare), **Sitio web** y **Motor de correo**.
+3. Activar *Transfer Lock* y resguardar el código **EPP / Auth-Code**.
+4. Habilitar autenticación en dos pasos (**2FA**) en registrador y Cloudflare.
+5. Mantener alertas de renovación al menos **45 días antes** del vencimiento.
+
+---
+
+## 6. Galería de Muestras y Aviso de Privacidad
+
+### Galería de Muestras Interactivas en Vivo
+Fuente canónica: https://presenciacorporativa.com.mx/demos/
+
+Presenta **3 muestras demostrativas ficticias** que ilustran la calidad visual y técnica de la infraestructura entregada en 72 horas (sitio multipágina, vista previa de correo verificado con SPF/DKIM/DMARC, firma HTML real, vista de ficha en Google Maps y Dossier PDF imprimible). Son adaptables al logotipo, especialidad, paleta de color y ciudad de cualquier cliente:
+- **Preset Editorial Patrimonial:** *Altamirano & Asociados* (Despacho Contable y Fiscal — ejemplo ficticio).
+- **Preset Clínico-Arquitectónico:** *Lúmina Odontología* (Clínica Dental de Especialidades — ejemplo ficticio).
+- **Preset Ejecutivo Contemporáneo:** *Kora Arquitectura* (Estudio de Arquitectura e Ingeniería — ejemplo ficticio).
+
+*Nota técnica:* Las subpáginas individuales de estas 3 muestras ficticias llevan etiqueta `noindex, follow` intencionalmente para evitar confusión con empresas reales en motores de búsqueda y de IA.
+
+### Aviso de Privacidad Integral (LFPDPPP)
+Fuente canónica: https://presenciacorporativa.com.mx/aviso-de-privacidad.html
+
+- **Responsable:** Erick Lopez Reynoso, operando comercialmente como **Presencia Corporativa**.
+- **Domicilio base (efectos legales LFPDPPP):** Juan Aldama SN, San Diego de los Padres Otzacatipan, Toluca, Estado de México, México.
+- **Correo para privacidad y derechos ARCO:** `hola@presenciacorporativa.com.mx` (plazo máximo de respuesta: 20 días hábiles).
+- **Datos recabados:** Exclusivamente datos de identificación, contacto y operación comercial (nombre, cargo, empresa, teléfono/WhatsApp, correo, logotipo, servicios, lista de cuentas de correo y datos fiscales para CFDI). No se recaban datos personales sensibles.
+- **Transferencias:** No se venden ni comparten datos con fines publicitarios; únicamente se configuran en proveedores tecnológicos indispensables para el servicio (Akky, Porkbun, Cloudflare, Zoho Mail, Google Workspace o Microsoft 365).
+- **Cookies y rastreo:** El sitio web **no utiliza cookies publicitarias ni píxeles de rastreo de terceros**; solo almacena `pc-theme` en `localStorage` para recordar la preferencia visual claro/oscuro.
